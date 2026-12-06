@@ -1,0 +1,167 @@
+Scheme
+{
+	Colors
+	{
+		// the game-wide tans, which the game's code paints the advanced options with by name (tf_controls.cpp): the pages' pale blue and white
+		"TanDark"		"200 210 255 255"
+		"TanLight"		"255 255 255 255"
+		// the ConTracker's colours: yellow for what is live, pale blue for what is not, cyan for a bonus
+		"QuestMap_ActiveOrange"	"255 225 77 255"
+		"QuestUncommitted"	"200 210 255 255"
+		"QuestGold"		"255 225 77 255"
+		"QuestMap_Bonus"	"60 235 240 255"
+		"NeonWhite"		"255 255 255 255"
+		"NeonMagenta"	"255 43 214 255"
+		"NeonCyan"		"25 227 255 255"
+		"NeonYellow"	"255 225 77 255"
+		"NeonInk"		"22 18 31 255"
+		"NeonBlue"		"27 47 214 255"
+		"NeonRed"		"255 43 94 255"
+		"NeonPink"		"255 60 150 255"
+	}
+	Fonts
+	{
+		// NeonBig tall is also the line height and twice the digit width that tools/make_res.py assumes
+		"NeonBig"	{ "1" { "name" "Neon Tape"   "tall" "60" "weight" "400" "antialias" "1" } }
+		"NeonBigL"	{ "1" { "name" "Neon Tape L" "tall" "60" "weight" "400" "antialias" "1" } }
+		"NeonBigR"	{ "1" { "name" "Neon Tape R" "tall" "60" "weight" "400" "antialias" "1" } }
+		"NeonBigL0"	{ "1" { "name" "Neon Tape L0" "tall" "60" "weight" "400" "antialias" "1" } }
+		"NeonBigL1"	{ "1" { "name" "Neon Tape L1" "tall" "60" "weight" "400" "antialias" "1" } }
+		"NeonBigL2"	{ "1" { "name" "Neon Tape L2" "tall" "60" "weight" "400" "antialias" "1" } }
+		"NeonBigR0"	{ "1" { "name" "Neon Tape R0" "tall" "60" "weight" "400" "antialias" "1" } }
+		"NeonBigR1"	{ "1" { "name" "Neon Tape R1" "tall" "60" "weight" "400" "antialias" "1" } }
+		"NeonBigR2"	{ "1" { "name" "Neon Tape R2" "tall" "60" "weight" "400" "antialias" "1" } }
+		"NeonBig0"	{ "1" { "name" "Neon Tape 0" "tall" "60" "weight" "400" "antialias" "1" } }
+		"NeonBig1"	{ "1" { "name" "Neon Tape 1" "tall" "60" "weight" "400" "antialias" "1" } }
+		"NeonBig2"	{ "1" { "name" "Neon Tape 2" "tall" "60" "weight" "400" "antialias" "1" } }
+		"NeonSlash"	{ "1" { "name" "Neon Slash" "tall" "30" "weight" "400" "antialias" "1" } }
+		"NeonSmall"	{ "1" { "name" "Neon Tape"   "tall" "40" "weight" "400" "antialias" "1" } }
+		"NeonMidR"	{ "1" { "name" "Neon Tape R" "tall" "40" "weight" "400" "antialias" "1" } }
+		"NeonTab"	{ "1" { "name" "Neon Tape"   "tall" "30" "weight" "400" "antialias" "1" } }
+		"NeonCombo"	{ "1" { "name" "Bullet In Your Head" "tall" "60" "weight" "400" "antialias" "1" } }
+		// team select map name: Shoguns Clan (Chris Hansen, freeware for non-commercial use, see resource/fonts/shogunsclan-README.txt)
+		"NeonScript"	{ "1" { "name" "Shoguns Clan" "tall" "40" "weight" "400" "antialias" "1" "dropshadow" "1" "outline" "1" } }   // one label only: the font's own outline and shadow give it a dark edge
+		"NeonVHS"	{ "1" { "name" "VT323"       "tall" "13" "weight" "400" "antialias" "0" } }
+		"NeonVHSBig"	{ "1" { "name" "VT323"       "tall" "18" "weight" "400" "antialias" "0" } }
+		// VCR display digits: DS-Digital Bold Italic (shareware, see resource/fonts/DS-DIGITAL-README.txt)
+		"NeonClock"	{ "1" { "name" "DS-Digital"  "tall" "24" "weight" "700" "italic" "1" "antialias" "1" } }
+		"NeonClockSmall"	{ "1" { "name" "DS-Digital"  "tall" "18" "weight" "700" "italic" "1" "antialias" "1" } }
+		"NeonClockMid"	{ "1" { "name" "DS-Digital"  "tall" "18" "weight" "700" "italic" "1" "antialias" "1" } }
+		"NeonClockTiny"	{ "1" { "name" "DS-Digital"  "tall" "13" "weight" "700" "italic" "1" "antialias" "1" } }
+		// kill feed: Justice (Iconian Fonts, free for non-commercial use, see resource/fonts/justice-README.txt)
+		// the win panel's list: Justice Semi-Italic with a gradient and an extrusion, a font per row (win_art.py)
+		"NeonWin1"	{ "1" { "bitmap" "1" "name" "NeonWin1Bmp" "scalex" "0.7273" "scaley" "0.7273" } }
+		"NeonWin2"	{ "1" { "bitmap" "1" "name" "NeonWin2Bmp" "scalex" "0.7273" "scaley" "0.7273" } }
+		"NeonWin3"	{ "1" { "bitmap" "1" "name" "NeonWin3Bmp" "scalex" "0.7273" "scaley" "0.7273" } }
+		"NeonWinBlu"	{ "1" { "bitmap" "1" "name" "NeonWinBluBmp" "scalex" "0.7273" "scaley" "0.7273" } }
+		"NeonWinRed"	{ "1" { "bitmap" "1" "name" "NeonWinRedBmp" "scalex" "0.7273" "scaley" "0.7273" } }
+		"NeonWinHead"	{ "1" { "bitmap" "1" "name" "NeonWinHeadBmp" "scalex" "0.7273" "scaley" "0.7273" } }   // bleeding DJ Gross (streak_art.py)
+		"NeonWinBlood"	{ "1" { "bitmap" "1" "name" "NeonWinBloodBmp" "scalex" "0.7273" "scaley" "0.7273" } }
+		"NeonWinBloodRow"	{ "1" { "bitmap" "1" "name" "NeonWinBloodRowBmp" "scalex" "0.7273" "scaley" "0.7273" } }
+		// the kill feed: Retro Computer slanted with a cyan extrusion, like Hotline Miami 2's points counter (bitmap)
+		"NeonFeed"	{ "1" { "bitmap" "1" "name" "NeonFeedBmp" "scalex" "0.7273" "scaley" "0.7273" } }
+		// scoreboard title: Justice Outline Semi-Italic over Justice Semi-Italic (same design, the outline's metrics 8% taller)
+		"NeonTitleOut"	{ "1" { "name" "Justice Outline Semi-Italic" "tall" "43" "weight" "400" "antialias" "1" } }
+		"NeonTitleFill"	{ "1" { "name" "Justice Semi-Italic" "tall" "40" "weight" "400" "antialias" "1" } }
+		"NeonScoreBig"	{ "1" { "name" "VT323" "tall" "40" "weight" "400" "antialias" "0" } }
+		"NeonClassName"	{ "1" { "name" "Justice" "tall" "32" "weight" "400" "antialias" "1" } }
+		// the respawn countdown: a bitmap font (tools/dead_art.py countdown_font) whose texture carries its colours
+		"NeonDead"	{ "1" { "bitmap" "1" "name" "NeonDead" "scalex" "0.7273" "scaley" "0.7273" } }   // undoes TF2's 1.375 at 720p
+		// the spectator text: "bad tape" white letters split red / cyan (bitmap fonts, 2 and 3 px a letter pixel at 720p)
+		"NeonTape2"	{ "1" { "bitmap" "1" "name" "NeonTape2" "scalex" "0.7273" "scaley" "0.7273" } }
+		"NeonTape3"	{ "1" { "bitmap" "1" "name" "NeonTape3" "scalex" "0.7273" "scaley" "0.7273" } }
+		"NeonTapeTip"	{ "1" { "bitmap" "1" "name" "NeonTapeTip" "scalex" "0.7273" "scaley" "0.7273" } }   // NeonTape2 in a taller cell, for wrapped lines
+		// the round-start goal card (objective_art.py): the game's dialogue text, and the HUD's pink slanted lettering
+		"NeonTalk"	{ "1" { "bitmap" "1" "name" "NeonTalk" "scalex" "0.7273" "scaley" "0.7273" } }
+		"NeonRole"	{ "1" { "bitmap" "1" "name" "NeonRole" "scalex" "0.7273" "scaley" "0.7273" } }
+		"NeonMenu"	{ "1" { "bitmap" "1" "name" "NeonMenu" "scalex" "0.7273" "scaley" "0.7273" } }   // the main menu's stack (menu_art.py)
+		"NeonTimer"	{ "1" { "bitmap" "1" "name" "NeonTimer" "scalex" "0.7273" "scaley" "0.7273" } }   // the round timer: Neon Tape digits, offsets baked in
+		"NeonDmg"	{ "1" { "bitmap" "1" "name" "NeonDmg" "scalex" "0.7273" "scaley" "0.7273" } }   // damage numbers: Neon Tape digits, offsets baked in
+		"NeonDmgSmall"	{ "1" { "bitmap" "1" "name" "NeonDmgSmall" "scalex" "0.7273" "scaley" "0.7273" } }
+		// the main menu's panels: slanted white lettering over a dark extrusion (tinted by the label), a gradient heading, small VHS text
+		"NeonSlant"	{ "1" { "bitmap" "1" "name" "NeonSlant" "scalex" "0.7273" "scaley" "0.7273" } }
+		"NeonHead"	{ "1" { "bitmap" "1" "name" "NeonHead" "scalex" "0.7273" "scaley" "0.7273" } }
+		"NeonHead2"	{ "1" { "bitmap" "1" "name" "NeonHead2" "scalex" "0.7273" "scaley" "0.7273" } }
+		"NeonSlantCy"	{ "1" { "bitmap" "1" "name" "NeonSlantCy" "scalex" "0.7273" "scaley" "0.7273" } }
+		"NeonVHSSmall"	{ "1" { "name" "VT323"       "tall" "10" "weight" "400" "antialias" "0" } }
+		"NeonJ24"	{ "1" { "name" "Justice Semi-Italic" "tall" "24" "weight" "400" "antialias" "1" "dropshadow" "1" } }
+		"NeonJ20"	{ "1" { "name" "Justice Semi-Italic" "tall" "20" "weight" "400" "antialias" "1" "dropshadow" "1" } }
+		"NeonJ16"	{ "1" { "name" "Justice Semi-Italic" "tall" "16" "weight" "400" "antialias" "1" "dropshadow" "1" } }
+		"NeonJ14"	{ "1" { "name" "Justice Semi-Italic" "tall" "14" "weight" "400" "antialias" "1" "dropshadow" "1" } }
+		"NeonJ13"	{ "1" { "name" "Justice Semi-Italic" "tall" "13" "weight" "400" "antialias" "1" "dropshadow" "1" } }
+		"NeonJ11"	{ "1" { "name" "Justice Semi-Italic" "tall" "11" "weight" "400" "antialias" "1" "dropshadow" "1" } }
+		"NeonVHS11"	{ "1" { "name" "VT323"       "tall" "11" "weight" "400" "antialias" "0" } }
+		"NeonVHS12"	{ "1" { "name" "VT323"       "tall" "12" "weight" "400" "antialias" "0" } }
+		"NeonVHS16"	{ "1" { "name" "VT323"       "tall" "16" "weight" "400" "antialias" "0" } }
+		"NeonVHS22"	{ "1" { "name" "VT323"       "tall" "22" "weight" "400" "antialias" "0" } }
+		"NeonRC8"	{ "1" { "name" "Retro Computer" "tall" "8" "weight" "400" "antialias" "0" } }
+		"NeonRC9"	{ "1" { "name" "Retro Computer" "tall" "9" "weight" "400" "antialias" "0" } }
+		"NeonRC11"	{ "1" { "name" "Retro Computer" "tall" "11" "weight" "400" "antialias" "0" } }
+		"NeonRC15"	{ "1" { "name" "Retro Computer" "tall" "15" "weight" "400" "antialias" "0" } }
+		"NeonTapeBig"	{ "1" { "name" "Neon Tape"   "tall" "30" "weight" "400" "antialias" "1" } }
+		"NeonBrush"	{ "1" { "name" "DJ Gross" "tall" "44" "weight" "400" "antialias" "1" "dropshadow" "1" } }
+		"NeonSlot"	{ "1" { "bitmap" "1" "name" "NeonSlot" "scalex" "0.7273" "scaley" "0.7273" } }
+		"NeonVHS14"	{ "1" { "name" "VT323"       "tall" "14" "weight" "400" "antialias" "0" } }
+		"NeonTapeRow"	{ "1" { "name" "Neon Tape"   "tall" "21" "weight" "400" "antialias" "1" } }
+		"NeonVHS26"	{ "1" { "name" "VT323"       "tall" "26" "weight" "400" "antialias" "0" } }
+		"NeonTapeHead"	{ "1" { "bitmap" "1" "name" "NeonTapeHead" "scalex" "0.7273" "scaley" "0.7273" } }
+		// objective scores and king-of-the-hill timers: the HUD lettering at 3 px a pixel, cyan and hot pink (objective_art.py)
+		"NeonNumBlu"	{ "1" { "bitmap" "1" "name" "NeonNumBlu" "scalex" "0.7273" "scaley" "0.7273" } }
+		"NeonNumRed"	{ "1" { "bitmap" "1" "name" "NeonNumRed" "scalex" "0.7273" "scaley" "0.7273" } }
+	}
+	BitmapFontFiles
+	{
+		"NeonDead"	"materials/vgui/fonts/neondead.vbf"
+		"NeonFeedBmp"	"materials/vgui/fonts/neonfeed.vbf"
+		"NeonWin1Bmp"	"materials/vgui/fonts/neonwin1.vbf"
+		"NeonWin2Bmp"	"materials/vgui/fonts/neonwin2.vbf"
+		"NeonWin3Bmp"	"materials/vgui/fonts/neonwin3.vbf"
+		"NeonWinBluBmp"	"materials/vgui/fonts/neonwinblu.vbf"
+		"NeonWinRedBmp"	"materials/vgui/fonts/neonwinred.vbf"
+		"NeonWinHeadBmp"	"materials/vgui/fonts/neonwinhead.vbf"
+		"NeonWinBloodBmp"	"materials/vgui/fonts/neonwinblood.vbf"
+		"NeonWinBloodRowBmp"	"materials/vgui/fonts/neonwinbloodrow.vbf"
+		"NeonTape2"	"materials/vgui/fonts/neontape2.vbf"
+		"NeonTape3"	"materials/vgui/fonts/neontape3.vbf"
+		"NeonTapeTip"	"materials/vgui/fonts/neontapetip.vbf"
+		"NeonTalk"	"materials/vgui/fonts/neontalk.vbf"
+		"NeonRole"	"materials/vgui/fonts/neonrole.vbf"
+		"NeonMenu"	"materials/vgui/fonts/neonmenu.vbf"
+		"NeonTimer"	"materials/vgui/fonts/neontimer.vbf"
+		"NeonDmg"	"materials/vgui/fonts/neondmg.vbf"
+		"NeonDmgSmall"	"materials/vgui/fonts/neondmgsmall.vbf"
+		"NeonSlant"	"materials/vgui/fonts/neonslant.vbf"
+		"NeonHead"	"materials/vgui/fonts/neonhead.vbf"
+		"NeonTapeHead"	"materials/vgui/fonts/neontapehead.vbf"
+		"NeonSlot"	"materials/vgui/fonts/neonslot.vbf"
+		"NeonHead2"	"materials/vgui/fonts/neonhead2.vbf"
+		"NeonSlantCy"	"materials/vgui/fonts/neonslantcy.vbf"
+		"NeonNumBlu"	"materials/vgui/fonts/neonnumblu.vbf"
+		"NeonNumRed"	"materials/vgui/fonts/neonnumred.vbf"
+	}
+	CustomFontFiles
+	{
+		"neon1" { "font" "resource/fonts/neontape.ttf"      "name" "Neon Tape" }
+		"neon2" { "font" "resource/fonts/neontape_l.ttf"    "name" "Neon Tape L" }
+		"neon3" { "font" "resource/fonts/neontape_r.ttf"    "name" "Neon Tape R" }
+		"neon5" { "font" "resource/fonts/BulletInYourHead.ttf" "name" "Bullet In Your Head" }
+		"neonL0" { "font" "resource/fonts/neontape_l0.ttf" "name" "Neon Tape L0" }
+		"neonL1" { "font" "resource/fonts/neontape_l1.ttf" "name" "Neon Tape L1" }
+		"neonL2" { "font" "resource/fonts/neontape_l2.ttf" "name" "Neon Tape L2" }
+		"neonR0" { "font" "resource/fonts/neontape_r0.ttf" "name" "Neon Tape R0" }
+		"neonR1" { "font" "resource/fonts/neontape_r1.ttf" "name" "Neon Tape R1" }
+		"neonR2" { "font" "resource/fonts/neontape_r2.ttf" "name" "Neon Tape R2" }
+		"neonN0" { "font" "resource/fonts/neontape_0.ttf" "name" "Neon Tape 0" }
+		"neonN1" { "font" "resource/fonts/neontape_1.ttf" "name" "Neon Tape 1" }
+		"neonN2" { "font" "resource/fonts/neontape_2.ttf" "name" "Neon Tape 2" }
+		"neonSC" { "font" "resource/fonts/shogunsclan.ttf" "name" "Shoguns Clan" }
+		"neonS" { "font" "resource/fonts/neonslash.ttf" "name" "Neon Slash" }
+		"neon4" { "font" "resource/fonts/VT323-Regular.ttf" "name" "VT323" }
+		"neonDJ" { "font" "resource/fonts/djgross.ttf" "name" "DJ Gross" }
+		"neonRC" { "font" "resource/fonts/retro_computer_personal_use.ttf" "name" "Retro Computer" }
+		"neon6" { "font" "resource/fonts/DS-DIGIT.TTF" "name" "DS-Digital" "italic" "1" }
+		"neon7" { "font" "resource/fonts/justice.ttf" "name" "Justice" }
+		"neonJO" { "font" "resource/fonts/justiceoutsemital.ttf" "name" "Justice Outline Semi-Italic" }
+		"neonJF" { "font" "resource/fonts/justicesemital.ttf" "name" "Justice Semi-Italic" }
+	}
+}

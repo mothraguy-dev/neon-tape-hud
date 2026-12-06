@@ -1,0 +1,47 @@
+"classes/ClassTipsItem.res"
+{
+	"ClassTipsItemPanel"
+	{
+		"ControlName"	"CTFClassTipsItemPanel"
+		"fieldName"	"ClassTipsItemPanel"
+		"xpos"	"0"
+		"ypos"	"0"
+		"autoResize"	"0"
+		"pinCorner"	"1"
+		"visible"	"1"
+		"enabled"	"1"
+		"bgcolor_override"	"0 0 0 0"
+		"textAlignment"	"north-west"
+		"TipIcon"
+		{
+			"ControlName"	"ImagePanel"
+			"fieldName"	"TipIcon"
+			"xpos"	"0"
+			"ypos"	"4"
+			"wide"	"16"
+			"tall"	"16"
+			"enabled"	"1"
+			"scaleimage"	"1"
+			"visible"	"0"
+		}
+		"TipLabel"
+		{
+			"ControlName"	"CExLabel"
+			"fieldName"	"TipLabel"
+			"visible"	"1"
+			"enabled"	"1"
+			"font"	"NeonVHS"
+			"fgcolor_override"	"230 230 255 255"
+			"xpos"	"0"
+			"wide"	"114"
+			"textAlignment"	"north-west"
+			"autoResize"	"0"
+			"pinCorner"	"0"
+			"wrap"	"1"
+			"ypos"	"0"
+			"tall"	"40"
+		}
+		"wide"	"118"
+		"tall"	"44"
+	}
+}
