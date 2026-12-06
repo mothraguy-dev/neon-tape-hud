@@ -22,9 +22,18 @@ Made at 5120x2160. Layouts hold from 16:9 to 32:9; 16:10 has a few rough edges; 
 
 ## Install
 
-1. Copy the `neontape` folder into `Team Fortress 2/tf/custom/`.
-2. Remove any other HUD from `tf/custom`.
-3. For the blood lettering on kill-streak notices, type this once in the console:
+Use **one** of these, never both (with both in place the HUD is loaded twice):
+
+- **The VPK files:** download all eleven `neon_tape_hud_*.vpk` files from the
+  [latest release](https://github.com/mothraguy-dev/neon-tape-hud/releases/latest) and put them together in
+  `Team Fortress 2/tf/custom/`. `neon_tape_hud_dir.vpk` is the index and `neon_tape_hud_000.vpk` to
+  `neon_tape_hud_009.vpk` hold the files; the game needs all of them, with these names.
+- **The folder:** copy the `neontape` folder from this repository into `Team Fortress 2/tf/custom/`.
+
+Then:
+
+1. Remove any other HUD from `tf/custom`.
+2. For the blood lettering on kill-streak notices, type this once in the console:
    `cl_hud_killstreak_display_fontsize 2`
 
 
