@@ -22,26 +22,25 @@ Made at 5120x2160. Layouts hold from 16:9 to 32:9; 16:10 has a few rough edges; 
 
 ## Install
 
-Use **one** of these, never both (with both in place the HUD is loaded twice):
+The download has two folders:
 
-- **The VPK files:** download all eleven `neon_tape_hud_*.vpk` files from the
-  [latest release](https://github.com/mothraguy-dev/neon-tape-hud/releases/latest) and put them together in
-  `Team Fortress 2/tf/custom/`. `neon_tape_hud_dir.vpk` is the index and `neon_tape_hud_000.vpk` to
-  `neon_tape_hud_009.vpk` hold the files; the game needs all of them, with these names.
-- **The folder:** copy the `neontape` folder from this repository into `Team Fortress 2/tf/custom/`.
+- **`neontape`** is the HUD itself: the menus, the in-game HUD, the fonts and the art.
+- **`neontape_extras`** is everything Valve's Casual servers block from a custom folder: the per-weapon crosshairs,
+  the hit pop-ups, and all the sounds and music.
 
-Then:
-
-1. Remove any other HUD from `tf/custom`.
-2. For the blood lettering on kill-streak notices, type this once in the console:
+1. Copy the **`neontape`** folder into `Team Fortress 2/tf/custom/`, as a plain folder.
+2. Remove any other HUD from `tf/custom`.
+3. Install **`neontape_extras`** one of two ways:
+   - **For Casual servers:** add it to the [Casual Preloader](https://gamebanana.com/tools/19049) by cukei and follow
+     that tool's documentation.
+   - **For community servers only:** copy it into `Team Fortress 2/tf/custom/` beside `neontape`.
+4. For the blood lettering on kill-streak notices, type this once in the console:
    `cl_hud_killstreak_display_fontsize 2`
 
-
-### Casual servers
-
-Valve's Casual servers block most custom files, so the crosshairs, hit pop-ups and some of the art will not load there
-on their own. Use the [Casual Preloader](https://gamebanana.com/tools/19049) by cukei to load the HUD on Casual: follow
-its documentation and add `neontape` through it.
+**Do not put the `neontape` folder through the Casual Preloader, and do not pack it into a VPK.** Its fonts have to
+be plain files on disk: packed, they stop loading and the HUD's text falls back to a plain font. Only
+`neontape_extras` goes in the preloader. The HUD works without the extras; you just get the game's own crosshairs,
+pop-ups and sounds.
 
 ## Screenshots
 
