@@ -25,7 +25,13 @@ Made at 5120x2160. Layouts hold from 16:9 to 32:9; 16:10 has a few rough edges; 
 3. For the blood lettering on kill-streak notices, type this once in the console:
    `cl_hud_killstreak_display_fontsize 2`
 
-Custom crosshairs and hit pop-ups only load on servers that allow custom files. No sounds are included.
+No sounds are included.
+
+### Casual servers
+
+Valve's Casual servers block most custom files, so the crosshairs, hit pop-ups and some of the art will not load there
+on their own. Use the [Casual Preloader](https://gamebanana.com/tools/19049) by cukei to load the HUD on Casual: follow
+its documentation and add `neontape` through it.
 
 ## Screenshots
 
