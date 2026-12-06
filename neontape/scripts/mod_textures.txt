@@ -267,20 +267,20 @@
 		}
 		"voice_self"
 		{
-			"file"		"voice/icntlk_local"
+			"file"		"voice/neon_talk"
 			"x"		"0"
 			"y"		"0"
-			"width"		"64"
-			"height"	"64"
+			"width"		"256"
+			"height"	"256"
 		}
 
 		"voice_player"
 		{
-			"file"		"voice/icntlk_sv"
+			"file"		"voice/neon_talk"
 			"x"		"0"
 			"y"		"0"
-			"width"		"32"
-			"height"	"32"
+			"width"		"256"
+			"height"	"256"
 		}
 		
 		"skull_tf"

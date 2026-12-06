@@ -9,7 +9,7 @@ This is a fan project. It is not affiliated with or endorsed by Valve, Dennaton 
 
 ## What is in it
 
-- **In-game HUD:** health and ammo arcs with tape-split digits, a hit flash, status icons, kill feed, kill-streak
+- **In-game HUD:** health and ammo arcs with tape-split digits, a hit flash, the last hit's damage over the crosshair, status icons, kill feed, kill-streak
   notice, objectives, scoreboard, win panel and freeze cam.
 - **Menus:** an animated main menu, class and team select, the loadout screens, backpack, crafting, catalog, store,
   ConTracker, stats, options and the stock dialogs.
@@ -36,7 +36,9 @@ Custom crosshairs and hit pop-ups only load on servers that allow custom files. 
 | ![Catalog](screenshots/06_catalog.jpg) | ![War paint viewer](screenshots/07_war_paint.jpg) |
 | ![Stats](screenshots/08_stats.jpg) | ![Store](screenshots/09_store.jpg) |
 | ![ConTracker](screenshots/10_contracker.jpg) | ![Gift shop](screenshots/11_gift_shop.jpg) |
-| ![Advanced options](screenshots/12_advanced_options.jpg) | |
+| ![Advanced options](screenshots/12_advanced_options.jpg) | ![In game](screenshots/13_in_game.jpg) |
+| ![Kill feed](screenshots/14_kill_feed.jpg) | ![Dead](screenshots/15_dead.jpg) |
+| ![Scoreboard](screenshots/16_scoreboard.jpg) | ![In-game menu](screenshots/17_in_game_menu.jpg) |
 
 ## Credits
 

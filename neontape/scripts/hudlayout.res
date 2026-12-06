@@ -716,6 +716,12 @@
 
 	HudVoiceStatus
 	{
+		"text_xpos"	"34"
+		"icon_wide"	"14"
+		"icon_tall"	"14"
+		"icon_ypos"	"1"
+		"icon_xpos"	"16"
+		"Default"	"NeonVHS"
 		"fieldName" "HudVoiceStatus"
 		"visible" "1"
 		"enabled" "1"
@@ -737,12 +743,7 @@
 		"dead_tall"			"16"
 		
 		"show_voice_icon"	"1"
-		"icon_ypos"			"0"
-		"icon_xpos"			"15"
-		"icon_tall"			"16"
-		"icon_wide"			"16"
 		
-		"text_xpos"			"33"
 	}
 
 	HudHintDisplay
@@ -1423,6 +1424,7 @@
 
 	HudSpectatorExtras
 	{
+		"player_name_font"	"NeonSpec"
 		"fieldName" "HudSpectatorExtras"
 		"visible" "1"
 		"enabled" "1"

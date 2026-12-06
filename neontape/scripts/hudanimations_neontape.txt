@@ -1387,4 +1387,6 @@ event DamagedPlayer
 	Animate NeonAMHit1 Alpha 0 Linear 0.16 0.10
 	Animate NeonAMHit2 Alpha 210 Linear 0.14 0.06
 	Animate NeonAMHit2 Alpha 0 Linear 0.24 0.14
+	Animate DamageAccountValue Alpha 255 Linear 0.0 0.03
+	Animate DamageAccountValue Alpha 0 Linear 1.6 0.4
 }

@@ -11,13 +11,13 @@
 		"tall"	"26"
 		"visible"	"0"
 		"enabled"	"1"
-		"border"	"TFThinLineBorder"
+		"border"	"NeonTipBorder"
+		"paintbackground"	"0"
 	}
 	"TextLabel"
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"	"TextLabel"
-		"fgcolor"	"255 255 255 255"
 		"xpos"	"cs-0.5"
 		"ypos"	"0"
 		"zpos"	"2"
@@ -30,7 +30,8 @@
 		"wrap"	"0"
 		"labelText"	"#Notifications_Present"
 		"textAlignment"	"center"
-		"font"	"TFFontSmall"
 		"proportionaltoparent"	"1"
+		"font"	"NeonVHS"
+		"fgcolor"	"235 235 255 255"
 	}
 }
