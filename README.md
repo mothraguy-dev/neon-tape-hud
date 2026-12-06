@@ -61,7 +61,7 @@ its documentation and add `neontape` through it.
 The per-weapon crosshairs were inspired by [MaxiCross+](https://gamebanana.com/mods/511274) by Max_Andrew, and use its
 per-weapon script setup; the crosshair art itself is redrawn for Neon Tape.
 
-The picture shown while the game starts up is artwork by @mozgoebtf, with their mark left on it. Thank you!
+The picture shown while the game starts up is artwork by [@mozgoebtf](https://www.instagram.com/mozgoebtf/), with their mark left on it. Thank you!
 
 Fonts, each under its own licence (see the files beside them in `neontape/resource/fonts`). Several are free for
 personal use only, so check a font's licence before reusing it elsewhere.
