@@ -875,4 +875,19 @@
 		"enabled"	"1"
 		"mouseinputenabled"	"0"
 	}
+	"NeonWinStamp"
+	{
+		"fieldName"	"NeonWinStamp"
+		"ControlName"	"ImagePanel"
+		"image"	"replay/thumbnails/neontape/blessing_tilt"
+		"scaleImage"	"1"
+		"xpos"	"c168"
+		"ypos"	"306"
+		"zpos"	"13"
+		"wide"	"70"
+		"tall"	"70"
+		"visible"	"1"
+		"enabled"	"1"
+		"mouseinputenabled"	"0"
+	}
 }

@@ -15,6 +15,8 @@ This is a fan project. It is not affiliated with or endorsed by Valve, Dennaton 
   ConTracker, stats, options and the stock dialogs.
 - **Crosshairs:** one for each kind of weapon.
 - **Hit pop-ups:** new pictures for mini-crit, critical hit and double donk.
+- **Sound:** menu music, hit and kill sounds, Medi Gun music, class-select notes and domination stings, taken from
+  the Hotline Miami games.
 
 Made at 5120x2160. Layouts hold from 16:9 to 32:9; 16:10 has a few rough edges; 4:3 is not supported.
 
@@ -25,7 +27,6 @@ Made at 5120x2160. Layouts hold from 16:9 to 32:9; 16:10 has a few rough edges; 
 3. For the blood lettering on kill-streak notices, type this once in the console:
    `cl_hud_killstreak_display_fontsize 2`
 
-No sounds are included.
 
 ### Casual servers
 

@@ -2321,6 +2321,38 @@
 		"text"	"#TF_NextTip_360"
 		"icon"	"#GameUI_Icons_A_BUTTON"
 	}
+	"NeonLoadStamp"
+	{
+		"ControlName"	"ImagePanel"
+		"xpos"	"r170"
+		"ypos"	"326"
+		"zpos"	"20"
+		"wide"	"64"
+		"tall"	"64"
+		"image"	"replay/thumbnails/neontape/blessing_tilt"
+		"scaleImage"	"1"
+		"fieldName"	"NeonLoadStamp"
+		"visible"	"1"
+		"enabled"	"1"
+		"mouseinputenabled"	"0"
+	}
+	"NeonLoadMessage"
+	{
+		"ControlName"	"CExLabel"
+		"xpos"	"r320"
+		"ypos"	"350"
+		"zpos"	"20"
+		"wide"	"150"
+		"tall"	"20"
+		"labelText"	"1 NEW MESSAGE"
+		"font"	"NeonVHSBig"
+		"fgcolor"	"251 236 203 255"
+		"textAlignment"	"east"
+		"fieldName"	"NeonLoadMessage"
+		"visible"	"1"
+		"enabled"	"1"
+		"mouseinputenabled"	"0"
+	}
 	"NeonLoad_menu_sky"
 	{
 		"ControlName"	"ImagePanel"

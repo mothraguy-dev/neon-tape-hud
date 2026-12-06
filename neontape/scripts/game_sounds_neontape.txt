@@ -1,0 +1,28 @@
+"WeaponMedigun.HealingHealer"
+{
+	"channel"	"CHAN_STATIC"
+	"soundlevel"	"SNDLVL_74dB"
+	"volume"	"1"
+	"wave"		")weapons/medigun_heal.wav"
+}
+"WeaponMedigun.HealingTarget"
+{
+	"channel"	"CHAN_STATIC"
+	"soundlevel"	"SNDLVL_74dB"
+	"volume"	"1"
+	"wave"		")weapons/medigun_heal.wav"
+}
+"WeaponMedigun.HealingWorld"
+{
+	"channel"	"CHAN_STATIC"
+	"soundlevel"	"SNDLVL_64dB"
+	"volume"	"1"
+	"wave"		")weapons/medigun_heal.wav"
+}
+"TFPlayer.InvulnerableOn"
+{
+	"channel"	"CHAN_STATIC"
+	"volume"	"1"
+	"soundlevel"  	"SNDLVL_86dB"
+	"wave"		"player/invulnerable_on.wav"
+}

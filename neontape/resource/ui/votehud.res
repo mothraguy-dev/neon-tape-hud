@@ -402,6 +402,21 @@
 			"draw_corner_width"	"5"
 			"draw_corner_height"	"5"
 		}
+		"NeonSeal"
+		{
+			"fieldName"	"NeonSeal"
+			"ControlName"	"ImagePanel"
+			"image"	"replay/thumbnails/neontape/blessing"
+			"scaleImage"	"1"
+			"xpos"	"126"
+			"ypos"	"3"
+			"zpos"	"5"
+			"wide"	"20"
+			"tall"	"20"
+			"visible"	"1"
+			"enabled"	"1"
+			"mouseinputenabled"	"0"
+		}
 	}
 	"CallVoteFailed"
 	{
