@@ -1624,7 +1624,7 @@
 		
 		"cappoint_progressbar_teardrop"
 		{
-			"file"		"vgui/progress_bar_pointer"
+			"file"		"vgui/replay/thumbnails/neontape/clear"
 			"x"		"0"
 			"y"		"0"
 			"width"		"128"
@@ -1633,7 +1633,7 @@
 
 		"cappoint_progressbar_teardrop_left"
 		{
-			"file"		"vgui/progress_bar_pointer_left"
+			"file"		"vgui/replay/thumbnails/neontape/clear"
 			"x"		"0"
 			"y"		"0"
 			"width"		"128"
@@ -1642,7 +1642,7 @@
 
 		"cappoint_progressbar_teardrop_right"
 		{
-			"file"		"vgui/progress_bar_pointer_right"
+			"file"		"vgui/replay/thumbnails/neontape/clear"
 			"x"		"0"
 			"y"		"0"
 			"width"		"128"
