@@ -9,11 +9,6 @@
 		"enabled"	"1"
 		"progress_xpos"	"79"
 		"progress_wide"	"270"
-		"if_multiple_trains"
-		{
-			"ypos"	"r200"
-			"tall"	"200"
-		}
 		"xpos"	"c-100"
 		"ypos"	"12.899999999999999"
 		"wide"	"200"
@@ -28,13 +23,6 @@
 		"enabled"	"1"
 		"labelText"	""
 		"scaleImage"	"1"
-		"if_multiple_trains"
-		{
-			"ypos"	"114"
-			"zpos"	"3"
-			"tall"	"12"
-			"image"	"../hud/cart_track_neutral_opaque"
-		}
 		"if_single_with_hills"
 		{
 			"xpos"	"36"
@@ -61,13 +49,6 @@
 		"visible"	"0"
 		"enabled"	"1"
 		"scaleImage"	"1"
-		"if_multiple_trains"
-		{
-			"ypos"	"114"
-			"zpos"	"6"
-			"tall"	"12"
-			"visible"	"1"
-		}
 	}
 	"HomeCPIcon"
 	{
@@ -93,35 +74,19 @@
 		{
 			"image"	"replay/thumbnails/neontape/pl_point_red"
 		}
-		"if_multiple_trains"
-		{
-			"xpos"	"59"
-			"zpos"	"5"
-			"wide"	"14"
-			"tall"	"14"
-			"image"	"../hud/cart_track_neutral_opaque"
-		}
-		"if_multiple_trains_top"
-		{
-			"ypos"	"113"
-		}
-		"if_multiple_trains_bottom"
-		{
-			"ypos"	"113"
-		}
-		"if_multiple_trains_red"
-		{
-			"image"	"../hud/cart_home_red_square"
-		}
-		"if_multiple_trains_blue"
-		{
-			"image"	"../hud/cart_home_blue_square"
-		}
 		"xpos"	"23.45"
 		"image"	"replay/thumbnails/neontape/pl_point_blu"
 		"ypos"	"2.4499999999999993"
 		"wide"	"17.1"
 		"tall"	"17.1"
+		"if_multiple_trains_red"
+		{
+			"image"	"replay/thumbnails/neontape/pl_point_red"
+		}
+		"if_multiple_trains_blue"
+		{
+			"image"	"replay/thumbnails/neontape/pl_point_blu"
+		}
 	}
 	"SimpleControlPointTemplate"
 	{
@@ -136,14 +101,6 @@
 		"labelText"	""
 		"image"	"../hud/cart_point_neutral"
 		"scaleImage"	"1"
-		"if_multiple_trains"
-		{
-			"xpos"	"61"
-			"ypos"	"114"
-			"zpos"	"5"
-			"wide"	"12"
-			"tall"	"12"
-		}
 		"zpos"	"1"
 		"ypos"	"2.4499999999999993"
 		"wide"	"17.1"
@@ -156,13 +113,6 @@
 		"xpos"	"0"
 		"visible"	"1"
 		"enabled"	"1"
-		"if_multiple_trains"
-		{
-			"ypos"	"48"
-			"zpos"	"8"
-			"wide"	"52"
-			"tall"	"170"
-		}
 		"RecedeTime"
 		{
 			"ControlName"	"CExLabel"
@@ -175,23 +125,8 @@
 			"textAlignment"	"center"
 			"dulltext"	"0"
 			"brighttext"	"0"
-			"if_multiple_trains"
-			{
-				"font"	"ItemFontAttribSmall"
-				"xpos"	"21"
-				"wide"	"11"
-				"tall"	"10"
-			}
-			"if_multiple_trains_top"
-			{
-				"ypos"	"46"
-			}
-			"if_multiple_trains_bottom"
-			{
-				"ypos"	"82"
-			}
-			"font"	"NeonVHS"
-			"fgcolor_override"	"255 225 77 255"
+			"font"	"NeonVHSY"
+			"fgcolor_override"	"255 255 255 255"
 			"xpos"	"0"
 			"wide"	"30"
 			"tall"	"11"
@@ -218,13 +153,6 @@
 			{
 				"image"	"replay/thumbnails/neontape/pl_car"
 			}
-			"if_multiple_trains"
-			{
-				"xpos"	"11"
-				"ypos"	"43"
-				"wide"	"30"
-				"tall"	"30"
-			}
 			"xpos"	"4.35"
 			"ypos"	"5.65"
 			"wide"	"21.3"
@@ -235,34 +163,27 @@
 		{
 			"ControlName"	"ImagePanel"
 			"fieldName"	"EscortItemImageBottom"
-			"xpos"	"20"
-			"ypos"	"117"
 			"zpos"	"1"
-			"wide"	"40"
-			"tall"	"40"
 			"autoResize"	"0"
 			"pinCorner"	"0"
 			"visible"	"0"
 			"enabled"	"1"
 			"tabPosition"	"0"
 			"labelText"	""
-			"image"	"../hud/cart_neutral_bottom"
 			"scaleImage"	"1"
 			"if_team_blue"
 			{
-				"image"	"../hud/cart_blue_bottom"
+				"image"	"replay/thumbnails/neontape/pl_car"
 			}
 			"if_team_red"
 			{
-				"image"	"../hud/cart_red_bottom"
+				"image"	"replay/thumbnails/neontape/pl_car"
 			}
-			"if_multiple_trains"
-			{
-				"xpos"	"11"
-				"ypos"	"71"
-				"wide"	"30"
-				"tall"	"30"
-			}
+			"xpos"	"4.35"
+			"ypos"	"5.65"
+			"wide"	"21.3"
+			"tall"	"10.7"
+			"image"	"replay/thumbnails/neontape/pl_car"
 		}
 		"EscortItemImageAlert"
 		{
@@ -281,11 +202,6 @@
 			"labelText"	""
 			"image"	"../hud/cart_alert"
 			"scaleImage"	"1"
-			"if_multiple_trains_bottom"
-			{
-				"xpos"	"-5"
-				"ypos"	"75"
-			}
 		}
 		"Speed_Backwards"
 		{
@@ -298,20 +214,6 @@
 			"tabPosition"	"0"
 			"labelText"	""
 			"scaleImage"	"1"
-			"if_multiple_trains"
-			{
-				"xpos"	"22"
-				"wide"	"8"
-				"tall"	"8"
-			}
-			"if_multiple_trains_top"
-			{
-				"ypos"	"46"
-			}
-			"if_multiple_trains_bottom"
-			{
-				"ypos"	"83"
-			}
 			"xpos"	"6.449999999999999"
 			"wide"	"17.1"
 			"tall"	"17.1"
@@ -330,20 +232,6 @@
 			"enabled"	"1"
 			"image"	"capture_icon_white"
 			"scaleImage"	"1"
-			"if_multiple_trains"
-			{
-				"xpos"	"20"
-				"wide"	"5"
-				"tall"	"10"
-			}
-			"if_multiple_trains_top"
-			{
-				"ypos"	"45"
-			}
-			"if_multiple_trains_bottom"
-			{
-				"ypos"	"81"
-			}
 			"wide"	"1"
 			"tall"	"1"
 			"drawcolor"	"0 0 0 0"
@@ -359,23 +247,8 @@
 			"labelText"	"#ControlPointIconCappers"
 			"dulltext"	"0"
 			"brighttext"	"0"
-			"if_multiple_trains"
-			{
-				"font"	"ItemFontAttribSmall"
-				"xpos"	"25"
-				"wide"	"30"
-				"tall"	"10"
-			}
-			"if_multiple_trains_top"
-			{
-				"ypos"	"46"
-			}
-			"if_multiple_trains_bottom"
-			{
-				"ypos"	"82"
-			}
-			"font"	"NeonVHS"
-			"fgcolor_override"	"255 225 77 255"
+			"font"	"NeonVHSY"
+			"fgcolor_override"	"255 255 255 255"
 			"xpos"	"0"
 			"wide"	"30"
 			"tall"	"11"
@@ -394,20 +267,6 @@
 			"tabPosition"	"0"
 			"labelText"	""
 			"scaleImage"	"1"
-			"if_multiple_trains"
-			{
-				"xpos"	"22"
-				"wide"	"8"
-				"tall"	"8"
-			}
-			"if_multiple_trains_top"
-			{
-				"ypos"	"46"
-			}
-			"if_multiple_trains_bottom"
-			{
-				"ypos"	"83"
-			}
 			"xpos"	"6.449999999999999"
 			"wide"	"17.1"
 			"tall"	"17.1"
@@ -421,13 +280,6 @@
 			"fieldName"	"EscortTeardrop"
 			"visible"	"0"
 			"enabled"	"1"
-			"if_multiple_trains"
-			{
-				"xpos"	"9"
-				"ypos"	"2"
-				"wide"	"65"
-				"tall"	"42"
-			}
 			"Teardrop"
 			{
 				"ControlName"	"CIconPanel"
@@ -439,13 +291,6 @@
 				"enabled"	"1"
 				"scaleImage"	"1"
 				"icon"	"cappoint_progressbar_teardrop"
-				"if_multiple_trains"
-				{
-					"xpos"	"0"
-					"ypos"	"0"
-					"wide"	"35"
-					"tall"	"42"
-				}
 				"wide"	"1"
 				"tall"	"1"
 				"iconColor"	"0 0 0 0"
@@ -466,14 +311,6 @@
 				"dulltext"	"0"
 				"brighttext"	"0"
 				"centerwrap"	"1"
-				"if_multiple_trains"
-				{
-					"font"	"DefaultVerySmall"
-					"xpos"	"0"
-					"ypos"	"3"
-					"wide"	"35"
-					"tall"	"28"
-				}
 				"wide"	"1"
 				"tall"	"1"
 				"fgcolor_override"	"0 0 0 0"
@@ -488,13 +325,6 @@
 				"scaleImage"	"1"
 				"icon"	"cappoint_progressbar_blocked"
 				"iconColor"	"255 255 255 255"
-				"if_multiple_trains"
-				{
-					"xpos"	"2"
-					"ypos"	"2"
-					"wide"	"31"
-					"tall"	"31"
-				}
 				"xpos"	"0"
 				"ypos"	"0"
 				"wide"	"17.1"
@@ -515,13 +345,6 @@
 				"labelText"	""
 				"image"	"../hud/cart_arrow_right"
 				"scaleImage"	"1"
-				"if_multiple_trains"
-				{
-					"xpos"	"8"
-					"ypos"	"8"
-					"wide"	"20"
-					"tall"	"20"
-				}
 				"wide"	"1"
 				"tall"	"1"
 				"drawcolor"	"0 0 0 0"
