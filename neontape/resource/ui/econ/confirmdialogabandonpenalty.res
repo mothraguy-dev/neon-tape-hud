@@ -44,7 +44,7 @@
 		"ypos"	"52"
 		"wide"	"40"
 		"tall"	"40"
-		"image"	"replay/thumbnails/neontape/mbtn_exit"
+		"image"	"replay/thumbnails/neontape/exit_sign"
 		"visible"	"1"
 		"enabled"	"1"
 		"scaleImage"	"1"
