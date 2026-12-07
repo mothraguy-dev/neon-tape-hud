@@ -526,6 +526,16 @@ Scheme
 				"antialias"	"0"
 			}
 		}
+		"ItemFontNameSmall"
+		{
+			"1"
+			{
+				"name"	"Retro Computer"
+				"tall"	"9"
+				"weight"	"400"
+				"antialias"	"0"
+			}
+		}
 		"ItemFontNameSmallest"
 		{
 			"1"
