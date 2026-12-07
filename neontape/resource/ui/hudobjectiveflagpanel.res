@@ -308,13 +308,13 @@
 			"visible"	"0"
 		}
 		"labelText"	"%rounds%"
-		"font"	"NeonVHS"
-		"fgcolor"	"255 225 77 255"
+		"font"	"NeonVHSY"
+		"fgcolor"	"255 255 255 255"
 		"textAlignment"	"center"
 		"xpos"	"c-9"
-		"ypos"	"17.9"
+		"ypos"	"17.4"
 		"wide"	"18"
-		"tall"	"12"
+		"tall"	"13"
 	}
 	"PlayingToBG"
 	{

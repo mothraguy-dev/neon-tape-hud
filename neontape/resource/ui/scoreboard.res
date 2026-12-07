@@ -554,13 +554,13 @@
 		{
 			"ypos"	"428"
 		}
-		"font"	"NeonVHS"
-		"fgcolor"	"NeonYellow"
+		"font"	"NeonVHSY"
+		"fgcolor"	"255 255 255 255"
 		"textAlignment"	"west"
 		"xpos"	"10"
-		"ypos"	"378"
+		"ypos"	"377"
 		"wide"	"300"
-		"tall"	"11"
+		"tall"	"13"
 	}
 	"SpectatorsInQueue"
 	{
@@ -576,13 +576,13 @@
 		{
 			"visible"	"0"
 		}
-		"font"	"NeonVHS"
-		"fgcolor"	"NeonYellow"
+		"font"	"NeonVHSY"
+		"fgcolor"	"255 255 255 255"
 		"textAlignment"	"east"
 		"xpos"	"330"
-		"ypos"	"378"
+		"ypos"	"377"
 		"wide"	"300"
-		"tall"	"11"
+		"tall"	"13"
 	}
 	"ShadedBar"
 	{
@@ -788,7 +788,7 @@
 			"visible"	"1"
 			"wide"	"175"
 		}
-		"font"	"NeonVHS"
+		"font"	"NeonVHSPlain"
 		"fgcolor"	"255 140 40 255"
 		"textAlignment"	"west"
 		"xpos"	"10"
