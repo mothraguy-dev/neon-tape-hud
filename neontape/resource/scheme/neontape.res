@@ -44,7 +44,7 @@ Scheme
 		"NeonVHS"	{ "1" { "name" "VT323"       "tall" "13" "weight" "400" "antialias" "0" } }
 		"NeonVHSBig"	{ "1" { "name" "VT323"       "tall" "18" "weight" "400" "antialias" "0" } }
 		"DefaultVerySmall"	{ "1" { "name" "VT323" "tall" "10" "weight" "400" "antialias" "0" } "2" { "name" "VT323" "tall" "10" "weight" "400" "antialias" "0" } "3" { "name" "VT323" "tall" "10" "weight" "400" "antialias" "0" } "4" { "name" "VT323" "tall" "10" "weight" "400" "antialias" "0" } "5" { "name" "VT323" "tall" "10" "weight" "400" "antialias" "0" } }   // the game's own list headers (the scoreboard's Name, Score, Ping): VHS text like ours, in place of Verdana (all five of the stock entries)
-		"NeonSpec"	{ "1" { "name" "VT323"       "tall" "6" "weight" "400" "antialias" "0" "outline" "1" } }   // names over team-mates while dead: the game leaves 25 screen pixels above their bar
+		"NeonSpec"	{ "1" { "name" "Neon Tape"   "tall" "7" "weight" "400" "antialias" "0" "outline" "1" } }   // names over team-mates while dead: the game leaves 25 screen pixels above their bar, and this font's letters end 70% of the way down its height (7 units = 31 px at 2160 lines: letters end 22 px down)
 		// VCR display digits: DS-Digital Bold Italic (shareware, see resource/fonts/DS-DIGITAL-README.txt)
 		"NeonClock"	{ "1" { "name" "DS-Digital"  "tall" "24" "weight" "700" "italic" "1" "antialias" "1" } }
 		"NeonClockSmall"	{ "1" { "name" "DS-Digital"  "tall" "18" "weight" "700" "italic" "1" "antialias" "1" } }
