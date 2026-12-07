@@ -103,7 +103,7 @@
 		"visible"	"1"
 		"enabled"	"1"
 		"scaleImage"	"1"
-		"image"	"replay/thumbnails/neontape/bar_dropout"
+		"fillcolor"	"16 26 255 255"
 	}
 	"NeonDeck"
 	{

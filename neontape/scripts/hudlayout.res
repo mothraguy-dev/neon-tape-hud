@@ -468,7 +468,7 @@
 		"LineHeight"	"14"
 		"KillStreakBackgroundColor"	"0 0 0 0"
 		"ypos"	"44"
-		"LocalBackgroundColor"	"70 18 90 240"
+		"LocalBackgroundColor"	"120 36 180 245"
 		"BaseBackgroundColor"	"0 0 0 0"
 		"LocalPlayerColor"	"255 225 77 255"
 		"IconColor"	"255 255 255 255"
