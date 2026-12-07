@@ -90,10 +90,6 @@ Scheme
 		"NeonDmg"	{ "1" { "bitmap" "1" "name" "NeonDmg" "scalex" "0.7273" "scaley" "0.7273" } }   // damage numbers: Neon Tape digits, offsets baked in
 		"NeonDmgSmall"	{ "1" { "bitmap" "1" "name" "NeonDmgSmall" "scalex" "0.7273" "scaley" "0.7273" } }
 		// the main menu's panels: slanted white lettering over a dark extrusion (tinted by the label), a gradient heading, small VHS text
-		"NeonSlant"	{ "1" { "bitmap" "1" "name" "NeonSlant" "scalex" "0.7273" "scaley" "0.7273" } }
-		"NeonHead"	{ "1" { "bitmap" "1" "name" "NeonHead" "scalex" "0.7273" "scaley" "0.7273" } }
-		"NeonHead2"	{ "1" { "bitmap" "1" "name" "NeonHead2" "scalex" "0.7273" "scaley" "0.7273" } }
-		"NeonSlantCy"	{ "1" { "bitmap" "1" "name" "NeonSlantCy" "scalex" "0.7273" "scaley" "0.7273" } }
 		"NeonVHSSmall"	{ "1" { "name" "VT323"       "tall" "10" "weight" "400" "antialias" "0" } }
 		"NeonJ24"	{ "1" { "name" "Justice Semi-Italic" "tall" "24" "weight" "400" "antialias" "1" "dropshadow" "1" } }
 		"NeonJ20"	{ "1" { "name" "Justice Semi-Italic" "tall" "20" "weight" "400" "antialias" "1" "dropshadow" "1" } }
@@ -111,7 +107,6 @@ Scheme
 		"NeonRC15"	{ "1" { "name" "Retro Computer" "tall" "15" "weight" "400" "antialias" "0" } }
 		"NeonTapeBig"	{ "1" { "name" "Neon Tape"   "tall" "30" "weight" "400" "antialias" "1" } }
 		"NeonBrush"	{ "1" { "name" "DJ Gross" "tall" "44" "weight" "400" "antialias" "1" "dropshadow" "1" } }
-		"NeonSlot"	{ "1" { "bitmap" "1" "name" "NeonSlot" "scalex" "0.7273" "scaley" "0.7273" } }
 		"NeonVHS14"	{ "1" { "name" "VT323"       "tall" "14" "weight" "400" "antialias" "0" } }
 		"NeonTapeRow"	{ "1" { "name" "Neon Tape"   "tall" "21" "weight" "400" "antialias" "1" } }
 		"NeonVHS26"	{ "1" { "name" "VT323"       "tall" "26" "weight" "400" "antialias" "0" } }
@@ -145,12 +140,7 @@ Scheme
 		"NeonTimer"	"materials/vgui/fonts/neontimer.vbf"
 		"NeonDmg"	"materials/vgui/fonts/neondmg.vbf"
 		"NeonDmgSmall"	"materials/vgui/fonts/neondmgsmall.vbf"
-		"NeonSlant"	"materials/vgui/fonts/neonslant.vbf"
-		"NeonHead"	"materials/vgui/fonts/neonhead.vbf"
 		"NeonTapeHead"	"materials/vgui/fonts/neontapehead.vbf"
-		"NeonSlot"	"materials/vgui/fonts/neonslot.vbf"
-		"NeonHead2"	"materials/vgui/fonts/neonhead2.vbf"
-		"NeonSlantCy"	"materials/vgui/fonts/neonslantcy.vbf"
 		"NeonNumBlu"	"materials/vgui/fonts/neonnumblu.vbf"
 		"NeonNumRed"	"materials/vgui/fonts/neonnumred.vbf"
 	}
