@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.1
+## 1.0.2
 
 ### New
 - **Match start screen.** The metal doors are gone: the map dims between tape bars, each team's roster sits on its own
@@ -40,9 +40,9 @@
 - The Medi Gun loop, the Uber sting and the domination, nemesis and revenge stings are at the same level as the hit
   sounds.
 
-### Installing over 1.0
+### Installing over an earlier version
 Replace both folders, `neontape` and `neontape_extras`. If you use the Casual Preloader, give it the new
 `neontape_extras` and run it again. The `neontape` folder still must not go in the preloader or a VPK.
 
-## 1.0
+## 1.0.1
 First release.
