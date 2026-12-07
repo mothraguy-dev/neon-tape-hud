@@ -35,7 +35,6 @@
 		"tall"	"480"
 		"visible"	"0"
 		"enabled"	"1"
-		"bgcolor_override"	"27 47 214 255"
 		"Background"
 		{
 			"ControlName"	"ImagePanel"
@@ -43,11 +42,11 @@
 			"xpos"	"0"
 			"ypos"	"0"
 			"wide"	"640"
-			"tall"	"480"
-			"visible"	"1"
 			"enabled"	"1"
 			"image"	"stamp_background_map"
 			"scaleImage"	"1"
+			"visible"	"0"
+			"tall"	"0"
 		}
 		"MapImage"
 		{
@@ -176,6 +175,8 @@
 			"enabled"	"1"
 			"fgcolor_override"	"137 191 60 255"
 		}
+		"paintbackground"	"0"
+		"bgcolor_override"	"0 0 0 0"
 	}
 	"OnYourWayLabel"
 	{

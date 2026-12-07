@@ -228,7 +228,7 @@
 	CMainTargetID
 	{
 		"tall"	"26"
-		"ypos"	"176"
+		"ypos"	"156"
 		"fieldName" 	"CMainTargetID"
 		"visible" 	"0"
 		"enabled" 	"1"
@@ -262,7 +262,7 @@
 	CSecondaryTargetID
 	{
 		"tall"	"26"
-		"ypos"	"148"
+		"ypos"	"128"
 		"fieldName" 	"CSecondaryTargetID"
 		"visible" 	"0"
 		"enabled" 	"1"
