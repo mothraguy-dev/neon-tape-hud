@@ -43,8 +43,6 @@
 			"wide"	"f5"
 			"tall"	"f5"
 			"visible"	"1"
-			"PaintBackgroundType"	"2"
-			"border"	"NoBorder"
 			"proportionaltoparent"	"1"
 			"pinCorner"	"2"
 			"HideButton"
@@ -247,6 +245,9 @@
 				"PaintBackgroundType"	"2"
 				"proportionaltoparent"	"1"
 			}
+			"border"	"NeonDeck"
+			"paintborder"	"1"
+			"PaintBackgroundType"	"2"
 		}
 	}
 }
