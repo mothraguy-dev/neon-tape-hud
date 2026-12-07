@@ -234,6 +234,46 @@ Scheme
 			"draw_corner_width"	"5"
 			"draw_corner_height"	"5"
 		}
+		NeonCardBlu
+		{
+			"bordertype"	"scalable_image"
+			"backgroundtype"	"2"
+			"image"	"replay/thumbnails/neontape/card_blu"
+			"src_corner_height"	"2"
+			"src_corner_width"	"2"
+			"draw_corner_width"	"1"
+			"draw_corner_height"	"1"
+		}
+		NeonCardRed
+		{
+			"bordertype"	"scalable_image"
+			"backgroundtype"	"2"
+			"image"	"replay/thumbnails/neontape/card_red"
+			"src_corner_height"	"2"
+			"src_corner_width"	"2"
+			"draw_corner_width"	"1"
+			"draw_corner_height"	"1"
+		}
+		NeonBoardBlu
+		{
+			"bordertype"	"scalable_image"
+			"backgroundtype"	"2"
+			"image"	"replay/thumbnails/neontape/board_blu"
+			"src_corner_height"	"2"
+			"src_corner_width"	"2"
+			"draw_corner_width"	"1"
+			"draw_corner_height"	"1"
+		}
+		NeonBoardRed
+		{
+			"bordertype"	"scalable_image"
+			"backgroundtype"	"2"
+			"image"	"replay/thumbnails/neontape/board_red"
+			"src_corner_height"	"2"
+			"src_corner_width"	"2"
+			"draw_corner_width"	"1"
+			"draw_corner_height"	"1"
+		}
 	}
 	Fonts
 	{

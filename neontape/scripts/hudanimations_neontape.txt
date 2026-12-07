@@ -1372,6 +1372,79 @@ event NeonForceScheme
 	FireCommand 0.0 reloadscheme
 }
 
+// match start: no doors; the map dims between tape bars, the two rosters slide in, the countdown drops in
+event HudMatchStatus_ShowMatchStartDoors
+{
+	SetVisible NeonStartVeil 1 0
+	SetVisible NeonStartVeil 0 9
+	SetVisible NeonStartBarTop 1 0
+	SetVisible NeonStartBarTop 0 9
+	SetVisible NeonStartBarBottom 1 0
+	SetVisible NeonStartBarBottom 0 9
+	SetVisible NeonStartPlay 1 0
+	SetVisible NeonStartPlay 0 9
+	SetVisible NeonStartCh 1 0
+	SetVisible NeonStartCh 0 9
+	SetVisible NeonStartCaption 1 0
+	SetVisible NeonStartCaption 0 9
+	SetVisible BlueTeamPanel 1 0
+	SetVisible RedTeamPanel 1 0
+	SetVisible CountdownLabelShadow 1 0
+	Animate CountdownLabelShadow ypos 133 Linear 0 0
+	Animate CountdownLabelShadow ypos 168 Gain 0.75 0 0.4
+	SetVisible CountdownLabelShadow 0 9.9
+	SetVisible NeonCountA 1 0
+	Animate NeonCountA ypos 128 Linear 0 0
+	Animate NeonCountA ypos 163 Gain 0.75 0 0.4
+	SetVisible NeonCountA 0 9.9
+	SetVisible NeonCountB 1 0
+	Animate NeonCountB ypos 128 Linear 0 0
+	Animate NeonCountB ypos 163 Gain 0.75 0 0.4
+	SetVisible NeonCountB 0 9.9
+	SetVisible CountdownLabel 1 0
+	Animate CountdownLabel ypos 128 Linear 0 0
+	Animate CountdownLabel ypos 163 Gain 0.75 0 0.4
+	SetVisible CountdownLabel 0 9.9
+	SetVisible HudTournamentBG 0 2
+	RunEvent HudTournament_AnimateTeams_In 0.25
+	RunEvent HudTournament_AnimateTeams_Out 7.70
+	RunEvent HudTournament_DoorsCleanup 10
+	SetVisible CountdownBG 1 11
+}
+event HudMatchStatus_ShowCountdown
+{
+	SetVisible CountdownLabelShadow 1 0
+	Animate CountdownLabelShadow ypos 133 Linear 0 0
+	Animate CountdownLabelShadow ypos 168 Gain 0.75 0 0.4
+	SetVisible CountdownLabelShadow 0 9.9
+	SetVisible NeonCountA 1 0
+	Animate NeonCountA ypos 128 Linear 0 0
+	Animate NeonCountA ypos 163 Gain 0.75 0 0.4
+	SetVisible NeonCountA 0 9.9
+	SetVisible NeonCountB 1 0
+	Animate NeonCountB ypos 128 Linear 0 0
+	Animate NeonCountB ypos 163 Gain 0.75 0 0.4
+	SetVisible NeonCountB 0 9.9
+	SetVisible CountdownLabel 1 0
+	Animate CountdownLabel ypos 128 Linear 0 0
+	Animate CountdownLabel ypos 163 Gain 0.75 0 0.4
+	SetVisible CountdownLabel 0 9.9
+}
+event HudTournament_AnimateTeams_In
+{
+	Animate RedTeamPanel xpos c125 Accel 0 0.25
+	Animate BlueTeamPanel xpos c-275 Accel 0 0.25
+}
+// match end: no doors (and no slam of dust without them) before the boards
+event HudMatchStatus_ShowMatchWinDoors
+{
+	SetVisible MatchDoors 0 0
+}
+event HudMatchStatus_ShowMatchWinDoors_NoOpen
+{
+	SetVisible MatchDoors 0 0
+}
+
 // a hit: both arcs' halos flash through the overheal colours and fade
 event DamagedPlayer
 {
