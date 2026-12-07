@@ -44,7 +44,7 @@
 		"ypos"	"52"
 		"wide"	"40"
 		"tall"	"40"
-		"image"	"pve/mvm_timeout_active_large"
+		"image"	"replay/thumbnails/neontape/mbtn_exit"
 		"visible"	"1"
 		"enabled"	"1"
 		"scaleImage"	"1"
