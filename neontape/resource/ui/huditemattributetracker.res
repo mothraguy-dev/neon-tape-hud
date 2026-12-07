@@ -51,8 +51,8 @@
 			"use_proportional_insets"	"1"
 			"TextAlignment"	"north-east"
 			"proportionaltoparent"	"1"
-			"font"	"NeonVHS"
-			"fgcolor_override"	"255 225 77 255"
+			"font"	"NeonVHSY"
+			"fgcolor_override"	"255 255 255 255"
 			"ypos"	"12"
 			"tall"	"12"
 		}

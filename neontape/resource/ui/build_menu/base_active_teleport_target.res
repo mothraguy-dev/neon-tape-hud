@@ -65,7 +65,7 @@
 		"ypos"	"15"
 		"wide"	"40"
 		"tall"	"11"
-		"font"	"NeonVHS"
+		"font"	"NeonVHSPlain"
 		"fgcolor"	"140 150 230 255"
 	}
 	"NumberBg"
@@ -99,8 +99,8 @@
 		"ypos"	"4"
 		"wide"	"20"
 		"tall"	"11"
-		"font"	"NeonVHS"
-		"fgcolor"	"NeonYellow"
+		"font"	"NeonVHSY"
+		"fgcolor"	"255 255 255 255"
 		"textAlignment"	"east"
 	}
 	"NeonTileShadow"

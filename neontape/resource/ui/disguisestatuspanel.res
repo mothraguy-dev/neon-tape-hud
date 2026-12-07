@@ -84,8 +84,8 @@
 		"ypos"	"22"
 		"wide"	"82"
 		"tall"	"12"
-		"font"	"NeonVHS"
-		"fgcolor_override"	"255 225 77 255"
+		"font"	"NeonVHSY"
+		"fgcolor_override"	"255 255 255 255"
 	}
 	"SpectatorGUIHealth"
 	{

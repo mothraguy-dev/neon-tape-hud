@@ -73,14 +73,14 @@
 			"labelText"	"%activepipes%"
 			"xpos"	"48"
 			"wide"	"22"
-			"fgcolor"	"NeonYellow"
+			"fgcolor"	"255 255 255 255"
 			"textAlignment"	"west"
 			"visible"	"1"
 			"enabled"	"1"
 			"ypos"	"1"
 			"zpos"	"5"
 			"tall"	"11"
-			"font"	"NeonVHS"
+			"font"	"NeonVHSY"
 		}
 		"NumPipesLabelDropshadow"
 		{

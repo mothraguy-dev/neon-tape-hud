@@ -398,7 +398,7 @@
 			"visible"	"1"
 			"enabled"	"1"
 			"wrap"	"1"
-			"font"	"NeonVHS"
+			"font"	"NeonVHSPlain"
 			"fgcolor_override"	"200 200 215 255"
 			"xpos"	"8"
 			"ypos"	"16"

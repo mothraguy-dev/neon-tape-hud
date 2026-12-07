@@ -82,8 +82,8 @@
 	}
 	"TargetDataLabel"
 	{
-		"fgcolor"	"NeonYellow"
-		"font"	"NeonVHS"
+		"fgcolor"	"255 255 255 255"
+		"font"	"NeonVHSY"
 		"tall"	"11"
 		"ypos"	"12"
 		"ControlName"	"Label"
@@ -215,10 +215,10 @@
 			"textAlignment"	"North"
 			"dulltext"	"0"
 			"brighttext"	"0"
-			"font"	"NeonVHS"
+			"font"	"NeonVHSY"
 			"ypos"	"14"
 			"tall"	"11"
-			"fgcolor"	"NeonYellow"
+			"fgcolor"	"255 255 255 255"
 		}
 	}
 	"AvatarImage"

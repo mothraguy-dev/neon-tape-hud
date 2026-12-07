@@ -40,7 +40,7 @@
 		"fgcolor_override"	"235 226 202 255"
 		"textinsetx"	"5"
 		"textAlignment"	"north-west"
-		"font"	"NeonVHS"
+		"font"	"NeonVHSPlain"
 	}
 	"AchievementDesc"
 	{
@@ -55,7 +55,7 @@
 		"textinsetx"	"5"
 		"wrap"	"1"
 		"TextAlignment"	"north-west"
-		"font"	"NeonVHS"
+		"font"	"NeonVHSPlain"
 		"fgcolor_override"	"255 225 77 255"
 	}
 	"ProgressBarBG"

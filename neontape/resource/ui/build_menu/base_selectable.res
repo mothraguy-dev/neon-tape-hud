@@ -95,8 +95,8 @@
 		"ypos"	"51"
 		"wide"	"40"
 		"tall"	"12"
-		"font"	"NeonVHS"
-		"fgcolor"	"NeonYellow"
+		"font"	"NeonVHSY"
+		"fgcolor"	"255 255 255 255"
 	}
 	"NeonTileShadow"
 	{

@@ -30,7 +30,7 @@
 			"fieldName"	"TipLabel"
 			"visible"	"1"
 			"enabled"	"1"
-			"font"	"NeonVHS"
+			"font"	"NeonVHSPlain"
 			"fgcolor_override"	"230 230 255 255"
 			"xpos"	"0"
 			"wide"	"114"

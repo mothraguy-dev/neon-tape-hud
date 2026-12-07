@@ -71,12 +71,12 @@
 	
 	"ItemEffectMeterCount"
 	{
-		"font"	"NeonVHS"
+		"font"	"NeonVHSY"
 		"tall"	"11"
 		"zpos"	"5"
 		"ypos"	"1"
 		"textAlignment"	"west"
-		"fgcolor"	"NeonYellow"
+		"fgcolor"	"255 255 255 255"
 		"wide"	"22"
 		"xpos"	"54"
 		"pinCorner"	"0"

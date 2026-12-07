@@ -210,8 +210,8 @@
 				"enabled"	"1"
 				"labelText"	"%nemesisname%"
 				"textAlignment"	"west"
-				"font"	"NeonVHS"
-				"fgcolor_override"	"255 225 77 255"
+				"font"	"NeonVHSY"
+				"fgcolor_override"	"255 255 255 255"
 			}
 			"NemesisLabel2"
 			{
@@ -228,8 +228,8 @@
 				"enabled"	"1"
 				"labelText"	"%nemesisadvice%"
 				"textAlignment"	"west"
-				"font"	"NeonVHS"
-				"fgcolor_override"	"255 225 77 255"
+				"font"	"NeonVHSY"
+				"fgcolor_override"	"255 255 255 255"
 			}
 		}
 		"NeonDeck"

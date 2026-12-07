@@ -36,7 +36,7 @@
 			"dulltext"	"0"
 			"brighttext"	"0"
 			"wrap"	"1"
-			"font"	"NeonVHS"
+			"font"	"NeonVHSPlain"
 			"fgcolor_override"	"25 227 255 255"
 		}
 		"PassedResult"
@@ -56,7 +56,7 @@
 			"wrap"	"1"
 			"fgcolor_override"	"255 255 255 255"
 			"noshortcutsyntax"	"1"
-			"font"	"NeonVHS"
+			"font"	"NeonVHSPlain"
 		}
 		"xpos"	"r160"
 		"ypos"	"150"
@@ -104,7 +104,7 @@
 			"brighttext"	"0"
 			"wrap"	"1"
 			"fgcolor_override"	"128 128 128 255"
-			"font"	"NeonVHS"
+			"font"	"NeonVHSPlain"
 		}
 		"Issue"
 		{
@@ -122,7 +122,7 @@
 			"brighttext"	"0"
 			"wrap"	"1"
 			"noshortcutsyntax"	"1"
-			"font"	"NeonVHS"
+			"font"	"NeonVHSPlain"
 			"fgcolor_override"	"255 225 77 255"
 		}
 		"TargetAvatarImage"
@@ -362,7 +362,7 @@
 			"dulltext"	"0"
 			"brighttext"	"0"
 			"fgcolor_override"	"128 128 128 255"
-			"font"	"NeonVHS"
+			"font"	"NeonVHSPlain"
 		}
 		"VoteBar"
 		{
@@ -454,7 +454,7 @@
 			"dulltext"	"0"
 			"brighttext"	"0"
 			"wrap"	"1"
-			"font"	"NeonVHS"
+			"font"	"NeonVHSPlain"
 			"fgcolor_override"	"255 43 94 255"
 		}
 		"FailedReason"
@@ -473,7 +473,7 @@
 			"brighttext"	"0"
 			"wrap"	"1"
 			"fgcolor_override"	"255 255 255 255"
-			"font"	"NeonVHS"
+			"font"	"NeonVHSPlain"
 		}
 		"xpos"	"r160"
 		"ypos"	"c-80"
@@ -534,7 +534,7 @@
 			"brighttext"	"0"
 			"wrap"	"1"
 			"fgcolor_override"	"200 30 30 255"
-			"font"	"NeonVHS"
+			"font"	"NeonVHSPlain"
 		}
 		"FailedReason"
 		{
@@ -552,7 +552,7 @@
 			"brighttext"	"0"
 			"wrap"	"1"
 			"fgcolor_override"	"255 255 255 255"
-			"font"	"NeonVHS"
+			"font"	"NeonVHSPlain"
 		}
 		"xpos"	"r160"
 		"ypos"	"150"

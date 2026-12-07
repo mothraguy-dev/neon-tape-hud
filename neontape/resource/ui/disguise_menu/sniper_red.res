@@ -64,8 +64,8 @@
 		"zpos"	"5"
 		"wide"	"39"
 		"tall"	"11"
-		"font"	"NeonVHS"
-		"fgcolor"	"NeonYellow"
+		"font"	"NeonVHSY"
+		"fgcolor"	"255 255 255 255"
 		"textAlignment"	"center"
 	}
 	"NumberLabel"
@@ -84,8 +84,8 @@
 		"zpos"	"5"
 		"wide"	"39"
 		"tall"	"11"
-		"font"	"NeonVHS"
-		"fgcolor"	"NeonYellow"
+		"font"	"NeonVHSY"
+		"fgcolor"	"255 255 255 255"
 		"textAlignment"	"center"
 	}
 	"NeonTileShadow"

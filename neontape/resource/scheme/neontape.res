@@ -41,8 +41,15 @@ Scheme
 		"NeonCombo"	{ "1" { "name" "Bullet In Your Head" "tall" "60" "weight" "400" "antialias" "1" } }
 		// team select map name: Shoguns Clan (Chris Hansen, freeware for non-commercial use, see resource/fonts/shogunsclan-README.txt)
 		"NeonScript"	{ "1" { "name" "Shoguns Clan" "tall" "40" "weight" "400" "antialias" "1" "dropshadow" "1" "outline" "1" } }   // one label only: the font's own outline and shadow give it a dark edge
-		"NeonVHS"	{ "1" { "name" "VT323"       "tall" "13" "weight" "400" "antialias" "0" } }
-		"NeonVHSBig"	{ "1" { "name" "VT323"       "tall" "18" "weight" "400" "antialias" "0" } }
+		// the VHS text with the neon split and hard shadow baked in (tools/vhs_fx_fonts.py): white, for a white label; ...Y: yellow, also for a
+		// white label (a label's colour multiplies the split too); ...Plain: the font itself, for running text, buttons and any other colour.
+		// The scale is one texture pixel to a screen pixel at 2160 lines; the letters keep VT323's spacing at 13 and 18 units
+		"NeonVHS"	{ "1" { "bitmap" "1" "name" "NeonVHSFx" "scalex" "0.2424" "scaley" "0.2424" } }
+		"NeonVHSBig"	{ "1" { "bitmap" "1" "name" "NeonVHSBigFx" "scalex" "0.2424" "scaley" "0.2424" } }
+		"NeonVHSY"	{ "1" { "bitmap" "1" "name" "NeonVHSFxY" "scalex" "0.2424" "scaley" "0.2424" } }
+		"NeonVHSBigY"	{ "1" { "bitmap" "1" "name" "NeonVHSBigFxY" "scalex" "0.2424" "scaley" "0.2424" } }
+		"NeonVHSPlain"	{ "1" { "name" "VT323"       "tall" "13" "weight" "400" "antialias" "0" } }
+		"NeonVHSBigPlain"	{ "1" { "name" "VT323"       "tall" "18" "weight" "400" "antialias" "0" } }
 		"DefaultVerySmall"	{ "1" { "name" "VT323" "tall" "10" "weight" "400" "antialias" "0" } "2" { "name" "VT323" "tall" "10" "weight" "400" "antialias" "0" } "3" { "name" "VT323" "tall" "10" "weight" "400" "antialias" "0" } "4" { "name" "VT323" "tall" "10" "weight" "400" "antialias" "0" } "5" { "name" "VT323" "tall" "10" "weight" "400" "antialias" "0" } }   // the game's own list headers (the scoreboard's Name, Score, Ping): VHS text like ours, in place of Verdana (all five of the stock entries)
 		"NeonSpec"	{ "1" { "name" "Neon Tape"   "tall" "7" "weight" "400" "antialias" "0" "outline" "1" } }   // names over team-mates while dead: the game leaves 25 screen pixels above their bar, and this font's letters end 70% of the way down its height (7 units = 31 px at 2160 lines: letters end 22 px down)
 		// VCR display digits: DS-Digital Bold Italic (shareware, see resource/fonts/DS-DIGITAL-README.txt)
@@ -113,6 +120,10 @@ Scheme
 	}
 	BitmapFontFiles
 	{
+		"NeonVHSFx"	"materials/vgui/fonts/neonvhsfx.vbf"
+		"NeonVHSBigFx"	"materials/vgui/fonts/neonvhsbigfx.vbf"
+		"NeonVHSFxY"	"materials/vgui/fonts/neonvhsfxy.vbf"
+		"NeonVHSBigFxY"	"materials/vgui/fonts/neonvhsbigfxy.vbf"
 		"NeonDead"	"materials/vgui/fonts/neondead.vbf"
 		"NeonFeedBmp"	"materials/vgui/fonts/neonfeed.vbf"
 		"NeonWin1Bmp"	"materials/vgui/fonts/neonwin1.vbf"

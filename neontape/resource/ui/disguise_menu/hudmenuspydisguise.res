@@ -99,7 +99,7 @@
 		"ypos"	"1"
 		"wide"	"200"
 		"tall"	"12"
-		"font"	"NeonVHS"
+		"font"	"NeonVHSPlain"
 		"fgcolor"	"140 150 230 255"
 	}
 	"CancelLabel"
@@ -118,7 +118,7 @@
 		"ypos"	"1"
 		"wide"	"196"
 		"tall"	"12"
-		"font"	"NeonVHS"
+		"font"	"NeonVHSPlain"
 		"fgcolor"	"140 150 230 255"
 		"textAlignment"	"east"
 	}
