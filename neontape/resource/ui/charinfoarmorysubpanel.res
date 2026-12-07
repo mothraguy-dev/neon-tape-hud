@@ -239,7 +239,6 @@
 		"PaintBackgroundType"	"2"
 		"paintborder"	"1"
 		"text_ypos"	"20"
-		"text_center"	"1"
 		"model_hide"	"0"
 		"resize_to_text"	"0"
 		"padding_height"	"15"
@@ -256,6 +255,9 @@
 			"inventory_image_type"	"1"
 			"allow_rot"	"0"
 		}
+		"text_xpos"	"0"
+		"text_wide"	"250"
+		"text_center"	"1"
 	}
 	"PrevPageButton"
 	{
