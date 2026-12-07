@@ -20,6 +20,8 @@ This is a fan project. It is not affiliated with or endorsed by Valve, Dennaton 
 
 Made at 5120x2160. Layouts hold from 16:9 to 32:9; 16:10 has a few rough edges; 4:3 is not supported.
 
+What changed in each version is in [CHANGELOG.md](CHANGELOG.md).
+
 ## Install
 
 The download has two folders:
