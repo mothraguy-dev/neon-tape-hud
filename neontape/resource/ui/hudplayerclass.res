@@ -250,8 +250,8 @@
 			"font"	"NeonVHS"
 			"fgcolor"	"NeonWhite"
 			"xpos"	"10"
-			"ypos"	"2"
-			"tall"	"12"
+			"ypos"	"1.5"
+			"tall"	"13"
 			"textAlignment"	"west"
 		}
 		"CarryingLabelDropShadow"

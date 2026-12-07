@@ -63,7 +63,7 @@
 		"xpos"	"56"
 		"ypos"	"12"
 		"wide"	"82"
-		"tall"	"12"
+		"tall"	"13"
 		"font"	"NeonVHS"
 		"fgcolor_override"	"255 255 255 255"
 	}
@@ -83,7 +83,7 @@
 		"xpos"	"56"
 		"ypos"	"22"
 		"wide"	"82"
-		"tall"	"12"
+		"tall"	"13"
 		"font"	"NeonVHSY"
 		"fgcolor_override"	"255 255 255 255"
 	}
@@ -128,10 +128,10 @@
 		"font"	"NeonVHS"
 		"fgcolor"	"NeonWhite"
 		"xpos"	"10"
-		"ypos"	"1"
+		"ypos"	"0"
 		"zpos"	"1"
 		"wide"	"70"
-		"tall"	"11"
+		"tall"	"13"
 		"visible"	"1"
 		"enabled"	"1"
 	}
@@ -144,10 +144,10 @@
 		"fgcolor"	"NeonWhite"
 		"textAlignment"	"east"
 		"xpos"	"100"
-		"ypos"	"1"
+		"ypos"	"0"
 		"zpos"	"1"
 		"wide"	"36"
-		"tall"	"11"
+		"tall"	"13"
 		"visible"	"1"
 		"enabled"	"1"
 	}

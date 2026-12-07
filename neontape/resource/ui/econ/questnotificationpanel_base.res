@@ -30,15 +30,15 @@
 				"fieldName"	"ItemName"
 				"labeltext"	"#QuestNotification_Incoming"
 				"xpos"	"0"
+				"ypos"	"cs-0.5"
 				"wide"	"f0"
-				"tall"	"18"
 				"zpos"	"4"
 				"textinsetx"	"5"
 				"TextAlignment"	"east"
 				"proportionaltoparent"	"1"
 				"font"	"NeonVHS"
 				"fgcolor_override"	"255 255 255 255"
-				"ypos"	"cs-0.5-1"
+				"tall"	"26"
 			}
 			"CharacterImage"
 			{

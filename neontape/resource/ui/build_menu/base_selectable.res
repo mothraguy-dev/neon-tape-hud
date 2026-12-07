@@ -29,9 +29,9 @@
 		"dulltext"	"0"
 		"brighttext"	"0"
 		"xpos"	"10"
-		"ypos"	"4"
+		"ypos"	"3"
 		"wide"	"60"
-		"tall"	"11"
+		"tall"	"13"
 		"font"	"NeonVHS"
 		"fgcolor"	"NeonWhite"
 	}
@@ -92,9 +92,9 @@
 		"labelText"	"%metal%"
 		"textAlignment"	"Left"
 		"xpos"	"36"
-		"ypos"	"51"
+		"ypos"	"50.5"
 		"wide"	"40"
-		"tall"	"12"
+		"tall"	"13"
 		"font"	"NeonVHSY"
 		"fgcolor"	"255 255 255 255"
 	}

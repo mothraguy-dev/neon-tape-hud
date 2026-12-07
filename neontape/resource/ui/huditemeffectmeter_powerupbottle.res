@@ -37,9 +37,9 @@
 	"ItemEffectMeterLabel"
 	{
 		"font"	"NeonVHS"
-		"tall"	"11"
+		"tall"	"13"
 		"zpos"	"5"
-		"ypos"	"1"
+		"ypos"	"0"
 		"textAlignment"	"west"
 		"fgcolor"	"NeonWhite"
 		"wide"	"46"
@@ -81,9 +81,9 @@
 	"ItemEffectMeterCount"
 	{
 		"font"	"NeonVHSY"
-		"tall"	"11"
+		"tall"	"13"
 		"zpos"	"5"
-		"ypos"	"1"
+		"ypos"	"0"
 		"textAlignment"	"west"
 		"fgcolor"	"255 255 255 255"
 		"wide"	"22"

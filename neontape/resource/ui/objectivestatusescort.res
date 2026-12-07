@@ -129,8 +129,8 @@
 			"fgcolor_override"	"255 255 255 255"
 			"xpos"	"0"
 			"wide"	"30"
-			"tall"	"11"
-			"ypos"	"18"
+			"tall"	"13"
+			"ypos"	"17"
 			"zpos"	"4"
 		}
 		"EscortItemImage"
@@ -251,9 +251,9 @@
 			"fgcolor_override"	"255 255 255 255"
 			"xpos"	"0"
 			"wide"	"30"
-			"tall"	"11"
+			"tall"	"13"
 			"textAlignment"	"center"
-			"ypos"	"18"
+			"ypos"	"17"
 			"zpos"	"4"
 		}
 		"Blocked"

@@ -13,9 +13,9 @@
 	"ChargeLabel"
 	{
 		"font"	"NeonVHS"
-		"tall"	"11"
+		"tall"	"13"
 		"zpos"	"5"
-		"ypos"	"1"
+		"ypos"	"0"
 		"textAlignment"	"west"
 		"fgcolor"	"NeonWhite"
 		"wide"	"68"
@@ -36,9 +36,9 @@
 	"IndividualChargesLabel"
 	{
 		"font"	"NeonVHS"
-		"tall"	"11"
+		"tall"	"13"
 		"zpos"	"5"
-		"ypos"	"1"
+		"ypos"	"0"
 		"textAlignment"	"west"
 		"fgcolor"	"NeonWhite"
 		"wide"	"68"

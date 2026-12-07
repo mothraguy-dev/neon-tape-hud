@@ -64,7 +64,7 @@
 	"TargetNameLabel"
 	{
 		"font"	"NeonVHS"
-		"tall"	"12"
+		"tall"	"13"
 		"ypos"	"2"
 		"ControlName"	"Label"
 		"fieldName"	"TargetNameLabel"
@@ -84,8 +84,8 @@
 	{
 		"fgcolor"	"255 255 255 255"
 		"font"	"NeonVHSY"
-		"tall"	"11"
-		"ypos"	"12"
+		"tall"	"13"
+		"ypos"	"11"
 		"ControlName"	"Label"
 		"fieldName"	"TargetDataLabel"
 		"xpos"	"8"
@@ -217,7 +217,7 @@
 			"brighttext"	"0"
 			"font"	"NeonVHSY"
 			"ypos"	"14"
-			"tall"	"11"
+			"tall"	"13"
 			"fgcolor"	"255 255 255 255"
 		}
 	}

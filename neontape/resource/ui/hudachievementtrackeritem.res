@@ -21,7 +21,7 @@
 		"xpos"	"5"
 		"ypos"	"0"
 		"wide"	"270"
-		"tall"	"10"
+		"tall"	"13"
 		"zpos"	"4"
 		"textinsetx"	"5"
 		"textAlignment"	"north-west"

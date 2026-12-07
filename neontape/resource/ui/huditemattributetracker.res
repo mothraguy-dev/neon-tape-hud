@@ -37,7 +37,7 @@
 			"font"	"NeonVHS"
 			"fgcolor_override"	"255 255 255 255"
 			"ypos"	"2"
-			"tall"	"12"
+			"tall"	"13"
 		}
 		"CallToAction"
 		{
@@ -54,7 +54,7 @@
 			"font"	"NeonVHSY"
 			"fgcolor_override"	"255 255 255 255"
 			"ypos"	"12"
-			"tall"	"12"
+			"tall"	"13"
 		}
 		"Image"
 		{

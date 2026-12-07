@@ -46,9 +46,9 @@
 		"fgcolor"	"255 255 255 255"
 		"textAlignment"	"west"
 		"xpos"	"c-76"
-		"ypos"	"171"
+		"ypos"	"169.5"
 		"wide"	"253"
-		"tall"	"15"
+		"tall"	"18"
 	}
 	"MapInfoText"
 	{
