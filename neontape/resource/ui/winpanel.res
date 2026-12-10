@@ -45,10 +45,12 @@
 			"fgcolor"	"255 255 255 255"
 			"xpos"	"65"
 			"ypos"	"0"
-			"wide"	"80"
 			"tall"	"30"
 			"textAlignment"	"north-east"
 			"visible"	"1"
+			"wide"	"88"
+			"textinsetx"	"8"
+			"use_proportional_insets"	"1"
 		}
 		"BlueTeamScore"
 		{
@@ -63,10 +65,12 @@
 			"fgcolor"	"255 255 255 255"
 			"xpos"	"148"
 			"ypos"	"0"
-			"wide"	"40"
 			"tall"	"30"
 			"textAlignment"	"north-east"
 			"visible"	"1"
+			"wide"	"48"
+			"textinsetx"	"8"
+			"use_proportional_insets"	"1"
 		}
 		"BlueTeamScoreDropshadow"
 		{
@@ -506,12 +510,14 @@
 		"font"	"NeonWin1"
 		"xpos"	"c-73"
 		"ypos"	"316"
-		"wide"	"200"
 		"tall"	"22"
 		"zpos"	"5"
 		"textAlignment"	"north-east"
 		"fgcolor"	"255 255 255 255"
 		"visible"	"1"
+		"wide"	"208"
+		"textinsetx"	"8"
+		"use_proportional_insets"	"1"
 	}
 	"Player2Badge"
 	{
@@ -593,12 +599,14 @@
 		"font"	"NeonWin2"
 		"xpos"	"c-73"
 		"ypos"	"339"
-		"wide"	"200"
 		"tall"	"22"
 		"zpos"	"5"
 		"textAlignment"	"north-east"
 		"fgcolor"	"255 255 255 255"
 		"visible"	"1"
+		"wide"	"208"
+		"textinsetx"	"8"
+		"use_proportional_insets"	"1"
 	}
 	"Player3Badge"
 	{
@@ -680,12 +688,14 @@
 		"font"	"NeonWin3"
 		"xpos"	"c-73"
 		"ypos"	"362"
-		"wide"	"200"
 		"tall"	"22"
 		"zpos"	"5"
 		"textAlignment"	"north-east"
 		"fgcolor"	"255 255 255 255"
 		"visible"	"1"
+		"wide"	"208"
+		"textinsetx"	"8"
+		"use_proportional_insets"	"1"
 	}
 	"KillStreakLeaderLabel"
 	{

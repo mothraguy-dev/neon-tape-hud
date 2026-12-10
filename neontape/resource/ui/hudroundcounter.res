@@ -19,19 +19,19 @@
 
 		"RoundIndicatorPanel_kv"
 		{
-			"ypos"				"4"
-			"wide"				"6"
-			"tall"				"6"
+			"ypos"				"2"
+			"wide"				"7"
+			"tall"				"7"
 			"zpos"				"7"
-			"image"				"../hud/comp_round_counter_dot_bg"
+			"image"				"replay/thumbnails/neontape/light_off"
 			"scaleimage"		"1"
 		}
 
 		"RoundWinPanelRed_kv"
 		{
-			"ypos"				"-2"
-			"wide"				"17"
-			"tall"				"17"
+			"ypos"				"2"
+			"wide"				"7"
+			"tall"				"7"
 			"zpos"				"8"
 			"image"				"replay/thumbnails/neontape/light_red"
 			"scaleimage"		"1"
@@ -39,9 +39,9 @@
 
 		"RoundWinPanelBlue_kv"
 		{
-			"ypos"				"-2"
-			"wide"				"17"
-			"tall"				"17"
+			"ypos"				"2"
+			"wide"				"7"
+			"tall"				"7"
 			"zpos"				"8"
 			"image"				"replay/thumbnails/neontape/light_blu"
 			"scaleimage"		"1"

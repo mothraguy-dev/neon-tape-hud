@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.1.1
+
+### Fixed
+- The casual map list's tick boxes were inside out (ticked maps looked empty, unticked ones filled), and radio
+  buttons had vanished, which left the map rating screen without its choices.
+- The map rating screen has its box back.
+- The HUD OPTIONS menu: CENTER and CORNER have identical tick boxes, and tick box outlines are white again.
+- Score card digits are no longer cut off on their right edge.
+- The round lights on the timer deck are small squares on its team stripe; rounds not yet won no longer show the
+  game's grey circle.
+
+### Installing over 1.1
+Replace the `neontape` folder. `neontape_extras` has not changed. Restart the game fully afterwards.
+
 ## 1.1
 
 ### New

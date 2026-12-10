@@ -9,14 +9,12 @@
 			{
 				"ControlName"	"CExLabel"
 				"fieldName"	"TextLabel"
-				"font"	"NeonRC11"
+				"font"	"NeonTapeRow"
 				"labelText"	"#TF_SurveyQuestion_MatchQuality"
 				"textAlignment"	"north"
 				"xpos"	"cs-0.5"
-				"ypos"	"15"
 				"zpos"	"1000"
 				"wide"	"p0.85"
-				"tall"	"30"
 				"autoResize"	"0"
 				"pinCorner"	"0"
 				"visible"	"1"
@@ -25,13 +23,14 @@
 				"centerwrap"	"1"
 				"fgcolor_override"	"255 255 255 255"
 				"proportionaltoparent"	"1"
+				"ypos"	"12"
+				"tall"	"32"
 			}
 			"SelectionGroup"
 			{
 				"ControlName"	"EditablePanel"
 				"fieldName"	"SelectionGroup"
 				"xpos"	"cs-0.5"
-				"ypos"	"50"
 				"zpos"	"-1"
 				"wide"	"350"
 				"tall"	"50"
@@ -84,6 +83,7 @@
 					"font"	"NeonRC9"
 					"textAlignment"	"center"
 					"associate"	"Radio0"
+					"fgcolor_override"	"255 255 255 255"
 				}
 				"Radio1"
 				{
@@ -115,6 +115,7 @@
 					"labelText"	"#TF_SurveyQuestion_Rating1"
 					"font"	"NeonRC9"
 					"textAlignment"	"center"
+					"fgcolor_override"	"255 255 255 255"
 				}
 				"Radio2"
 				{
@@ -147,6 +148,7 @@
 					"font"	"NeonRC9"
 					"textAlignment"	"center"
 					"default"	"1"
+					"fgcolor_override"	"255 255 255 255"
 				}
 				"Radio3"
 				{
@@ -178,6 +180,7 @@
 					"labelText"	"#TF_SurveyQuestion_Rating3"
 					"font"	"NeonRC9"
 					"textAlignment"	"center"
+					"fgcolor_override"	"255 255 255 255"
 				}
 				"Radio4"
 				{
@@ -209,7 +212,9 @@
 					"labelText"	"#TF_SurveyQuestion_Rating4"
 					"font"	"NeonRC9"
 					"textAlignment"	"center"
+					"fgcolor_override"	"255 255 255 255"
 				}
+				"ypos"	"66"
 			}
 			"SubmitButton"
 			{
@@ -221,7 +226,6 @@
 				"wide"	"130"
 				"tall"	"25"
 				"labelText"	"#AbuseReport_Submit"
-				"font"	"NeonRC11Plain"
 				"textAlignment"	"center"
 				"Command"	"submit"
 				"sound_depressed"	"UI/buttonclick.wav"
@@ -249,6 +253,7 @@
 				"image_drawcolor"	"255 255 255 255"
 				"image_armedcolor"	"255 225 77 255"
 				"image_depressedcolor"	"255 225 77 255"
+				"font"	"NeonRC15"
 				"fgcolor"	"255 255 255 255"
 				"border_selected"	"NoBorder"
 				"border_disabled"	"NoBorder"

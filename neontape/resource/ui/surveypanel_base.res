@@ -7,10 +7,8 @@
 		"ypos"	"cs-0.5"
 		"zpos"	"50"
 		"wide"	"400"
-		"tall"	"150"
 		"visible"	"1"
 		"PaintBackgroundType"	"0"
-		"border"	"NoBorder"
 		"proportionaltoparent"	"1"
 		"QuestionContainer"
 		{
@@ -44,7 +42,7 @@
 				"tall"	"25"
 				"visible"	"1"
 				"enabled"	"1"
-				"font"	"NeonRC11"
+				"font"	"NeonTapeRow"
 				"fgcolor_override"	"255 255 255 255"
 				"textAlignment"	"center"
 				"labelText"	"#TF_SurveyQuestion_Submitting"
@@ -86,7 +84,7 @@
 				"tall"	"25"
 				"visible"	"1"
 				"enabled"	"1"
-				"font"	"NeonRC11Plain"
+				"font"	"NeonTapeRow"
 				"fgcolor_override"	"255 225 77 255"
 				"textAlignment"	"center"
 				"labelText"	"#TF_SurveyQuestion_ThankYouTitle"
@@ -103,7 +101,7 @@
 				"tall"	"50"
 				"visible"	"1"
 				"enabled"	"1"
-				"font"	"NeonRC11"
+				"font"	"NeonTapeRow"
 				"fgcolor_override"	"255 255 255 255"
 				"textAlignment"	"center"
 				"wrap"	"0"
@@ -176,5 +174,9 @@
 			"border_selected"	"NoBorder"
 			"border_disabled"	"NoBorder"
 		}
+		"border"	"NeonDeck"
+		"paintborder"	"1"
+		"paintbackground"	"0"
+		"tall"	"165"
 	}
 }

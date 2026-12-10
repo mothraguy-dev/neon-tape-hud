@@ -113,9 +113,8 @@ Scheme
 		// make_res.py gives every other control, and any label that is not white, the Plain one
 		"NeonRC9"	{ "1" { "bitmap" "1" "name" "NeonRC9Fx" "scalex" "0.2424" "scaley" "0.2424" } }
 		"NeonRC11"	{ "1" { "bitmap" "1" "name" "NeonRC11Fx" "scalex" "0.2424" "scaley" "0.2424" } }
-		// the symbol font of a small tick box ("smallcheckimage" 1): ours, whose box is ticked while its setting is OFF
-		// (tools/lamp_font.py). "symbol" and "range" are given so the stock entry's own do not come through the #base merge
-		"MarlettSmall"	{ "1" { "name" "Neon Lamp" "tall" "20" "weight" "0" "symbol" "0" "range" "0x0000 0x007F" "antialias" "0" } }
+		// the tick of the HUD OPTIONS menu's two boxes (tools/tick_font.py), the size of the game's Marlett tick box
+		"NeonTickMark"	{ "1" { "name" "Neon Tick" "tall" "20" "weight" "0" "antialias" "0" } }
 		"NeonRC9Plain"	{ "1" { "name" "Retro Computer" "tall" "9" "weight" "400" "antialias" "0" } }
 		"NeonRC11Plain"	{ "1" { "name" "Retro Computer" "tall" "11" "weight" "400" "antialias" "0" } }
 		"NeonRC15"	{ "1" { "name" "Retro Computer" "tall" "15" "weight" "400" "antialias" "0" } }
@@ -163,7 +162,7 @@ Scheme
 	CustomFontFiles
 	{
 		"neon1" { "font" "resource/fonts/neontape.ttf"      "name" "Neon Tape" }
-		"neonlamp" { "font" "resource/fonts/neontick2.ttf" "name" "Neon Lamp" }
+		"neontick" { "font" "resource/fonts/neontick3.ttf" "name" "Neon Tick" }
 		"neon2" { "font" "resource/fonts/neontape_l.ttf"    "name" "Neon Tape L" }
 		"neon3" { "font" "resource/fonts/neontape_r.ttf"    "name" "Neon Tape R" }
 		"neon5" { "font" "resource/fonts/BulletInYourHead.ttf" "name" "Bullet In Your Head" }
