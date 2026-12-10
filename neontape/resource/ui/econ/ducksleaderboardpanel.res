@@ -83,7 +83,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"	"Title"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"labelText"	"%description%"
 			"textAlignment"	"north"
 			"xpos"	"p0.05"
@@ -154,7 +154,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"	"TipLabel"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"labelText"	"%tiptext%"
 			"textAlignment"	"center"
 			"xpos"	"20"

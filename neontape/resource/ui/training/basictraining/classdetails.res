@@ -81,7 +81,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"	"DescLabel"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"labelText"	"%description%"
 			"textAlignment"	"left"
 			"xpos"	"10"
@@ -98,7 +98,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"	"WeaponSetLabel"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"labelText"	"#TR_StandardWeaponSet"
 			"textAlignment"	"center"
 			"xpos"	"10"

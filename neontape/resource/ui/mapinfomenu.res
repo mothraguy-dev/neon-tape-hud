@@ -100,7 +100,7 @@
 		"brighttext"	"0"
 		"command"	"continue"
 		"default"	"1"
-		"font"	"MenuSmallFont"
+		"font"	"NeonRC11Plain"
 		"fgcolor"	"Black"
 		"xpos"	"r180"
 		"ypos"	"441"

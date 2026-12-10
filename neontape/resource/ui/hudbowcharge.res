@@ -59,7 +59,7 @@
 		"textAlignment"	"west"
 		"visible"	"1"
 		"enabled"	"1"
-		"ypos"	"0"
+		"ypos"	"-1"
 		"zpos"	"5"
 		"tall"	"13"
 		"font"	"NeonVHS"

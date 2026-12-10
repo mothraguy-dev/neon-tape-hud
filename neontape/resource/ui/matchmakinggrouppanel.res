@@ -34,7 +34,7 @@
 		"smallcheckimage"	"1"
 		"sound_depressed"	"UI/buttonclickrelease.wav"
 		"button_activation_type"	"1"
-		"font"	"NeonRC11"
+		"font"	"NeonRC11Plain"
 		"fgcolor"	"255 225 77 255"
 	}
 }

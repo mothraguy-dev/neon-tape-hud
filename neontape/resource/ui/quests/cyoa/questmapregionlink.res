@@ -45,7 +45,7 @@
 			"auto_wide_tocontents"	"0"
 			"armedFgColor_override"	"QuestMap_ActiveOrange"
 			"paintbackground"	"0"
-			"font"	"NeonRC11"
+			"font"	"NeonRC11Plain"
 		}
 		"WhiteLine"
 		{

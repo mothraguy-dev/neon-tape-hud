@@ -86,7 +86,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"	"SubTitleLabel"
-			"font"	"NeonRC11"
+			"font"	"NeonRC11Plain"
 			"labelText"	"%subtitle%"
 			"textAlignment"	"center"
 			"xpos"	"0"

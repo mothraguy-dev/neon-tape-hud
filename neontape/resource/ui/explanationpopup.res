@@ -4,7 +4,7 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"	"TitleLabel"
-		"font"	"NeonRC11"
+		"font"	"NeonRC11Plain"
 		"labelText"	"%title%"
 		"textAlignment"	"north"
 		"xpos"	"cs-0.5"
@@ -24,7 +24,7 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"	"TextLabel"
-		"font"	"NeonRC9"
+		"font"	"NeonRC9Plain"
 		"labelText"	"%body%"
 		"textAlignment"	"north-west"
 		"xpos"	"cs-0.5"
@@ -233,7 +233,7 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"	"PositionLabel"
-		"font"	"NeonRC11"
+		"font"	"NeonRC11Plain"
 		"labelText"	"%explanationnumber%"
 		"textAlignment"	"center"
 		"xpos"	"cs-0.5"

@@ -84,8 +84,8 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"	"WeaponTauntLabel"
-		"font"	"Default"
-		"ypos"	"49"
+		"font"	"NeonVHS"
+		"ypos"	"43"
 		"zpos"	"2"
 		"autoResize"	"0"
 		"pinCorner"	"0"
@@ -97,14 +97,14 @@
 		"brighttext"	"0"
 		"xpos"	"9999"
 		"wide"	"1"
-		"tall"	"1"
+		"tall"	"13"
 	}
 	"CancelLabel"
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"	"CancelLabel"
-		"font"	"Default"
-		"ypos"	"49"
+		"font"	"NeonVHS"
+		"ypos"	"43"
 		"zpos"	"2"
 		"autoResize"	"0"
 		"pinCorner"	"0"
@@ -116,7 +116,7 @@
 		"brighttext"	"0"
 		"xpos"	"9999"
 		"wide"	"1"
-		"tall"	"1"
+		"tall"	"13"
 	}
 	"TauntModelPanel1"
 	{
@@ -175,7 +175,7 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"	"NumberLabel1"
-		"font"	"Default"
+		"font"	"NeonVHSPlain"
 		"fgcolor"	"Black"
 		"ypos"	"140"
 		"zpos"	"5"
@@ -248,7 +248,7 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"	"NumberLabel2"
-		"font"	"Default"
+		"font"	"NeonVHSPlain"
 		"fgcolor"	"Black"
 		"ypos"	"140"
 		"zpos"	"5"
@@ -321,7 +321,7 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"	"NumberLabel3"
-		"font"	"Default"
+		"font"	"NeonVHSPlain"
 		"fgcolor"	"Black"
 		"ypos"	"140"
 		"zpos"	"5"
@@ -394,7 +394,7 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"	"NumberLabel4"
-		"font"	"Default"
+		"font"	"NeonVHSPlain"
 		"fgcolor"	"Black"
 		"ypos"	"140"
 		"zpos"	"5"
@@ -467,7 +467,7 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"	"NumberLabel5"
-		"font"	"Default"
+		"font"	"NeonVHSPlain"
 		"fgcolor"	"Black"
 		"ypos"	"140"
 		"zpos"	"5"
@@ -540,7 +540,7 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"	"NumberLabel6"
-		"font"	"Default"
+		"font"	"NeonVHSPlain"
 		"fgcolor"	"Black"
 		"ypos"	"140"
 		"zpos"	"5"
@@ -613,7 +613,7 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"	"NumberLabel7"
-		"font"	"Default"
+		"font"	"NeonVHSPlain"
 		"fgcolor"	"Black"
 		"ypos"	"140"
 		"zpos"	"5"
@@ -686,7 +686,7 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"	"NumberLabel8"
-		"font"	"Default"
+		"font"	"NeonVHSPlain"
 		"fgcolor"	"Black"
 		"ypos"	"140"
 		"zpos"	"5"

@@ -155,7 +155,7 @@
 		"enabled"	"1"
 		"tabPosition"	"0"
 		"labelText"	"#NextItem"
-		"font"	"NeonRC9"
+		"font"	"NeonRC9Plain"
 		"textAlignment"	"center"
 		"dulltext"	"0"
 		"brighttext"	"0"
@@ -202,7 +202,7 @@
 		"enabled"	"1"
 		"tabPosition"	"0"
 		"labelText"	"#PreviousItem"
-		"font"	"NeonRC9"
+		"font"	"NeonRC9Plain"
 		"textAlignment"	"center"
 		"dulltext"	"0"
 		"brighttext"	"0"
@@ -407,7 +407,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"	"TipLabel"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"labelText"	"#DiscardItem"
 			"textAlignment"	"center"
 			"xpos"	"12"
@@ -440,7 +440,9 @@
 		"visible"	"1"
 		"enabled"	"1"
 		"fgcolor_override"	"255 225 77 255"
-		"bgcolor_override"	"27 47 214 255"
+		"border"	"NeonDeck"
+		"paintborder"	"1"
+		"paintbackground"	"0"
 	}
 	"ScoreEntry"
 	{

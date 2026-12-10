@@ -57,7 +57,7 @@
 		"dulltext"	"0"
 		"brighttext"	"0"
 		"wrap"	"0"
-		"font"	"NeonRC9"
+		"font"	"NeonRC9Plain"
 		"fgcolor_override"	"86 78 68 255"
 		"mouseinputenabled"	"0"
 	}

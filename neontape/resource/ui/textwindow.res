@@ -96,7 +96,7 @@
 		"wrap"	"0"
 		"command"	"okay"
 		"default"	"1"
-		"font"	"MenuSmallFont"
+		"font"	"NeonRC11Plain"
 		"xpos"	"r180"
 		"ypos"	"441"
 		"wide"	"150"

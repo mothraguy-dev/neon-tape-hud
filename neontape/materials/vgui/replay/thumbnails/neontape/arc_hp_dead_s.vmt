@@ -1,6 +1,6 @@
 "UnlitGeneric"
 {
-	"$basetexture" "vgui/replay/thumbnails/neontape/arc_hit_r"
+	"$basetexture" "vgui/replay/thumbnails/neontape/arc_hp_dead_s"
 	"$vertexcolor" 1
 	"$translucent" 1
 	"$vertexalpha" 1

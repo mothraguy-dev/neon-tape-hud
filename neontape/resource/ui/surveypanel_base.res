@@ -86,7 +86,7 @@
 				"tall"	"25"
 				"visible"	"1"
 				"enabled"	"1"
-				"font"	"NeonRC11"
+				"font"	"NeonRC11Plain"
 				"fgcolor_override"	"255 225 77 255"
 				"textAlignment"	"center"
 				"labelText"	"#TF_SurveyQuestion_ThankYouTitle"

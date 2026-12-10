@@ -35,7 +35,7 @@
 			"PaintBackgroundType"	"2"
 			"attriblabel"
 			{
-				"font"	"NeonRC9"
+				"font"	"NeonRC9Plain"
 				"visible"	"0"
 			}
 			"itemmodelpanel"
@@ -50,7 +50,7 @@
 			"model_center_x"	"1"
 			"model_xpos"	"0"
 			"model_ypos"	"8"
-			"model_wide"	"88"
+			"model_wide"	"56"
 			"model_tall"	"42"
 			"text_center"	"1"
 			"text_xpos"	"6"
@@ -99,7 +99,7 @@
 			"image_drawcolor"	"255 255 255 255"
 			"image_armedcolor"	"255 225 77 255"
 			"image_depressedcolor"	"255 225 77 255"
-			"font"	"NeonRC11"
+			"font"	"NeonRC11Plain"
 			"fgcolor"	"255 255 255 255"
 			"border_selected"	"NoBorder"
 			"border_disabled"	"NoBorder"
@@ -113,7 +113,7 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"	"CaratLabel"
-		"font"	"NeonRC9"
+		"font"	"NeonRC9Plain"
 		"labelText"	">>"
 		"textAlignment"	"west"
 		"ypos"	"20"
@@ -149,7 +149,7 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"	"TauntCaratLabel"
-		"font"	"NeonRC9"
+		"font"	"NeonRC9Plain"
 		"labelText"	">>"
 		"textAlignment"	"west"
 		"ypos"	"20"
@@ -253,7 +253,7 @@
 		"padding_height"	"15"
 		"attriblabel"
 		{
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"xpos"	"0"
 			"ypos"	"0"
 			"zpos"	"2"
@@ -273,7 +273,7 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"	"PassiveAttribsLabel"
-		"font"	"NeonRC9"
+		"font"	"NeonRC9Plain"
 		"xpos"	"c-135"
 		"ypos"	"120"
 		"zpos"	"0"
@@ -343,7 +343,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"	"TextLabel"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"labelText"	"#ClassLoadoutItemPresetsExplanation_Text"
 			"textAlignment"	"north-west"
 			"xpos"	"20"
@@ -616,7 +616,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"	"TextLabel"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"labelText"	"#ClassLoadoutTauntsExplanation_Text"
 			"textAlignment"	"north-west"
 			"xpos"	"20"

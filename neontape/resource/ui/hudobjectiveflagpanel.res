@@ -492,7 +492,7 @@
 		"enabled"	"1"
 		"textAlignment"	"center"
 		"labelText"	"%redscore%"
-		"font"	"HudFontMediumBold"
+		"font"	"NeonTapeRow"
 		"fgcolor"	"TanLight"
 	}
 	"SpecCarriedImage"

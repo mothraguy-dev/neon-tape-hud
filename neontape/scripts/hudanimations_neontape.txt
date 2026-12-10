@@ -20,111 +20,146 @@ event NeonShowLowAmmoImage
 }
 event NeonStaticHP
 {
-	Animate NeonHP0A0 xpos 58 Linear 2.60 0.01
-	Animate NeonHP0A0 xpos 50 Linear 2.65 0.01
-	Animate NeonHP0A0 xpos 50 Linear 2.70 0.01
-	Animate NeonHP0A1 xpos 51 Linear 0.00 0.02
-	Animate NeonHP0A1 xpos 50 Linear 0.07 0.02
-	Animate NeonHP0A1 xpos 49 Linear 1.30 0.02
-	Animate NeonHP0A1 xpos 50 Linear 1.37 0.02
-	Animate NeonHP0A1 xpos 49 Linear 2.60 0.01
-	Animate NeonHP0A1 xpos 58 Linear 2.65 0.01
-	Animate NeonHP0A1 xpos 50 Linear 2.70 0.01
-	Animate NeonHP0A2 xpos 56 Linear 2.60 0.01
-	Animate NeonHP0A2 xpos 48 Linear 2.65 0.01
-	Animate NeonHP0A2 xpos 50 Linear 2.70 0.01
-	Animate NeonHP0B0 xpos 48 Linear 2.60 0.01
-	Animate NeonHP0B0 xpos 40 Linear 2.65 0.01
-	Animate NeonHP0B0 xpos 46 Linear 2.70 0.01
-	Animate NeonHP0B1 xpos 45 Linear 0.00 0.02
-	Animate NeonHP0B1 xpos 46 Linear 0.07 0.02
-	Animate NeonHP0B1 xpos 47 Linear 1.30 0.02
-	Animate NeonHP0B1 xpos 46 Linear 1.37 0.02
-	Animate NeonHP0B1 xpos 39 Linear 2.60 0.01
-	Animate NeonHP0B1 xpos 48 Linear 2.65 0.01
-	Animate NeonHP0B1 xpos 46 Linear 2.70 0.01
-	Animate NeonHP0B2 xpos 46 Linear 2.60 0.01
-	Animate NeonHP0B2 xpos 38 Linear 2.65 0.01
-	Animate NeonHP0B2 xpos 46 Linear 2.70 0.01
-	Animate NeonHP0W0 xpos 53 Linear 2.60 0.01
-	Animate NeonHP0W0 xpos 45 Linear 2.65 0.01
-	Animate NeonHP0W0 xpos 48 Linear 2.70 0.01
-	Animate NeonHP0W1 xpos 44 Linear 2.60 0.01
-	Animate NeonHP0W1 xpos 53 Linear 2.65 0.01
-	Animate NeonHP0W1 xpos 48 Linear 2.70 0.01
-	Animate NeonHP0W2 xpos 51 Linear 2.60 0.01
-	Animate NeonHP0W2 xpos 43 Linear 2.65 0.01
-	Animate NeonHP0W2 xpos 48 Linear 2.70 0.01
-	Animate NeonHP1A0 xpos 83 Linear 2.60 0.01
-	Animate NeonHP1A0 xpos 75 Linear 2.65 0.01
-	Animate NeonHP1A0 xpos 75 Linear 2.70 0.01
-	Animate NeonHP1A1 xpos 76 Linear 0.03 0.02
-	Animate NeonHP1A1 xpos 75 Linear 0.10 0.02
-	Animate NeonHP1A1 xpos 74 Linear 1.33 0.02
-	Animate NeonHP1A1 xpos 75 Linear 1.40 0.02
-	Animate NeonHP1A1 xpos 74 Linear 2.60 0.01
-	Animate NeonHP1A1 xpos 83 Linear 2.65 0.01
-	Animate NeonHP1A1 xpos 75 Linear 2.70 0.01
-	Animate NeonHP1A2 xpos 81 Linear 2.60 0.01
-	Animate NeonHP1A2 xpos 73 Linear 2.65 0.01
-	Animate NeonHP1A2 xpos 75 Linear 2.70 0.01
-	Animate NeonHP1B0 xpos 73 Linear 2.60 0.01
-	Animate NeonHP1B0 xpos 65 Linear 2.65 0.01
-	Animate NeonHP1B0 xpos 71 Linear 2.70 0.01
-	Animate NeonHP1B1 xpos 70 Linear 0.03 0.02
-	Animate NeonHP1B1 xpos 71 Linear 0.10 0.02
-	Animate NeonHP1B1 xpos 72 Linear 1.33 0.02
-	Animate NeonHP1B1 xpos 71 Linear 1.40 0.02
-	Animate NeonHP1B1 xpos 64 Linear 2.60 0.01
-	Animate NeonHP1B1 xpos 73 Linear 2.65 0.01
-	Animate NeonHP1B1 xpos 71 Linear 2.70 0.01
-	Animate NeonHP1B2 xpos 71 Linear 2.60 0.01
-	Animate NeonHP1B2 xpos 63 Linear 2.65 0.01
-	Animate NeonHP1B2 xpos 71 Linear 2.70 0.01
-	Animate NeonHP1W0 xpos 78 Linear 2.60 0.01
-	Animate NeonHP1W0 xpos 70 Linear 2.65 0.01
-	Animate NeonHP1W0 xpos 73 Linear 2.70 0.01
-	Animate NeonHP1W1 xpos 69 Linear 2.60 0.01
-	Animate NeonHP1W1 xpos 78 Linear 2.65 0.01
-	Animate NeonHP1W1 xpos 73 Linear 2.70 0.01
-	Animate NeonHP1W2 xpos 76 Linear 2.60 0.01
-	Animate NeonHP1W2 xpos 68 Linear 2.65 0.01
-	Animate NeonHP1W2 xpos 73 Linear 2.70 0.01
-	Animate NeonHP2A0 xpos 108 Linear 2.60 0.01
-	Animate NeonHP2A0 xpos 100 Linear 2.65 0.01
-	Animate NeonHP2A0 xpos 100 Linear 2.70 0.01
-	Animate NeonHP2A1 xpos 101 Linear 0.06 0.02
-	Animate NeonHP2A1 xpos 100 Linear 0.13 0.02
-	Animate NeonHP2A1 xpos 99 Linear 1.36 0.02
-	Animate NeonHP2A1 xpos 100 Linear 1.43 0.02
-	Animate NeonHP2A1 xpos 99 Linear 2.60 0.01
-	Animate NeonHP2A1 xpos 108 Linear 2.65 0.01
-	Animate NeonHP2A1 xpos 100 Linear 2.70 0.01
-	Animate NeonHP2A2 xpos 106 Linear 2.60 0.01
-	Animate NeonHP2A2 xpos 98 Linear 2.65 0.01
-	Animate NeonHP2A2 xpos 100 Linear 2.70 0.01
-	Animate NeonHP2B0 xpos 98 Linear 2.60 0.01
-	Animate NeonHP2B0 xpos 90 Linear 2.65 0.01
-	Animate NeonHP2B0 xpos 96 Linear 2.70 0.01
-	Animate NeonHP2B1 xpos 95 Linear 0.06 0.02
-	Animate NeonHP2B1 xpos 96 Linear 0.13 0.02
-	Animate NeonHP2B1 xpos 97 Linear 1.36 0.02
-	Animate NeonHP2B1 xpos 96 Linear 1.43 0.02
-	Animate NeonHP2B1 xpos 89 Linear 2.60 0.01
-	Animate NeonHP2B1 xpos 98 Linear 2.65 0.01
-	Animate NeonHP2B1 xpos 96 Linear 2.70 0.01
-	Animate NeonHP2B2 xpos 96 Linear 2.60 0.01
-	Animate NeonHP2B2 xpos 88 Linear 2.65 0.01
-	Animate NeonHP2B2 xpos 96 Linear 2.70 0.01
-	Animate NeonHP2W0 xpos 103 Linear 2.60 0.01
-	Animate NeonHP2W0 xpos 95 Linear 2.65 0.01
-	Animate NeonHP2W0 xpos 98 Linear 2.70 0.01
-	Animate NeonHP2W1 xpos 94 Linear 2.60 0.01
-	Animate NeonHP2W1 xpos 103 Linear 2.65 0.01
-	Animate NeonHP2W1 xpos 98 Linear 2.70 0.01
-	Animate NeonHP2W2 xpos 101 Linear 2.60 0.01
-	Animate NeonHP2W2 xpos 93 Linear 2.65 0.01
-	Animate NeonHP2W2 xpos 98 Linear 2.70 0.01
+	Animate NeonHP0A0 xpos 91 Linear 2.60 0.01
+	Animate NeonHPCA0 xpos 131 Linear 2.60 0.01
+	Animate NeonHP0A0 xpos 83 Linear 2.65 0.01
+	Animate NeonHPCA0 xpos 123 Linear 2.65 0.01
+	Animate NeonHP0A0 xpos 83 Linear 2.70 0.01
+	Animate NeonHPCA0 xpos 123 Linear 2.70 0.01
+	Animate NeonHP0A1 xpos 84 Linear 0.00 0.02
+	Animate NeonHPCA1 xpos 124 Linear 0.00 0.02
+	Animate NeonHP0A1 xpos 83 Linear 0.07 0.02
+	Animate NeonHPCA1 xpos 123 Linear 0.07 0.02
+	Animate NeonHP0A1 xpos 82 Linear 1.30 0.02
+	Animate NeonHPCA1 xpos 122 Linear 1.30 0.02
+	Animate NeonHP0A1 xpos 83 Linear 1.37 0.02
+	Animate NeonHPCA1 xpos 123 Linear 1.37 0.02
+	Animate NeonHP0A1 xpos 82 Linear 2.60 0.01
+	Animate NeonHPCA1 xpos 122 Linear 2.60 0.01
+	Animate NeonHP0A1 xpos 91 Linear 2.65 0.01
+	Animate NeonHPCA1 xpos 131 Linear 2.65 0.01
+	Animate NeonHP0A1 xpos 83 Linear 2.70 0.01
+	Animate NeonHPCA1 xpos 123 Linear 2.70 0.01
+	Animate NeonHP0A2 xpos 89 Linear 2.60 0.01
+	Animate NeonHPCA2 xpos 129 Linear 2.60 0.01
+	Animate NeonHP0A2 xpos 81 Linear 2.65 0.01
+	Animate NeonHPCA2 xpos 121 Linear 2.65 0.01
+	Animate NeonHP0A2 xpos 83 Linear 2.70 0.01
+	Animate NeonHPCA2 xpos 123 Linear 2.70 0.01
+	Animate NeonHP0B0 xpos 83 Linear 2.60 0.01
+	Animate NeonHPCB0 xpos 123 Linear 2.60 0.01
+	Animate NeonHP0B0 xpos 75 Linear 2.65 0.01
+	Animate NeonHPCB0 xpos 115 Linear 2.65 0.01
+	Animate NeonHP0B0 xpos 81 Linear 2.70 0.01
+	Animate NeonHPCB0 xpos 121 Linear 2.70 0.01
+	Animate NeonHP0B1 xpos 80 Linear 0.00 0.02
+	Animate NeonHPCB1 xpos 120 Linear 0.00 0.02
+	Animate NeonHP0B1 xpos 81 Linear 0.07 0.02
+	Animate NeonHPCB1 xpos 121 Linear 0.07 0.02
+	Animate NeonHP0B1 xpos 82 Linear 1.30 0.02
+	Animate NeonHPCB1 xpos 122 Linear 1.30 0.02
+	Animate NeonHP0B1 xpos 81 Linear 1.37 0.02
+	Animate NeonHPCB1 xpos 121 Linear 1.37 0.02
+	Animate NeonHP0B1 xpos 74 Linear 2.60 0.01
+	Animate NeonHPCB1 xpos 114 Linear 2.60 0.01
+	Animate NeonHP0B1 xpos 83 Linear 2.65 0.01
+	Animate NeonHPCB1 xpos 123 Linear 2.65 0.01
+	Animate NeonHP0B1 xpos 81 Linear 2.70 0.01
+	Animate NeonHPCB1 xpos 121 Linear 2.70 0.01
+	Animate NeonHP0B2 xpos 81 Linear 2.60 0.01
+	Animate NeonHPCB2 xpos 121 Linear 2.60 0.01
+	Animate NeonHP0B2 xpos 73 Linear 2.65 0.01
+	Animate NeonHPCB2 xpos 113 Linear 2.65 0.01
+	Animate NeonHP0B2 xpos 81 Linear 2.70 0.01
+	Animate NeonHPCB2 xpos 121 Linear 2.70 0.01
+	Animate NeonHP0W0 xpos 87 Linear 2.60 0.01
+	Animate NeonHPCW0 xpos 127 Linear 2.60 0.01
+	Animate NeonHP0W0 xpos 79 Linear 2.65 0.01
+	Animate NeonHPCW0 xpos 119 Linear 2.65 0.01
+	Animate NeonHP0W0 xpos 82 Linear 2.70 0.01
+	Animate NeonHPCW0 xpos 122 Linear 2.70 0.01
+	Animate NeonHP0W1 xpos 78 Linear 2.60 0.01
+	Animate NeonHPCW1 xpos 118 Linear 2.60 0.01
+	Animate NeonHP0W1 xpos 87 Linear 2.65 0.01
+	Animate NeonHPCW1 xpos 127 Linear 2.65 0.01
+	Animate NeonHP0W1 xpos 82 Linear 2.70 0.01
+	Animate NeonHPCW1 xpos 122 Linear 2.70 0.01
+	Animate NeonHP0W2 xpos 85 Linear 2.60 0.01
+	Animate NeonHPCW2 xpos 125 Linear 2.60 0.01
+	Animate NeonHP0W2 xpos 77 Linear 2.65 0.01
+	Animate NeonHPCW2 xpos 117 Linear 2.65 0.01
+	Animate NeonHP0W2 xpos 82 Linear 2.70 0.01
+	Animate NeonHPCW2 xpos 122 Linear 2.70 0.01
+	Animate NeonHP1A0 xpos 108 Linear 2.60 0.01
+	Animate NeonHP1A0 xpos 100 Linear 2.65 0.01
+	Animate NeonHP1A0 xpos 100 Linear 2.70 0.01
+	Animate NeonHP1A1 xpos 101 Linear 0.03 0.02
+	Animate NeonHP1A1 xpos 100 Linear 0.10 0.02
+	Animate NeonHP1A1 xpos 99 Linear 1.33 0.02
+	Animate NeonHP1A1 xpos 100 Linear 1.40 0.02
+	Animate NeonHP1A1 xpos 99 Linear 2.60 0.01
+	Animate NeonHP1A1 xpos 108 Linear 2.65 0.01
+	Animate NeonHP1A1 xpos 100 Linear 2.70 0.01
+	Animate NeonHP1A2 xpos 106 Linear 2.60 0.01
+	Animate NeonHP1A2 xpos 98 Linear 2.65 0.01
+	Animate NeonHP1A2 xpos 100 Linear 2.70 0.01
+	Animate NeonHP1B0 xpos 100 Linear 2.60 0.01
+	Animate NeonHP1B0 xpos 92 Linear 2.65 0.01
+	Animate NeonHP1B0 xpos 98 Linear 2.70 0.01
+	Animate NeonHP1B1 xpos 97 Linear 0.03 0.02
+	Animate NeonHP1B1 xpos 98 Linear 0.10 0.02
+	Animate NeonHP1B1 xpos 99 Linear 1.33 0.02
+	Animate NeonHP1B1 xpos 98 Linear 1.40 0.02
+	Animate NeonHP1B1 xpos 91 Linear 2.60 0.01
+	Animate NeonHP1B1 xpos 100 Linear 2.65 0.01
+	Animate NeonHP1B1 xpos 98 Linear 2.70 0.01
+	Animate NeonHP1B2 xpos 98 Linear 2.60 0.01
+	Animate NeonHP1B2 xpos 90 Linear 2.65 0.01
+	Animate NeonHP1B2 xpos 98 Linear 2.70 0.01
+	Animate NeonHP1W0 xpos 104 Linear 2.60 0.01
+	Animate NeonHP1W0 xpos 96 Linear 2.65 0.01
+	Animate NeonHP1W0 xpos 99 Linear 2.70 0.01
+	Animate NeonHP1W1 xpos 95 Linear 2.60 0.01
+	Animate NeonHP1W1 xpos 104 Linear 2.65 0.01
+	Animate NeonHP1W1 xpos 99 Linear 2.70 0.01
+	Animate NeonHP1W2 xpos 102 Linear 2.60 0.01
+	Animate NeonHP1W2 xpos 94 Linear 2.65 0.01
+	Animate NeonHP1W2 xpos 99 Linear 2.70 0.01
+	Animate NeonHP2A0 xpos 125 Linear 2.60 0.01
+	Animate NeonHP2A0 xpos 117 Linear 2.65 0.01
+	Animate NeonHP2A0 xpos 117 Linear 2.70 0.01
+	Animate NeonHP2A1 xpos 118 Linear 0.06 0.02
+	Animate NeonHP2A1 xpos 117 Linear 0.13 0.02
+	Animate NeonHP2A1 xpos 116 Linear 1.36 0.02
+	Animate NeonHP2A1 xpos 117 Linear 1.43 0.02
+	Animate NeonHP2A1 xpos 116 Linear 2.60 0.01
+	Animate NeonHP2A1 xpos 125 Linear 2.65 0.01
+	Animate NeonHP2A1 xpos 117 Linear 2.70 0.01
+	Animate NeonHP2A2 xpos 123 Linear 2.60 0.01
+	Animate NeonHP2A2 xpos 115 Linear 2.65 0.01
+	Animate NeonHP2A2 xpos 117 Linear 2.70 0.01
+	Animate NeonHP2B0 xpos 117 Linear 2.60 0.01
+	Animate NeonHP2B0 xpos 109 Linear 2.65 0.01
+	Animate NeonHP2B0 xpos 115 Linear 2.70 0.01
+	Animate NeonHP2B1 xpos 114 Linear 0.06 0.02
+	Animate NeonHP2B1 xpos 115 Linear 0.13 0.02
+	Animate NeonHP2B1 xpos 116 Linear 1.36 0.02
+	Animate NeonHP2B1 xpos 115 Linear 1.43 0.02
+	Animate NeonHP2B1 xpos 108 Linear 2.60 0.01
+	Animate NeonHP2B1 xpos 117 Linear 2.65 0.01
+	Animate NeonHP2B1 xpos 115 Linear 2.70 0.01
+	Animate NeonHP2B2 xpos 115 Linear 2.60 0.01
+	Animate NeonHP2B2 xpos 107 Linear 2.65 0.01
+	Animate NeonHP2B2 xpos 115 Linear 2.70 0.01
+	Animate NeonHP2W0 xpos 121 Linear 2.60 0.01
+	Animate NeonHP2W0 xpos 113 Linear 2.65 0.01
+	Animate NeonHP2W0 xpos 116 Linear 2.70 0.01
+	Animate NeonHP2W1 xpos 112 Linear 2.60 0.01
+	Animate NeonHP2W1 xpos 121 Linear 2.65 0.01
+	Animate NeonHP2W1 xpos 116 Linear 2.70 0.01
+	Animate NeonHP2W2 xpos 119 Linear 2.60 0.01
+	Animate NeonHP2W2 xpos 111 Linear 2.65 0.01
+	Animate NeonHP2W2 xpos 116 Linear 2.70 0.01
 	RunEvent NeonStaticHPLoop 5.5
 }
 event NeonStaticHPLoop
@@ -133,111 +168,146 @@ event NeonStaticHPLoop
 }
 event NeonStaticAM
 {
-	Animate NeonAM0A0 xpos 46 Linear 4.10 0.01
-	Animate NeonAM0A0 xpos 38 Linear 4.15 0.01
-	Animate NeonAM0A0 xpos 38 Linear 4.20 0.01
-	Animate NeonAM0A1 xpos 39 Linear 0.00 0.02
-	Animate NeonAM0A1 xpos 38 Linear 0.07 0.02
-	Animate NeonAM0A1 xpos 37 Linear 1.30 0.02
-	Animate NeonAM0A1 xpos 38 Linear 1.37 0.02
-	Animate NeonAM0A1 xpos 37 Linear 4.10 0.01
-	Animate NeonAM0A1 xpos 46 Linear 4.15 0.01
-	Animate NeonAM0A1 xpos 38 Linear 4.20 0.01
-	Animate NeonAM0A2 xpos 44 Linear 4.10 0.01
-	Animate NeonAM0A2 xpos 36 Linear 4.15 0.01
-	Animate NeonAM0A2 xpos 38 Linear 4.20 0.01
-	Animate NeonAM0B0 xpos 36 Linear 4.10 0.01
-	Animate NeonAM0B0 xpos 28 Linear 4.15 0.01
-	Animate NeonAM0B0 xpos 34 Linear 4.20 0.01
-	Animate NeonAM0B1 xpos 33 Linear 0.00 0.02
-	Animate NeonAM0B1 xpos 34 Linear 0.07 0.02
-	Animate NeonAM0B1 xpos 35 Linear 1.30 0.02
-	Animate NeonAM0B1 xpos 34 Linear 1.37 0.02
-	Animate NeonAM0B1 xpos 27 Linear 4.10 0.01
-	Animate NeonAM0B1 xpos 36 Linear 4.15 0.01
-	Animate NeonAM0B1 xpos 34 Linear 4.20 0.01
-	Animate NeonAM0B2 xpos 34 Linear 4.10 0.01
-	Animate NeonAM0B2 xpos 26 Linear 4.15 0.01
-	Animate NeonAM0B2 xpos 34 Linear 4.20 0.01
-	Animate NeonAM0W0 xpos 41 Linear 4.10 0.01
-	Animate NeonAM0W0 xpos 33 Linear 4.15 0.01
-	Animate NeonAM0W0 xpos 36 Linear 4.20 0.01
-	Animate NeonAM0W1 xpos 32 Linear 4.10 0.01
-	Animate NeonAM0W1 xpos 41 Linear 4.15 0.01
-	Animate NeonAM0W1 xpos 36 Linear 4.20 0.01
-	Animate NeonAM0W2 xpos 39 Linear 4.10 0.01
-	Animate NeonAM0W2 xpos 31 Linear 4.15 0.01
-	Animate NeonAM0W2 xpos 36 Linear 4.20 0.01
-	Animate NeonAM1A0 xpos 71 Linear 4.10 0.01
-	Animate NeonAM1A0 xpos 63 Linear 4.15 0.01
-	Animate NeonAM1A0 xpos 63 Linear 4.20 0.01
-	Animate NeonAM1A1 xpos 64 Linear 0.03 0.02
-	Animate NeonAM1A1 xpos 63 Linear 0.10 0.02
-	Animate NeonAM1A1 xpos 62 Linear 1.33 0.02
-	Animate NeonAM1A1 xpos 63 Linear 1.40 0.02
-	Animate NeonAM1A1 xpos 62 Linear 4.10 0.01
-	Animate NeonAM1A1 xpos 71 Linear 4.15 0.01
-	Animate NeonAM1A1 xpos 63 Linear 4.20 0.01
-	Animate NeonAM1A2 xpos 69 Linear 4.10 0.01
-	Animate NeonAM1A2 xpos 61 Linear 4.15 0.01
-	Animate NeonAM1A2 xpos 63 Linear 4.20 0.01
-	Animate NeonAM1B0 xpos 61 Linear 4.10 0.01
-	Animate NeonAM1B0 xpos 53 Linear 4.15 0.01
-	Animate NeonAM1B0 xpos 59 Linear 4.20 0.01
-	Animate NeonAM1B1 xpos 58 Linear 0.03 0.02
-	Animate NeonAM1B1 xpos 59 Linear 0.10 0.02
-	Animate NeonAM1B1 xpos 60 Linear 1.33 0.02
-	Animate NeonAM1B1 xpos 59 Linear 1.40 0.02
-	Animate NeonAM1B1 xpos 52 Linear 4.10 0.01
-	Animate NeonAM1B1 xpos 61 Linear 4.15 0.01
-	Animate NeonAM1B1 xpos 59 Linear 4.20 0.01
-	Animate NeonAM1B2 xpos 59 Linear 4.10 0.01
-	Animate NeonAM1B2 xpos 51 Linear 4.15 0.01
-	Animate NeonAM1B2 xpos 59 Linear 4.20 0.01
-	Animate NeonAM1W0 xpos 66 Linear 4.10 0.01
-	Animate NeonAM1W0 xpos 58 Linear 4.15 0.01
-	Animate NeonAM1W0 xpos 61 Linear 4.20 0.01
-	Animate NeonAM1W1 xpos 57 Linear 4.10 0.01
-	Animate NeonAM1W1 xpos 66 Linear 4.15 0.01
-	Animate NeonAM1W1 xpos 61 Linear 4.20 0.01
-	Animate NeonAM1W2 xpos 64 Linear 4.10 0.01
-	Animate NeonAM1W2 xpos 56 Linear 4.15 0.01
-	Animate NeonAM1W2 xpos 61 Linear 4.20 0.01
-	Animate NeonAM2A0 xpos 96 Linear 4.10 0.01
-	Animate NeonAM2A0 xpos 88 Linear 4.15 0.01
-	Animate NeonAM2A0 xpos 88 Linear 4.20 0.01
-	Animate NeonAM2A1 xpos 89 Linear 0.06 0.02
-	Animate NeonAM2A1 xpos 88 Linear 0.13 0.02
-	Animate NeonAM2A1 xpos 87 Linear 1.36 0.02
-	Animate NeonAM2A1 xpos 88 Linear 1.43 0.02
-	Animate NeonAM2A1 xpos 87 Linear 4.10 0.01
-	Animate NeonAM2A1 xpos 96 Linear 4.15 0.01
-	Animate NeonAM2A1 xpos 88 Linear 4.20 0.01
-	Animate NeonAM2A2 xpos 94 Linear 4.10 0.01
-	Animate NeonAM2A2 xpos 86 Linear 4.15 0.01
-	Animate NeonAM2A2 xpos 88 Linear 4.20 0.01
-	Animate NeonAM2B0 xpos 86 Linear 4.10 0.01
-	Animate NeonAM2B0 xpos 78 Linear 4.15 0.01
-	Animate NeonAM2B0 xpos 84 Linear 4.20 0.01
-	Animate NeonAM2B1 xpos 83 Linear 0.06 0.02
-	Animate NeonAM2B1 xpos 84 Linear 0.13 0.02
-	Animate NeonAM2B1 xpos 85 Linear 1.36 0.02
-	Animate NeonAM2B1 xpos 84 Linear 1.43 0.02
-	Animate NeonAM2B1 xpos 77 Linear 4.10 0.01
-	Animate NeonAM2B1 xpos 86 Linear 4.15 0.01
-	Animate NeonAM2B1 xpos 84 Linear 4.20 0.01
-	Animate NeonAM2B2 xpos 84 Linear 4.10 0.01
-	Animate NeonAM2B2 xpos 76 Linear 4.15 0.01
-	Animate NeonAM2B2 xpos 84 Linear 4.20 0.01
-	Animate NeonAM2W0 xpos 91 Linear 4.10 0.01
-	Animate NeonAM2W0 xpos 83 Linear 4.15 0.01
-	Animate NeonAM2W0 xpos 86 Linear 4.20 0.01
-	Animate NeonAM2W1 xpos 82 Linear 4.10 0.01
-	Animate NeonAM2W1 xpos 91 Linear 4.15 0.01
-	Animate NeonAM2W1 xpos 86 Linear 4.20 0.01
-	Animate NeonAM2W2 xpos 89 Linear 4.10 0.01
-	Animate NeonAM2W2 xpos 81 Linear 4.15 0.01
-	Animate NeonAM2W2 xpos 86 Linear 4.20 0.01
+	Animate NeonAM0A0 xpos 33 Linear 4.10 0.01
+	Animate NeonAMCA0 wide 99 Linear 4.10 0.01
+	Animate NeonAM0A0 xpos 25 Linear 4.15 0.01
+	Animate NeonAMCA0 wide 91 Linear 4.15 0.01
+	Animate NeonAM0A0 xpos 25 Linear 4.20 0.01
+	Animate NeonAMCA0 wide 91 Linear 4.20 0.01
+	Animate NeonAM0A1 xpos 26 Linear 0.00 0.02
+	Animate NeonAMCA1 wide 92 Linear 0.00 0.02
+	Animate NeonAM0A1 xpos 25 Linear 0.07 0.02
+	Animate NeonAMCA1 wide 91 Linear 0.07 0.02
+	Animate NeonAM0A1 xpos 24 Linear 1.30 0.02
+	Animate NeonAMCA1 wide 90 Linear 1.30 0.02
+	Animate NeonAM0A1 xpos 25 Linear 1.37 0.02
+	Animate NeonAMCA1 wide 91 Linear 1.37 0.02
+	Animate NeonAM0A1 xpos 24 Linear 4.10 0.01
+	Animate NeonAMCA1 wide 90 Linear 4.10 0.01
+	Animate NeonAM0A1 xpos 33 Linear 4.15 0.01
+	Animate NeonAMCA1 wide 99 Linear 4.15 0.01
+	Animate NeonAM0A1 xpos 25 Linear 4.20 0.01
+	Animate NeonAMCA1 wide 91 Linear 4.20 0.01
+	Animate NeonAM0A2 xpos 31 Linear 4.10 0.01
+	Animate NeonAMCA2 wide 97 Linear 4.10 0.01
+	Animate NeonAM0A2 xpos 23 Linear 4.15 0.01
+	Animate NeonAMCA2 wide 89 Linear 4.15 0.01
+	Animate NeonAM0A2 xpos 25 Linear 4.20 0.01
+	Animate NeonAMCA2 wide 91 Linear 4.20 0.01
+	Animate NeonAM0B0 xpos 25 Linear 4.10 0.01
+	Animate NeonAMCB0 wide 91 Linear 4.10 0.01
+	Animate NeonAM0B0 xpos 17 Linear 4.15 0.01
+	Animate NeonAMCB0 wide 83 Linear 4.15 0.01
+	Animate NeonAM0B0 xpos 23 Linear 4.20 0.01
+	Animate NeonAMCB0 wide 89 Linear 4.20 0.01
+	Animate NeonAM0B1 xpos 22 Linear 0.00 0.02
+	Animate NeonAMCB1 wide 88 Linear 0.00 0.02
+	Animate NeonAM0B1 xpos 23 Linear 0.07 0.02
+	Animate NeonAMCB1 wide 89 Linear 0.07 0.02
+	Animate NeonAM0B1 xpos 24 Linear 1.30 0.02
+	Animate NeonAMCB1 wide 90 Linear 1.30 0.02
+	Animate NeonAM0B1 xpos 23 Linear 1.37 0.02
+	Animate NeonAMCB1 wide 89 Linear 1.37 0.02
+	Animate NeonAM0B1 xpos 16 Linear 4.10 0.01
+	Animate NeonAMCB1 wide 82 Linear 4.10 0.01
+	Animate NeonAM0B1 xpos 25 Linear 4.15 0.01
+	Animate NeonAMCB1 wide 91 Linear 4.15 0.01
+	Animate NeonAM0B1 xpos 23 Linear 4.20 0.01
+	Animate NeonAMCB1 wide 89 Linear 4.20 0.01
+	Animate NeonAM0B2 xpos 23 Linear 4.10 0.01
+	Animate NeonAMCB2 wide 89 Linear 4.10 0.01
+	Animate NeonAM0B2 xpos 15 Linear 4.15 0.01
+	Animate NeonAMCB2 wide 81 Linear 4.15 0.01
+	Animate NeonAM0B2 xpos 23 Linear 4.20 0.01
+	Animate NeonAMCB2 wide 89 Linear 4.20 0.01
+	Animate NeonAM0W0 xpos 29 Linear 4.10 0.01
+	Animate NeonAMCW0 wide 95 Linear 4.10 0.01
+	Animate NeonAM0W0 xpos 21 Linear 4.15 0.01
+	Animate NeonAMCW0 wide 87 Linear 4.15 0.01
+	Animate NeonAM0W0 xpos 24 Linear 4.20 0.01
+	Animate NeonAMCW0 wide 90 Linear 4.20 0.01
+	Animate NeonAM0W1 xpos 20 Linear 4.10 0.01
+	Animate NeonAMCW1 wide 86 Linear 4.10 0.01
+	Animate NeonAM0W1 xpos 29 Linear 4.15 0.01
+	Animate NeonAMCW1 wide 95 Linear 4.15 0.01
+	Animate NeonAM0W1 xpos 24 Linear 4.20 0.01
+	Animate NeonAMCW1 wide 90 Linear 4.20 0.01
+	Animate NeonAM0W2 xpos 27 Linear 4.10 0.01
+	Animate NeonAMCW2 wide 93 Linear 4.10 0.01
+	Animate NeonAM0W2 xpos 19 Linear 4.15 0.01
+	Animate NeonAMCW2 wide 85 Linear 4.15 0.01
+	Animate NeonAM0W2 xpos 24 Linear 4.20 0.01
+	Animate NeonAMCW2 wide 90 Linear 4.20 0.01
+	Animate NeonAM1A0 xpos 50 Linear 4.10 0.01
+	Animate NeonAM1A0 xpos 42 Linear 4.15 0.01
+	Animate NeonAM1A0 xpos 42 Linear 4.20 0.01
+	Animate NeonAM1A1 xpos 43 Linear 0.03 0.02
+	Animate NeonAM1A1 xpos 42 Linear 0.10 0.02
+	Animate NeonAM1A1 xpos 41 Linear 1.33 0.02
+	Animate NeonAM1A1 xpos 42 Linear 1.40 0.02
+	Animate NeonAM1A1 xpos 41 Linear 4.10 0.01
+	Animate NeonAM1A1 xpos 50 Linear 4.15 0.01
+	Animate NeonAM1A1 xpos 42 Linear 4.20 0.01
+	Animate NeonAM1A2 xpos 48 Linear 4.10 0.01
+	Animate NeonAM1A2 xpos 40 Linear 4.15 0.01
+	Animate NeonAM1A2 xpos 42 Linear 4.20 0.01
+	Animate NeonAM1B0 xpos 42 Linear 4.10 0.01
+	Animate NeonAM1B0 xpos 34 Linear 4.15 0.01
+	Animate NeonAM1B0 xpos 40 Linear 4.20 0.01
+	Animate NeonAM1B1 xpos 39 Linear 0.03 0.02
+	Animate NeonAM1B1 xpos 40 Linear 0.10 0.02
+	Animate NeonAM1B1 xpos 41 Linear 1.33 0.02
+	Animate NeonAM1B1 xpos 40 Linear 1.40 0.02
+	Animate NeonAM1B1 xpos 33 Linear 4.10 0.01
+	Animate NeonAM1B1 xpos 42 Linear 4.15 0.01
+	Animate NeonAM1B1 xpos 40 Linear 4.20 0.01
+	Animate NeonAM1B2 xpos 40 Linear 4.10 0.01
+	Animate NeonAM1B2 xpos 32 Linear 4.15 0.01
+	Animate NeonAM1B2 xpos 40 Linear 4.20 0.01
+	Animate NeonAM1W0 xpos 46 Linear 4.10 0.01
+	Animate NeonAM1W0 xpos 38 Linear 4.15 0.01
+	Animate NeonAM1W0 xpos 41 Linear 4.20 0.01
+	Animate NeonAM1W1 xpos 37 Linear 4.10 0.01
+	Animate NeonAM1W1 xpos 46 Linear 4.15 0.01
+	Animate NeonAM1W1 xpos 41 Linear 4.20 0.01
+	Animate NeonAM1W2 xpos 44 Linear 4.10 0.01
+	Animate NeonAM1W2 xpos 36 Linear 4.15 0.01
+	Animate NeonAM1W2 xpos 41 Linear 4.20 0.01
+	Animate NeonAM2A0 xpos 67 Linear 4.10 0.01
+	Animate NeonAM2A0 xpos 59 Linear 4.15 0.01
+	Animate NeonAM2A0 xpos 59 Linear 4.20 0.01
+	Animate NeonAM2A1 xpos 60 Linear 0.06 0.02
+	Animate NeonAM2A1 xpos 59 Linear 0.13 0.02
+	Animate NeonAM2A1 xpos 58 Linear 1.36 0.02
+	Animate NeonAM2A1 xpos 59 Linear 1.43 0.02
+	Animate NeonAM2A1 xpos 58 Linear 4.10 0.01
+	Animate NeonAM2A1 xpos 67 Linear 4.15 0.01
+	Animate NeonAM2A1 xpos 59 Linear 4.20 0.01
+	Animate NeonAM2A2 xpos 65 Linear 4.10 0.01
+	Animate NeonAM2A2 xpos 57 Linear 4.15 0.01
+	Animate NeonAM2A2 xpos 59 Linear 4.20 0.01
+	Animate NeonAM2B0 xpos 59 Linear 4.10 0.01
+	Animate NeonAM2B0 xpos 51 Linear 4.15 0.01
+	Animate NeonAM2B0 xpos 57 Linear 4.20 0.01
+	Animate NeonAM2B1 xpos 56 Linear 0.06 0.02
+	Animate NeonAM2B1 xpos 57 Linear 0.13 0.02
+	Animate NeonAM2B1 xpos 58 Linear 1.36 0.02
+	Animate NeonAM2B1 xpos 57 Linear 1.43 0.02
+	Animate NeonAM2B1 xpos 50 Linear 4.10 0.01
+	Animate NeonAM2B1 xpos 59 Linear 4.15 0.01
+	Animate NeonAM2B1 xpos 57 Linear 4.20 0.01
+	Animate NeonAM2B2 xpos 57 Linear 4.10 0.01
+	Animate NeonAM2B2 xpos 49 Linear 4.15 0.01
+	Animate NeonAM2B2 xpos 57 Linear 4.20 0.01
+	Animate NeonAM2W0 xpos 63 Linear 4.10 0.01
+	Animate NeonAM2W0 xpos 55 Linear 4.15 0.01
+	Animate NeonAM2W0 xpos 58 Linear 4.20 0.01
+	Animate NeonAM2W1 xpos 54 Linear 4.10 0.01
+	Animate NeonAM2W1 xpos 63 Linear 4.15 0.01
+	Animate NeonAM2W1 xpos 58 Linear 4.20 0.01
+	Animate NeonAM2W2 xpos 61 Linear 4.10 0.01
+	Animate NeonAM2W2 xpos 53 Linear 4.15 0.01
+	Animate NeonAM2W2 xpos 58 Linear 4.20 0.01
 	RunEvent NeonStaticAMLoop 5.5
 }
 event NeonStaticAMLoop
@@ -247,218 +317,290 @@ event NeonStaticAMLoop
 
 event HudHealthDyingPulse
 {
-	Animate NeonHP0S xpos 45 Linear 0.00 0.01
-	Animate NeonHP0S xpos 55 Linear 0.05 0.01
-	Animate NeonHP0S xpos 55 Linear 0.09 0.01
-	Animate NeonHP0S xpos 52 Linear 0.15 0.01
-	Animate NeonHP0S xpos 49 Linear 0.20 0.01
-	Animate NeonHP0S xpos 51 Linear 0.26 0.01
-	Animate NeonHP0A0 xpos 66 Linear 0.00 0.01
-	Animate NeonHP0A0 xpos 50 Linear 0.05 0.01
-	Animate NeonHP0A0 xpos 50 Linear 0.09 0.01
-	Animate NeonHP0A0 xpos 36 Linear 0.15 0.01
-	Animate NeonHP0A0 xpos 45 Linear 0.20 0.01
-	Animate NeonHP0A0 xpos 50 Linear 0.26 0.01
-	Animate NeonHP0A1 xpos 45 Linear 0.00 0.01
-	Animate NeonHP0A1 xpos 53 Linear 0.05 0.01
-	Animate NeonHP0A1 xpos 64 Linear 0.09 0.01
-	Animate NeonHP0A1 xpos 48 Linear 0.15 0.01
-	Animate NeonHP0A1 xpos 53 Linear 0.20 0.01
-	Animate NeonHP0A1 xpos 50 Linear 0.26 0.01
-	Animate NeonHP0A2 xpos 68 Linear 0.00 0.01
-	Animate NeonHP0A2 xpos 29 Linear 0.05 0.01
-	Animate NeonHP0A2 xpos 51 Linear 0.09 0.01
-	Animate NeonHP0A2 xpos 49 Linear 0.15 0.01
-	Animate NeonHP0A2 xpos 50 Linear 0.20 0.01
-	Animate NeonHP0A2 xpos 50 Linear 0.26 0.01
-	Animate NeonHP0B0 xpos 48 Linear 0.00 0.01
-	Animate NeonHP0B0 xpos 59 Linear 0.05 0.01
-	Animate NeonHP0B0 xpos 36 Linear 0.09 0.01
-	Animate NeonHP0B0 xpos 46 Linear 0.15 0.01
-	Animate NeonHP0B0 xpos 31 Linear 0.20 0.01
-	Animate NeonHP0B0 xpos 46 Linear 0.26 0.01
-	Animate NeonHP0B1 xpos 26 Linear 0.00 0.01
-	Animate NeonHP0B1 xpos 60 Linear 0.05 0.01
-	Animate NeonHP0B1 xpos 47 Linear 0.09 0.01
-	Animate NeonHP0B1 xpos 56 Linear 0.15 0.01
-	Animate NeonHP0B1 xpos 37 Linear 0.20 0.01
-	Animate NeonHP0B1 xpos 46 Linear 0.26 0.01
-	Animate NeonHP0B2 xpos 54 Linear 0.00 0.01
-	Animate NeonHP0B2 xpos 42 Linear 0.05 0.01
-	Animate NeonHP0B2 xpos 34 Linear 0.09 0.01
-	Animate NeonHP0B2 xpos 59 Linear 0.15 0.01
-	Animate NeonHP0B2 xpos 36 Linear 0.20 0.01
-	Animate NeonHP0B2 xpos 46 Linear 0.26 0.01
-	Animate NeonHP0W0 xpos 58 Linear 0.00 0.01
-	Animate NeonHP0W0 xpos 56 Linear 0.05 0.01
-	Animate NeonHP0W0 xpos 45 Linear 0.09 0.01
-	Animate NeonHP0W0 xpos 42 Linear 0.15 0.01
-	Animate NeonHP0W0 xpos 37 Linear 0.20 0.01
-	Animate NeonHP0W0 xpos 48 Linear 0.26 0.01
+	Animate NeonHP0S xpos 81 Linear 0.00 0.01
+	Animate NeonHPCS xpos 121 Linear 0.00 0.01
+	Animate NeonHP0S xpos 81 Linear 0.05 0.01
+	Animate NeonHPCS xpos 121 Linear 0.05 0.01
+	Animate NeonHP0S xpos 81 Linear 0.09 0.01
+	Animate NeonHPCS xpos 121 Linear 0.09 0.01
+	Animate NeonHP0S xpos 87 Linear 0.15 0.01
+	Animate NeonHPCS xpos 127 Linear 0.15 0.01
+	Animate NeonHP0S xpos 89 Linear 0.20 0.01
+	Animate NeonHPCS xpos 129 Linear 0.20 0.01
+	Animate NeonHP0S xpos 84 Linear 0.26 0.01
+	Animate NeonHPCS xpos 124 Linear 0.26 0.01
+	Animate NeonHP0A0 xpos 99 Linear 0.00 0.01
+	Animate NeonHPCA0 xpos 139 Linear 0.00 0.01
+	Animate NeonHP0A0 xpos 86 Linear 0.05 0.01
+	Animate NeonHPCA0 xpos 126 Linear 0.05 0.01
+	Animate NeonHP0A0 xpos 95 Linear 0.09 0.01
+	Animate NeonHPCA0 xpos 135 Linear 0.09 0.01
+	Animate NeonHP0A0 xpos 72 Linear 0.15 0.01
+	Animate NeonHPCA0 xpos 112 Linear 0.15 0.01
+	Animate NeonHP0A0 xpos 87 Linear 0.20 0.01
+	Animate NeonHPCA0 xpos 127 Linear 0.20 0.01
+	Animate NeonHP0A0 xpos 83 Linear 0.26 0.01
+	Animate NeonHPCA0 xpos 123 Linear 0.26 0.01
+	Animate NeonHP0A1 xpos 86 Linear 0.00 0.01
+	Animate NeonHPCA1 xpos 126 Linear 0.00 0.01
+	Animate NeonHP0A1 xpos 74 Linear 0.05 0.01
+	Animate NeonHPCA1 xpos 114 Linear 0.05 0.01
+	Animate NeonHP0A1 xpos 83 Linear 0.09 0.01
+	Animate NeonHPCA1 xpos 123 Linear 0.09 0.01
+	Animate NeonHP0A1 xpos 88 Linear 0.15 0.01
+	Animate NeonHPCA1 xpos 128 Linear 0.15 0.01
+	Animate NeonHP0A1 xpos 95 Linear 0.20 0.01
+	Animate NeonHPCA1 xpos 135 Linear 0.20 0.01
+	Animate NeonHP0A1 xpos 83 Linear 0.26 0.01
+	Animate NeonHPCA1 xpos 123 Linear 0.26 0.01
+	Animate NeonHP0A2 xpos 94 Linear 0.00 0.01
+	Animate NeonHPCA2 xpos 134 Linear 0.00 0.01
+	Animate NeonHP0A2 xpos 68 Linear 0.05 0.01
+	Animate NeonHPCA2 xpos 108 Linear 0.05 0.01
+	Animate NeonHP0A2 xpos 98 Linear 0.09 0.01
+	Animate NeonHPCA2 xpos 138 Linear 0.09 0.01
+	Animate NeonHP0A2 xpos 69 Linear 0.15 0.01
+	Animate NeonHPCA2 xpos 109 Linear 0.15 0.01
+	Animate NeonHP0A2 xpos 81 Linear 0.20 0.01
+	Animate NeonHPCA2 xpos 121 Linear 0.20 0.01
+	Animate NeonHP0A2 xpos 83 Linear 0.26 0.01
+	Animate NeonHPCA2 xpos 123 Linear 0.26 0.01
+	Animate NeonHP0B0 xpos 84 Linear 0.00 0.01
+	Animate NeonHPCB0 xpos 124 Linear 0.00 0.01
+	Animate NeonHP0B0 xpos 95 Linear 0.05 0.01
+	Animate NeonHPCB0 xpos 135 Linear 0.05 0.01
+	Animate NeonHP0B0 xpos 82 Linear 0.09 0.01
+	Animate NeonHPCB0 xpos 122 Linear 0.09 0.01
+	Animate NeonHP0B0 xpos 78 Linear 0.15 0.01
+	Animate NeonHPCB0 xpos 118 Linear 0.15 0.01
+	Animate NeonHP0B0 xpos 71 Linear 0.20 0.01
+	Animate NeonHPCB0 xpos 111 Linear 0.20 0.01
+	Animate NeonHP0B0 xpos 81 Linear 0.26 0.01
+	Animate NeonHPCB0 xpos 121 Linear 0.26 0.01
+	Animate NeonHP0B1 xpos 71 Linear 0.00 0.01
+	Animate NeonHPCB1 xpos 111 Linear 0.00 0.01
+	Animate NeonHP0B1 xpos 78 Linear 0.05 0.01
+	Animate NeonHPCB1 xpos 118 Linear 0.05 0.01
+	Animate NeonHP0B1 xpos 69 Linear 0.09 0.01
+	Animate NeonHPCB1 xpos 109 Linear 0.09 0.01
+	Animate NeonHP0B1 xpos 96 Linear 0.15 0.01
+	Animate NeonHPCB1 xpos 136 Linear 0.15 0.01
+	Animate NeonHP0B1 xpos 84 Linear 0.20 0.01
+	Animate NeonHPCB1 xpos 124 Linear 0.20 0.01
+	Animate NeonHP0B1 xpos 81 Linear 0.26 0.01
+	Animate NeonHPCB1 xpos 121 Linear 0.26 0.01
+	Animate NeonHP0B2 xpos 85 Linear 0.00 0.01
+	Animate NeonHPCB2 xpos 125 Linear 0.00 0.01
+	Animate NeonHP0B2 xpos 78 Linear 0.05 0.01
+	Animate NeonHPCB2 xpos 118 Linear 0.05 0.01
+	Animate NeonHP0B2 xpos 83 Linear 0.09 0.01
+	Animate NeonHPCB2 xpos 123 Linear 0.09 0.01
+	Animate NeonHP0B2 xpos 77 Linear 0.15 0.01
+	Animate NeonHPCB2 xpos 117 Linear 0.15 0.01
+	Animate NeonHP0B2 xpos 67 Linear 0.20 0.01
+	Animate NeonHPCB2 xpos 107 Linear 0.20 0.01
+	Animate NeonHP0B2 xpos 81 Linear 0.26 0.01
+	Animate NeonHPCB2 xpos 121 Linear 0.26 0.01
+	Animate NeonHP0W0 xpos 91 Linear 0.00 0.01
+	Animate NeonHPCW0 xpos 131 Linear 0.00 0.01
+	Animate NeonHP0W0 xpos 89 Linear 0.05 0.01
+	Animate NeonHPCW0 xpos 129 Linear 0.05 0.01
+	Animate NeonHP0W0 xpos 88 Linear 0.09 0.01
+	Animate NeonHPCW0 xpos 128 Linear 0.09 0.01
+	Animate NeonHP0W0 xpos 73 Linear 0.15 0.01
+	Animate NeonHPCW0 xpos 113 Linear 0.15 0.01
+	Animate NeonHP0W0 xpos 81 Linear 0.20 0.01
+	Animate NeonHPCW0 xpos 121 Linear 0.20 0.01
+	Animate NeonHP0W0 xpos 82 Linear 0.26 0.01
+	Animate NeonHPCW0 xpos 122 Linear 0.26 0.01
 	Animate NeonHP0W0 FgColor NeonYellow Linear 0.00 0.01
+	Animate NeonHPCW0 FgColor NeonYellow Linear 0.00 0.01
 	Animate NeonHP0W0 FgColor NeonCyan Linear 0.09 0.01
+	Animate NeonHPCW0 FgColor NeonCyan Linear 0.09 0.01
 	Animate NeonHP0W0 FgColor NeonWhite Linear 0.20 0.01
+	Animate NeonHPCW0 FgColor NeonWhite Linear 0.20 0.01
 	Animate NeonHP0W0 FgColor NeonWhite Linear 0.26 0.01
-	Animate NeonHP0W1 xpos 34 Linear 0.00 0.01
-	Animate NeonHP0W1 xpos 59 Linear 0.05 0.01
-	Animate NeonHP0W1 xpos 54 Linear 0.09 0.01
-	Animate NeonHP0W1 xpos 52 Linear 0.15 0.01
-	Animate NeonHP0W1 xpos 46 Linear 0.20 0.01
-	Animate NeonHP0W1 xpos 48 Linear 0.26 0.01
+	Animate NeonHPCW0 FgColor NeonWhite Linear 0.26 0.01
+	Animate NeonHP0W1 xpos 77 Linear 0.00 0.01
+	Animate NeonHPCW1 xpos 117 Linear 0.00 0.01
+	Animate NeonHP0W1 xpos 78 Linear 0.05 0.01
+	Animate NeonHPCW1 xpos 118 Linear 0.05 0.01
+	Animate NeonHP0W1 xpos 74 Linear 0.09 0.01
+	Animate NeonHPCW1 xpos 114 Linear 0.09 0.01
+	Animate NeonHP0W1 xpos 89 Linear 0.15 0.01
+	Animate NeonHPCW1 xpos 129 Linear 0.15 0.01
+	Animate NeonHP0W1 xpos 91 Linear 0.20 0.01
+	Animate NeonHPCW1 xpos 131 Linear 0.20 0.01
+	Animate NeonHP0W1 xpos 82 Linear 0.26 0.01
+	Animate NeonHPCW1 xpos 122 Linear 0.26 0.01
 	Animate NeonHP0W1 FgColor NeonCyan Linear 0.00 0.01
+	Animate NeonHPCW1 FgColor NeonCyan Linear 0.00 0.01
 	Animate NeonHP0W1 FgColor NeonWhite Linear 0.09 0.01
+	Animate NeonHPCW1 FgColor NeonWhite Linear 0.09 0.01
 	Animate NeonHP0W1 FgColor NeonMagenta Linear 0.20 0.01
+	Animate NeonHPCW1 FgColor NeonMagenta Linear 0.20 0.01
 	Animate NeonHP0W1 FgColor NeonWhite Linear 0.26 0.01
-	Animate NeonHP0W2 xpos 59 Linear 0.00 0.01
-	Animate NeonHP0W2 xpos 33 Linear 0.05 0.01
-	Animate NeonHP0W2 xpos 40 Linear 0.09 0.01
-	Animate NeonHP0W2 xpos 52 Linear 0.15 0.01
-	Animate NeonHP0W2 xpos 45 Linear 0.20 0.01
-	Animate NeonHP0W2 xpos 48 Linear 0.26 0.01
+	Animate NeonHPCW1 FgColor NeonWhite Linear 0.26 0.01
+	Animate NeonHP0W2 xpos 89 Linear 0.00 0.01
+	Animate NeonHPCW2 xpos 129 Linear 0.00 0.01
+	Animate NeonHP0W2 xpos 76 Linear 0.05 0.01
+	Animate NeonHPCW2 xpos 116 Linear 0.05 0.01
+	Animate NeonHP0W2 xpos 93 Linear 0.09 0.01
+	Animate NeonHPCW2 xpos 133 Linear 0.09 0.01
+	Animate NeonHP0W2 xpos 76 Linear 0.15 0.01
+	Animate NeonHPCW2 xpos 116 Linear 0.15 0.01
+	Animate NeonHP0W2 xpos 74 Linear 0.20 0.01
+	Animate NeonHPCW2 xpos 114 Linear 0.20 0.01
+	Animate NeonHP0W2 xpos 82 Linear 0.26 0.01
+	Animate NeonHPCW2 xpos 122 Linear 0.26 0.01
 	Animate NeonHP0W2 FgColor NeonWhite Linear 0.00 0.01
+	Animate NeonHPCW2 FgColor NeonWhite Linear 0.00 0.01
 	Animate NeonHP0W2 FgColor NeonYellow Linear 0.09 0.01
+	Animate NeonHPCW2 FgColor NeonYellow Linear 0.09 0.01
 	Animate NeonHP0W2 FgColor NeonCyan Linear 0.20 0.01
+	Animate NeonHPCW2 FgColor NeonCyan Linear 0.20 0.01
 	Animate NeonHP0W2 FgColor NeonWhite Linear 0.26 0.01
-	Animate NeonHP1S xpos 70 Linear 0.00 0.01
-	Animate NeonHP1S xpos 80 Linear 0.05 0.01
-	Animate NeonHP1S xpos 80 Linear 0.09 0.01
-	Animate NeonHP1S xpos 77 Linear 0.15 0.01
-	Animate NeonHP1S xpos 75 Linear 0.20 0.01
-	Animate NeonHP1S xpos 76 Linear 0.26 0.01
-	Animate NeonHP1A0 xpos 94 Linear 0.00 0.01
-	Animate NeonHP1A0 xpos 75 Linear 0.05 0.01
-	Animate NeonHP1A0 xpos 79 Linear 0.09 0.01
-	Animate NeonHP1A0 xpos 64 Linear 0.15 0.01
-	Animate NeonHP1A0 xpos 74 Linear 0.20 0.01
-	Animate NeonHP1A0 xpos 75 Linear 0.26 0.01
-	Animate NeonHP1A1 xpos 69 Linear 0.00 0.01
-	Animate NeonHP1A1 xpos 78 Linear 0.05 0.01
-	Animate NeonHP1A1 xpos 88 Linear 0.09 0.01
-	Animate NeonHP1A1 xpos 74 Linear 0.15 0.01
-	Animate NeonHP1A1 xpos 77 Linear 0.20 0.01
-	Animate NeonHP1A1 xpos 75 Linear 0.26 0.01
-	Animate NeonHP1A2 xpos 97 Linear 0.00 0.01
-	Animate NeonHP1A2 xpos 55 Linear 0.05 0.01
-	Animate NeonHP1A2 xpos 76 Linear 0.09 0.01
-	Animate NeonHP1A2 xpos 75 Linear 0.15 0.01
-	Animate NeonHP1A2 xpos 76 Linear 0.20 0.01
-	Animate NeonHP1A2 xpos 75 Linear 0.26 0.01
-	Animate NeonHP1B0 xpos 76 Linear 0.00 0.01
-	Animate NeonHP1B0 xpos 83 Linear 0.05 0.01
-	Animate NeonHP1B0 xpos 57 Linear 0.09 0.01
-	Animate NeonHP1B0 xpos 70 Linear 0.15 0.01
-	Animate NeonHP1B0 xpos 53 Linear 0.20 0.01
-	Animate NeonHP1B0 xpos 71 Linear 0.26 0.01
-	Animate NeonHP1B1 xpos 53 Linear 0.00 0.01
-	Animate NeonHP1B1 xpos 89 Linear 0.05 0.01
-	Animate NeonHP1B1 xpos 73 Linear 0.09 0.01
-	Animate NeonHP1B1 xpos 84 Linear 0.15 0.01
-	Animate NeonHP1B1 xpos 61 Linear 0.20 0.01
-	Animate NeonHP1B1 xpos 71 Linear 0.26 0.01
-	Animate NeonHP1B2 xpos 77 Linear 0.00 0.01
-	Animate NeonHP1B2 xpos 67 Linear 0.05 0.01
-	Animate NeonHP1B2 xpos 60 Linear 0.09 0.01
-	Animate NeonHP1B2 xpos 86 Linear 0.15 0.01
-	Animate NeonHP1B2 xpos 59 Linear 0.20 0.01
-	Animate NeonHP1B2 xpos 71 Linear 0.26 0.01
-	Animate NeonHP1W0 xpos 85 Linear 0.00 0.01
-	Animate NeonHP1W0 xpos 82 Linear 0.05 0.01
-	Animate NeonHP1W0 xpos 68 Linear 0.09 0.01
-	Animate NeonHP1W0 xpos 66 Linear 0.15 0.01
-	Animate NeonHP1W0 xpos 63 Linear 0.20 0.01
-	Animate NeonHP1W0 xpos 73 Linear 0.26 0.01
+	Animate NeonHPCW2 FgColor NeonWhite Linear 0.26 0.01
+	Animate NeonHP1S xpos 99 Linear 0.00 0.01
+	Animate NeonHP1S xpos 99 Linear 0.05 0.01
+	Animate NeonHP1S xpos 97 Linear 0.09 0.01
+	Animate NeonHP1S xpos 106 Linear 0.15 0.01
+	Animate NeonHP1S xpos 106 Linear 0.20 0.01
+	Animate NeonHP1S xpos 101 Linear 0.26 0.01
+	Animate NeonHP1A0 xpos 114 Linear 0.00 0.01
+	Animate NeonHP1A0 xpos 103 Linear 0.05 0.01
+	Animate NeonHP1A0 xpos 111 Linear 0.09 0.01
+	Animate NeonHP1A0 xpos 89 Linear 0.15 0.01
+	Animate NeonHP1A0 xpos 101 Linear 0.20 0.01
+	Animate NeonHP1A0 xpos 100 Linear 0.26 0.01
+	Animate NeonHP1A1 xpos 101 Linear 0.00 0.01
+	Animate NeonHP1A1 xpos 91 Linear 0.05 0.01
+	Animate NeonHP1A1 xpos 96 Linear 0.09 0.01
+	Animate NeonHP1A1 xpos 102 Linear 0.15 0.01
+	Animate NeonHP1A1 xpos 111 Linear 0.20 0.01
+	Animate NeonHP1A1 xpos 100 Linear 0.26 0.01
+	Animate NeonHP1A2 xpos 111 Linear 0.00 0.01
+	Animate NeonHP1A2 xpos 89 Linear 0.05 0.01
+	Animate NeonHP1A2 xpos 115 Linear 0.09 0.01
+	Animate NeonHP1A2 xpos 87 Linear 0.15 0.01
+	Animate NeonHP1A2 xpos 97 Linear 0.20 0.01
+	Animate NeonHP1A2 xpos 100 Linear 0.26 0.01
+	Animate NeonHP1B0 xpos 101 Linear 0.00 0.01
+	Animate NeonHP1B0 xpos 114 Linear 0.05 0.01
+	Animate NeonHP1B0 xpos 102 Linear 0.09 0.01
+	Animate NeonHP1B0 xpos 95 Linear 0.15 0.01
+	Animate NeonHP1B0 xpos 92 Linear 0.20 0.01
+	Animate NeonHP1B0 xpos 98 Linear 0.26 0.01
+	Animate NeonHP1B1 xpos 91 Linear 0.00 0.01
+	Animate NeonHP1B1 xpos 99 Linear 0.05 0.01
+	Animate NeonHP1B1 xpos 85 Linear 0.09 0.01
+	Animate NeonHP1B1 xpos 113 Linear 0.15 0.01
+	Animate NeonHP1B1 xpos 100 Linear 0.20 0.01
+	Animate NeonHP1B1 xpos 98 Linear 0.26 0.01
+	Animate NeonHP1B2 xpos 103 Linear 0.00 0.01
+	Animate NeonHP1B2 xpos 94 Linear 0.05 0.01
+	Animate NeonHP1B2 xpos 104 Linear 0.09 0.01
+	Animate NeonHP1B2 xpos 95 Linear 0.15 0.01
+	Animate NeonHP1B2 xpos 84 Linear 0.20 0.01
+	Animate NeonHP1B2 xpos 98 Linear 0.26 0.01
+	Animate NeonHP1W0 xpos 109 Linear 0.00 0.01
+	Animate NeonHP1W0 xpos 107 Linear 0.05 0.01
+	Animate NeonHP1W0 xpos 108 Linear 0.09 0.01
+	Animate NeonHP1W0 xpos 89 Linear 0.15 0.01
+	Animate NeonHP1W0 xpos 94 Linear 0.20 0.01
+	Animate NeonHP1W0 xpos 99 Linear 0.26 0.01
 	Animate NeonHP1W0 FgColor NeonYellow Linear 0.00 0.01
 	Animate NeonHP1W0 FgColor NeonCyan Linear 0.09 0.01
 	Animate NeonHP1W0 FgColor NeonWhite Linear 0.20 0.01
 	Animate NeonHP1W0 FgColor NeonWhite Linear 0.26 0.01
-	Animate NeonHP1W1 xpos 61 Linear 0.00 0.01
-	Animate NeonHP1W1 xpos 80 Linear 0.05 0.01
-	Animate NeonHP1W1 xpos 81 Linear 0.09 0.01
-	Animate NeonHP1W1 xpos 79 Linear 0.15 0.01
-	Animate NeonHP1W1 xpos 70 Linear 0.20 0.01
-	Animate NeonHP1W1 xpos 73 Linear 0.26 0.01
+	Animate NeonHP1W1 xpos 93 Linear 0.00 0.01
+	Animate NeonHP1W1 xpos 92 Linear 0.05 0.01
+	Animate NeonHP1W1 xpos 93 Linear 0.09 0.01
+	Animate NeonHP1W1 xpos 110 Linear 0.15 0.01
+	Animate NeonHP1W1 xpos 109 Linear 0.20 0.01
+	Animate NeonHP1W1 xpos 99 Linear 0.26 0.01
 	Animate NeonHP1W1 FgColor NeonCyan Linear 0.00 0.01
 	Animate NeonHP1W1 FgColor NeonWhite Linear 0.09 0.01
 	Animate NeonHP1W1 FgColor NeonMagenta Linear 0.20 0.01
 	Animate NeonHP1W1 FgColor NeonWhite Linear 0.26 0.01
-	Animate NeonHP1W2 xpos 87 Linear 0.00 0.01
-	Animate NeonHP1W2 xpos 58 Linear 0.05 0.01
-	Animate NeonHP1W2 xpos 68 Linear 0.09 0.01
-	Animate NeonHP1W2 xpos 78 Linear 0.15 0.01
-	Animate NeonHP1W2 xpos 67 Linear 0.20 0.01
-	Animate NeonHP1W2 xpos 73 Linear 0.26 0.01
+	Animate NeonHP1W2 xpos 109 Linear 0.00 0.01
+	Animate NeonHP1W2 xpos 92 Linear 0.05 0.01
+	Animate NeonHP1W2 xpos 108 Linear 0.09 0.01
+	Animate NeonHP1W2 xpos 93 Linear 0.15 0.01
+	Animate NeonHP1W2 xpos 92 Linear 0.20 0.01
+	Animate NeonHP1W2 xpos 99 Linear 0.26 0.01
 	Animate NeonHP1W2 FgColor NeonWhite Linear 0.00 0.01
 	Animate NeonHP1W2 FgColor NeonYellow Linear 0.09 0.01
 	Animate NeonHP1W2 FgColor NeonCyan Linear 0.20 0.01
 	Animate NeonHP1W2 FgColor NeonWhite Linear 0.26 0.01
-	Animate NeonHP2S xpos 94 Linear 0.00 0.01
-	Animate NeonHP2S xpos 106 Linear 0.05 0.01
-	Animate NeonHP2S xpos 104 Linear 0.09 0.01
-	Animate NeonHP2S xpos 103 Linear 0.15 0.01
-	Animate NeonHP2S xpos 98 Linear 0.20 0.01
-	Animate NeonHP2S xpos 101 Linear 0.26 0.01
-	Animate NeonHP2A0 xpos 118 Linear 0.00 0.01
-	Animate NeonHP2A0 xpos 102 Linear 0.05 0.01
-	Animate NeonHP2A0 xpos 100 Linear 0.09 0.01
-	Animate NeonHP2A0 xpos 88 Linear 0.15 0.01
-	Animate NeonHP2A0 xpos 96 Linear 0.20 0.01
-	Animate NeonHP2A0 xpos 100 Linear 0.26 0.01
-	Animate NeonHP2A1 xpos 96 Linear 0.00 0.01
-	Animate NeonHP2A1 xpos 103 Linear 0.05 0.01
-	Animate NeonHP2A1 xpos 115 Linear 0.09 0.01
-	Animate NeonHP2A1 xpos 99 Linear 0.15 0.01
-	Animate NeonHP2A1 xpos 104 Linear 0.20 0.01
-	Animate NeonHP2A1 xpos 100 Linear 0.26 0.01
-	Animate NeonHP2A2 xpos 120 Linear 0.00 0.01
-	Animate NeonHP2A2 xpos 81 Linear 0.05 0.01
-	Animate NeonHP2A2 xpos 102 Linear 0.09 0.01
-	Animate NeonHP2A2 xpos 99 Linear 0.15 0.01
-	Animate NeonHP2A2 xpos 100 Linear 0.20 0.01
-	Animate NeonHP2A2 xpos 100 Linear 0.26 0.01
-	Animate NeonHP2B0 xpos 99 Linear 0.00 0.01
-	Animate NeonHP2B0 xpos 111 Linear 0.05 0.01
-	Animate NeonHP2B0 xpos 83 Linear 0.09 0.01
-	Animate NeonHP2B0 xpos 96 Linear 0.15 0.01
-	Animate NeonHP2B0 xpos 80 Linear 0.20 0.01
-	Animate NeonHP2B0 xpos 96 Linear 0.26 0.01
-	Animate NeonHP2B1 xpos 78 Linear 0.00 0.01
-	Animate NeonHP2B1 xpos 111 Linear 0.05 0.01
-	Animate NeonHP2B1 xpos 95 Linear 0.09 0.01
-	Animate NeonHP2B1 xpos 106 Linear 0.15 0.01
-	Animate NeonHP2B1 xpos 85 Linear 0.20 0.01
-	Animate NeonHP2B1 xpos 96 Linear 0.26 0.01
-	Animate NeonHP2B2 xpos 103 Linear 0.00 0.01
-	Animate NeonHP2B2 xpos 91 Linear 0.05 0.01
-	Animate NeonHP2B2 xpos 81 Linear 0.09 0.01
-	Animate NeonHP2B2 xpos 110 Linear 0.15 0.01
-	Animate NeonHP2B2 xpos 82 Linear 0.20 0.01
-	Animate NeonHP2B2 xpos 96 Linear 0.26 0.01
-	Animate NeonHP2W0 xpos 108 Linear 0.00 0.01
-	Animate NeonHP2W0 xpos 104 Linear 0.05 0.01
-	Animate NeonHP2W0 xpos 95 Linear 0.09 0.01
-	Animate NeonHP2W0 xpos 91 Linear 0.15 0.01
-	Animate NeonHP2W0 xpos 88 Linear 0.20 0.01
-	Animate NeonHP2W0 xpos 98 Linear 0.26 0.01
+	Animate NeonHP2S xpos 117 Linear 0.00 0.01
+	Animate NeonHP2S xpos 115 Linear 0.05 0.01
+	Animate NeonHP2S xpos 115 Linear 0.09 0.01
+	Animate NeonHP2S xpos 123 Linear 0.15 0.01
+	Animate NeonHP2S xpos 122 Linear 0.20 0.01
+	Animate NeonHP2S xpos 118 Linear 0.26 0.01
+	Animate NeonHP2A0 xpos 130 Linear 0.00 0.01
+	Animate NeonHP2A0 xpos 121 Linear 0.05 0.01
+	Animate NeonHP2A0 xpos 130 Linear 0.09 0.01
+	Animate NeonHP2A0 xpos 102 Linear 0.15 0.01
+	Animate NeonHP2A0 xpos 120 Linear 0.20 0.01
+	Animate NeonHP2A0 xpos 117 Linear 0.26 0.01
+	Animate NeonHP2A1 xpos 120 Linear 0.00 0.01
+	Animate NeonHP2A1 xpos 107 Linear 0.05 0.01
+	Animate NeonHP2A1 xpos 116 Linear 0.09 0.01
+	Animate NeonHP2A1 xpos 119 Linear 0.15 0.01
+	Animate NeonHP2A1 xpos 131 Linear 0.20 0.01
+	Animate NeonHP2A1 xpos 117 Linear 0.26 0.01
+	Animate NeonHP2A2 xpos 129 Linear 0.00 0.01
+	Animate NeonHP2A2 xpos 103 Linear 0.05 0.01
+	Animate NeonHP2A2 xpos 130 Linear 0.09 0.01
+	Animate NeonHP2A2 xpos 105 Linear 0.15 0.01
+	Animate NeonHP2A2 xpos 113 Linear 0.20 0.01
+	Animate NeonHP2A2 xpos 117 Linear 0.26 0.01
+	Animate NeonHP2B0 xpos 119 Linear 0.00 0.01
+	Animate NeonHP2B0 xpos 127 Linear 0.05 0.01
+	Animate NeonHP2B0 xpos 118 Linear 0.09 0.01
+	Animate NeonHP2B0 xpos 114 Linear 0.15 0.01
+	Animate NeonHP2B0 xpos 105 Linear 0.20 0.01
+	Animate NeonHP2B0 xpos 115 Linear 0.26 0.01
+	Animate NeonHP2B1 xpos 107 Linear 0.00 0.01
+	Animate NeonHP2B1 xpos 113 Linear 0.05 0.01
+	Animate NeonHP2B1 xpos 104 Linear 0.09 0.01
+	Animate NeonHP2B1 xpos 130 Linear 0.15 0.01
+	Animate NeonHP2B1 xpos 119 Linear 0.20 0.01
+	Animate NeonHP2B1 xpos 115 Linear 0.26 0.01
+	Animate NeonHP2B2 xpos 120 Linear 0.00 0.01
+	Animate NeonHP2B2 xpos 113 Linear 0.05 0.01
+	Animate NeonHP2B2 xpos 119 Linear 0.09 0.01
+	Animate NeonHP2B2 xpos 113 Linear 0.15 0.01
+	Animate NeonHP2B2 xpos 102 Linear 0.20 0.01
+	Animate NeonHP2B2 xpos 115 Linear 0.26 0.01
+	Animate NeonHP2W0 xpos 125 Linear 0.00 0.01
+	Animate NeonHP2W0 xpos 123 Linear 0.05 0.01
+	Animate NeonHP2W0 xpos 123 Linear 0.09 0.01
+	Animate NeonHP2W0 xpos 109 Linear 0.15 0.01
+	Animate NeonHP2W0 xpos 112 Linear 0.20 0.01
+	Animate NeonHP2W0 xpos 116 Linear 0.26 0.01
 	Animate NeonHP2W0 FgColor NeonYellow Linear 0.00 0.01
 	Animate NeonHP2W0 FgColor NeonCyan Linear 0.09 0.01
 	Animate NeonHP2W0 FgColor NeonWhite Linear 0.20 0.01
 	Animate NeonHP2W0 FgColor NeonWhite Linear 0.26 0.01
-	Animate NeonHP2W1 xpos 87 Linear 0.00 0.01
-	Animate NeonHP2W1 xpos 107 Linear 0.05 0.01
-	Animate NeonHP2W1 xpos 103 Linear 0.09 0.01
-	Animate NeonHP2W1 xpos 103 Linear 0.15 0.01
-	Animate NeonHP2W1 xpos 92 Linear 0.20 0.01
-	Animate NeonHP2W1 xpos 98 Linear 0.26 0.01
+	Animate NeonHP2W1 xpos 111 Linear 0.00 0.01
+	Animate NeonHP2W1 xpos 111 Linear 0.05 0.01
+	Animate NeonHP2W1 xpos 110 Linear 0.09 0.01
+	Animate NeonHP2W1 xpos 124 Linear 0.15 0.01
+	Animate NeonHP2W1 xpos 123 Linear 0.20 0.01
+	Animate NeonHP2W1 xpos 116 Linear 0.26 0.01
 	Animate NeonHP2W1 FgColor NeonCyan Linear 0.00 0.01
 	Animate NeonHP2W1 FgColor NeonWhite Linear 0.09 0.01
 	Animate NeonHP2W1 FgColor NeonMagenta Linear 0.20 0.01
 	Animate NeonHP2W1 FgColor NeonWhite Linear 0.26 0.01
-	Animate NeonHP2W2 xpos 111 Linear 0.00 0.01
-	Animate NeonHP2W2 xpos 86 Linear 0.05 0.01
-	Animate NeonHP2W2 xpos 94 Linear 0.09 0.01
-	Animate NeonHP2W2 xpos 106 Linear 0.15 0.01
-	Animate NeonHP2W2 xpos 93 Linear 0.20 0.01
-	Animate NeonHP2W2 xpos 98 Linear 0.26 0.01
+	Animate NeonHP2W2 xpos 123 Linear 0.00 0.01
+	Animate NeonHP2W2 xpos 108 Linear 0.05 0.01
+	Animate NeonHP2W2 xpos 126 Linear 0.09 0.01
+	Animate NeonHP2W2 xpos 109 Linear 0.15 0.01
+	Animate NeonHP2W2 xpos 105 Linear 0.20 0.01
+	Animate NeonHP2W2 xpos 116 Linear 0.26 0.01
 	Animate NeonHP2W2 FgColor NeonWhite Linear 0.00 0.01
 	Animate NeonHP2W2 FgColor NeonYellow Linear 0.09 0.01
 	Animate NeonHP2W2 FgColor NeonCyan Linear 0.20 0.01
@@ -477,44 +619,57 @@ event HudHealthDyingPulseStop
 {
 	StopEvent HudHealthDyingPulse 0.0
 	StopEvent HudHealthDyingPulseLoop 0.0
-	Animate NeonHP0S xpos 51 Linear 0.0 0.03
-	Animate NeonHP0A0 xpos 50 Linear 0.0 0.03
-	Animate NeonHP0A1 xpos 50 Linear 0.0 0.03
-	Animate NeonHP0A2 xpos 50 Linear 0.0 0.03
-	Animate NeonHP0B0 xpos 46 Linear 0.0 0.03
-	Animate NeonHP0B1 xpos 46 Linear 0.0 0.03
-	Animate NeonHP0B2 xpos 46 Linear 0.0 0.03
-	Animate NeonHP0W0 xpos 48 Linear 0.0 0.03
+	Animate NeonHP0S xpos 84 Linear 0.0 0.03
+	Animate NeonHPCS xpos 124 Linear 0.0 0.03
+	Animate NeonHP0A0 xpos 83 Linear 0.0 0.03
+	Animate NeonHPCA0 xpos 123 Linear 0.0 0.03
+	Animate NeonHP0A1 xpos 83 Linear 0.0 0.03
+	Animate NeonHPCA1 xpos 123 Linear 0.0 0.03
+	Animate NeonHP0A2 xpos 83 Linear 0.0 0.03
+	Animate NeonHPCA2 xpos 123 Linear 0.0 0.03
+	Animate NeonHP0B0 xpos 81 Linear 0.0 0.03
+	Animate NeonHPCB0 xpos 121 Linear 0.0 0.03
+	Animate NeonHP0B1 xpos 81 Linear 0.0 0.03
+	Animate NeonHPCB1 xpos 121 Linear 0.0 0.03
+	Animate NeonHP0B2 xpos 81 Linear 0.0 0.03
+	Animate NeonHPCB2 xpos 121 Linear 0.0 0.03
+	Animate NeonHP0W0 xpos 82 Linear 0.0 0.03
+	Animate NeonHPCW0 xpos 122 Linear 0.0 0.03
 	Animate NeonHP0W0 FgColor NeonWhite Linear 0.0 0.03
-	Animate NeonHP0W1 xpos 48 Linear 0.0 0.03
+	Animate NeonHPCW0 FgColor NeonWhite Linear 0.0 0.03
+	Animate NeonHP0W1 xpos 82 Linear 0.0 0.03
+	Animate NeonHPCW1 xpos 122 Linear 0.0 0.03
 	Animate NeonHP0W1 FgColor NeonWhite Linear 0.0 0.03
-	Animate NeonHP0W2 xpos 48 Linear 0.0 0.03
+	Animate NeonHPCW1 FgColor NeonWhite Linear 0.0 0.03
+	Animate NeonHP0W2 xpos 82 Linear 0.0 0.03
+	Animate NeonHPCW2 xpos 122 Linear 0.0 0.03
 	Animate NeonHP0W2 FgColor NeonWhite Linear 0.0 0.03
-	Animate NeonHP1S xpos 76 Linear 0.0 0.03
-	Animate NeonHP1A0 xpos 75 Linear 0.0 0.03
-	Animate NeonHP1A1 xpos 75 Linear 0.0 0.03
-	Animate NeonHP1A2 xpos 75 Linear 0.0 0.03
-	Animate NeonHP1B0 xpos 71 Linear 0.0 0.03
-	Animate NeonHP1B1 xpos 71 Linear 0.0 0.03
-	Animate NeonHP1B2 xpos 71 Linear 0.0 0.03
-	Animate NeonHP1W0 xpos 73 Linear 0.0 0.03
+	Animate NeonHPCW2 FgColor NeonWhite Linear 0.0 0.03
+	Animate NeonHP1S xpos 101 Linear 0.0 0.03
+	Animate NeonHP1A0 xpos 100 Linear 0.0 0.03
+	Animate NeonHP1A1 xpos 100 Linear 0.0 0.03
+	Animate NeonHP1A2 xpos 100 Linear 0.0 0.03
+	Animate NeonHP1B0 xpos 98 Linear 0.0 0.03
+	Animate NeonHP1B1 xpos 98 Linear 0.0 0.03
+	Animate NeonHP1B2 xpos 98 Linear 0.0 0.03
+	Animate NeonHP1W0 xpos 99 Linear 0.0 0.03
 	Animate NeonHP1W0 FgColor NeonWhite Linear 0.0 0.03
-	Animate NeonHP1W1 xpos 73 Linear 0.0 0.03
+	Animate NeonHP1W1 xpos 99 Linear 0.0 0.03
 	Animate NeonHP1W1 FgColor NeonWhite Linear 0.0 0.03
-	Animate NeonHP1W2 xpos 73 Linear 0.0 0.03
+	Animate NeonHP1W2 xpos 99 Linear 0.0 0.03
 	Animate NeonHP1W2 FgColor NeonWhite Linear 0.0 0.03
-	Animate NeonHP2S xpos 101 Linear 0.0 0.03
-	Animate NeonHP2A0 xpos 100 Linear 0.0 0.03
-	Animate NeonHP2A1 xpos 100 Linear 0.0 0.03
-	Animate NeonHP2A2 xpos 100 Linear 0.0 0.03
-	Animate NeonHP2B0 xpos 96 Linear 0.0 0.03
-	Animate NeonHP2B1 xpos 96 Linear 0.0 0.03
-	Animate NeonHP2B2 xpos 96 Linear 0.0 0.03
-	Animate NeonHP2W0 xpos 98 Linear 0.0 0.03
+	Animate NeonHP2S xpos 118 Linear 0.0 0.03
+	Animate NeonHP2A0 xpos 117 Linear 0.0 0.03
+	Animate NeonHP2A1 xpos 117 Linear 0.0 0.03
+	Animate NeonHP2A2 xpos 117 Linear 0.0 0.03
+	Animate NeonHP2B0 xpos 115 Linear 0.0 0.03
+	Animate NeonHP2B1 xpos 115 Linear 0.0 0.03
+	Animate NeonHP2B2 xpos 115 Linear 0.0 0.03
+	Animate NeonHP2W0 xpos 116 Linear 0.0 0.03
 	Animate NeonHP2W0 FgColor NeonWhite Linear 0.0 0.03
-	Animate NeonHP2W1 xpos 98 Linear 0.0 0.03
+	Animate NeonHP2W1 xpos 116 Linear 0.0 0.03
 	Animate NeonHP2W1 FgColor NeonWhite Linear 0.0 0.03
-	Animate NeonHP2W2 xpos 98 Linear 0.0 0.03
+	Animate NeonHP2W2 xpos 116 Linear 0.0 0.03
 	Animate NeonHP2W2 FgColor NeonWhite Linear 0.0 0.03
 	Animate NeonHPMosh Alpha 0 Linear 0.0 0.03
 }
@@ -534,194 +689,257 @@ event HudHealthBonusPulse
 	Animate NeonHPGlow2 Alpha 235 Linear 0.80 0.03
 	Animate NeonHPGlow2 Alpha 120 Linear 0.85 0.32
 	Animate NeonHP0A0 FgColor NeonCyan Linear 0.00 0.03
+	Animate NeonHPCA0 FgColor NeonCyan Linear 0.00 0.03
 	Animate NeonHP0A0 FgColor NeonYellow Linear 0.40 0.03
+	Animate NeonHPCA0 FgColor NeonYellow Linear 0.40 0.03
 	Animate NeonHP0A0 FgColor NeonMagenta Linear 0.80 0.03
-	Animate NeonHP0A0 xpos 60 Linear 0.92 0.01
-	Animate NeonHP0A0 xpos 49 Linear 0.97 0.01
-	Animate NeonHP0A0 xpos 50 Linear 1.02 0.01
+	Animate NeonHPCA0 FgColor NeonMagenta Linear 0.80 0.03
+	Animate NeonHP0A0 xpos 93 Linear 0.92 0.01
+	Animate NeonHPCA0 xpos 133 Linear 0.92 0.01
+	Animate NeonHP0A0 xpos 82 Linear 0.97 0.01
+	Animate NeonHPCA0 xpos 122 Linear 0.97 0.01
+	Animate NeonHP0A0 xpos 83 Linear 1.02 0.01
+	Animate NeonHPCA0 xpos 123 Linear 1.02 0.01
 	Animate NeonHP0A1 FgColor NeonCyan Linear 0.00 0.03
+	Animate NeonHPCA1 FgColor NeonCyan Linear 0.00 0.03
 	Animate NeonHP0A1 FgColor NeonYellow Linear 0.40 0.03
+	Animate NeonHPCA1 FgColor NeonYellow Linear 0.40 0.03
 	Animate NeonHP0A1 FgColor NeonMagenta Linear 0.80 0.03
-	Animate NeonHP0A1 xpos 48 Linear 0.92 0.01
-	Animate NeonHP0A1 xpos 59 Linear 0.97 0.01
-	Animate NeonHP0A1 xpos 50 Linear 1.02 0.01
+	Animate NeonHPCA1 FgColor NeonMagenta Linear 0.80 0.03
+	Animate NeonHP0A1 xpos 81 Linear 0.92 0.01
+	Animate NeonHPCA1 xpos 121 Linear 0.92 0.01
+	Animate NeonHP0A1 xpos 92 Linear 0.97 0.01
+	Animate NeonHPCA1 xpos 132 Linear 0.97 0.01
+	Animate NeonHP0A1 xpos 83 Linear 1.02 0.01
+	Animate NeonHPCA1 xpos 123 Linear 1.02 0.01
 	Animate NeonHP0A2 FgColor NeonCyan Linear 0.00 0.03
+	Animate NeonHPCA2 FgColor NeonCyan Linear 0.00 0.03
 	Animate NeonHP0A2 FgColor NeonYellow Linear 0.40 0.03
+	Animate NeonHPCA2 FgColor NeonYellow Linear 0.40 0.03
 	Animate NeonHP0A2 FgColor NeonMagenta Linear 0.80 0.03
-	Animate NeonHP0A2 xpos 57 Linear 0.92 0.01
-	Animate NeonHP0A2 xpos 47 Linear 0.97 0.01
-	Animate NeonHP0A2 xpos 50 Linear 1.02 0.01
+	Animate NeonHPCA2 FgColor NeonMagenta Linear 0.80 0.03
+	Animate NeonHP0A2 xpos 90 Linear 0.92 0.01
+	Animate NeonHPCA2 xpos 130 Linear 0.92 0.01
+	Animate NeonHP0A2 xpos 80 Linear 0.97 0.01
+	Animate NeonHPCA2 xpos 120 Linear 0.97 0.01
+	Animate NeonHP0A2 xpos 83 Linear 1.02 0.01
+	Animate NeonHPCA2 xpos 123 Linear 1.02 0.01
 	Animate NeonHP0B0 FgColor NeonYellow Linear 0.00 0.03
+	Animate NeonHPCB0 FgColor NeonYellow Linear 0.00 0.03
 	Animate NeonHP0B0 FgColor NeonMagenta Linear 0.40 0.03
+	Animate NeonHPCB0 FgColor NeonMagenta Linear 0.40 0.03
 	Animate NeonHP0B0 FgColor NeonCyan Linear 0.80 0.03
-	Animate NeonHP0B0 xpos 50 Linear 0.92 0.01
-	Animate NeonHP0B0 xpos 39 Linear 0.97 0.01
-	Animate NeonHP0B0 xpos 46 Linear 1.02 0.01
+	Animate NeonHPCB0 FgColor NeonCyan Linear 0.80 0.03
+	Animate NeonHP0B0 xpos 85 Linear 0.92 0.01
+	Animate NeonHPCB0 xpos 125 Linear 0.92 0.01
+	Animate NeonHP0B0 xpos 74 Linear 0.97 0.01
+	Animate NeonHPCB0 xpos 114 Linear 0.97 0.01
+	Animate NeonHP0B0 xpos 81 Linear 1.02 0.01
+	Animate NeonHPCB0 xpos 121 Linear 1.02 0.01
 	Animate NeonHP0B1 FgColor NeonYellow Linear 0.00 0.03
+	Animate NeonHPCB1 FgColor NeonYellow Linear 0.00 0.03
 	Animate NeonHP0B1 FgColor NeonMagenta Linear 0.40 0.03
+	Animate NeonHPCB1 FgColor NeonMagenta Linear 0.40 0.03
 	Animate NeonHP0B1 FgColor NeonCyan Linear 0.80 0.03
-	Animate NeonHP0B1 xpos 38 Linear 0.92 0.01
-	Animate NeonHP0B1 xpos 49 Linear 0.97 0.01
-	Animate NeonHP0B1 xpos 46 Linear 1.02 0.01
+	Animate NeonHPCB1 FgColor NeonCyan Linear 0.80 0.03
+	Animate NeonHP0B1 xpos 73 Linear 0.92 0.01
+	Animate NeonHPCB1 xpos 113 Linear 0.92 0.01
+	Animate NeonHP0B1 xpos 84 Linear 0.97 0.01
+	Animate NeonHPCB1 xpos 124 Linear 0.97 0.01
+	Animate NeonHP0B1 xpos 81 Linear 1.02 0.01
+	Animate NeonHPCB1 xpos 121 Linear 1.02 0.01
 	Animate NeonHP0B2 FgColor NeonYellow Linear 0.00 0.03
+	Animate NeonHPCB2 FgColor NeonYellow Linear 0.00 0.03
 	Animate NeonHP0B2 FgColor NeonMagenta Linear 0.40 0.03
+	Animate NeonHPCB2 FgColor NeonMagenta Linear 0.40 0.03
 	Animate NeonHP0B2 FgColor NeonCyan Linear 0.80 0.03
-	Animate NeonHP0B2 xpos 47 Linear 0.92 0.01
-	Animate NeonHP0B2 xpos 37 Linear 0.97 0.01
-	Animate NeonHP0B2 xpos 46 Linear 1.02 0.01
+	Animate NeonHPCB2 FgColor NeonCyan Linear 0.80 0.03
+	Animate NeonHP0B2 xpos 82 Linear 0.92 0.01
+	Animate NeonHPCB2 xpos 122 Linear 0.92 0.01
+	Animate NeonHP0B2 xpos 72 Linear 0.97 0.01
+	Animate NeonHPCB2 xpos 112 Linear 0.97 0.01
+	Animate NeonHP0B2 xpos 81 Linear 1.02 0.01
+	Animate NeonHPCB2 xpos 121 Linear 1.02 0.01
 	Animate NeonHP0W0 FgColor NeonYellow Linear 0.00 0.02
+	Animate NeonHPCW0 FgColor NeonYellow Linear 0.00 0.02
 	Animate NeonHP0W0 FgColor NeonWhite Linear 0.05 0.12
+	Animate NeonHPCW0 FgColor NeonWhite Linear 0.05 0.12
 	Animate NeonHP0W0 FgColor NeonYellow Linear 0.40 0.02
+	Animate NeonHPCW0 FgColor NeonYellow Linear 0.40 0.02
 	Animate NeonHP0W0 FgColor NeonWhite Linear 0.45 0.12
+	Animate NeonHPCW0 FgColor NeonWhite Linear 0.45 0.12
 	Animate NeonHP0W0 FgColor NeonYellow Linear 0.80 0.02
+	Animate NeonHPCW0 FgColor NeonYellow Linear 0.80 0.02
 	Animate NeonHP0W0 FgColor NeonWhite Linear 0.85 0.12
-	Animate NeonHP0W0 xpos 55 Linear 0.92 0.01
-	Animate NeonHP0W0 xpos 44 Linear 0.97 0.01
-	Animate NeonHP0W0 xpos 48 Linear 1.02 0.01
+	Animate NeonHPCW0 FgColor NeonWhite Linear 0.85 0.12
+	Animate NeonHP0W0 xpos 89 Linear 0.92 0.01
+	Animate NeonHPCW0 xpos 129 Linear 0.92 0.01
+	Animate NeonHP0W0 xpos 78 Linear 0.97 0.01
+	Animate NeonHPCW0 xpos 118 Linear 0.97 0.01
+	Animate NeonHP0W0 xpos 82 Linear 1.02 0.01
+	Animate NeonHPCW0 xpos 122 Linear 1.02 0.01
 	Animate NeonHP0W1 FgColor NeonYellow Linear 0.00 0.02
+	Animate NeonHPCW1 FgColor NeonYellow Linear 0.00 0.02
 	Animate NeonHP0W1 FgColor NeonWhite Linear 0.05 0.12
+	Animate NeonHPCW1 FgColor NeonWhite Linear 0.05 0.12
 	Animate NeonHP0W1 FgColor NeonYellow Linear 0.40 0.02
+	Animate NeonHPCW1 FgColor NeonYellow Linear 0.40 0.02
 	Animate NeonHP0W1 FgColor NeonWhite Linear 0.45 0.12
+	Animate NeonHPCW1 FgColor NeonWhite Linear 0.45 0.12
 	Animate NeonHP0W1 FgColor NeonYellow Linear 0.80 0.02
+	Animate NeonHPCW1 FgColor NeonYellow Linear 0.80 0.02
 	Animate NeonHP0W1 FgColor NeonWhite Linear 0.85 0.12
-	Animate NeonHP0W1 xpos 43 Linear 0.92 0.01
-	Animate NeonHP0W1 xpos 54 Linear 0.97 0.01
-	Animate NeonHP0W1 xpos 48 Linear 1.02 0.01
+	Animate NeonHPCW1 FgColor NeonWhite Linear 0.85 0.12
+	Animate NeonHP0W1 xpos 77 Linear 0.92 0.01
+	Animate NeonHPCW1 xpos 117 Linear 0.92 0.01
+	Animate NeonHP0W1 xpos 88 Linear 0.97 0.01
+	Animate NeonHPCW1 xpos 128 Linear 0.97 0.01
+	Animate NeonHP0W1 xpos 82 Linear 1.02 0.01
+	Animate NeonHPCW1 xpos 122 Linear 1.02 0.01
 	Animate NeonHP0W2 FgColor NeonYellow Linear 0.00 0.02
+	Animate NeonHPCW2 FgColor NeonYellow Linear 0.00 0.02
 	Animate NeonHP0W2 FgColor NeonWhite Linear 0.05 0.12
+	Animate NeonHPCW2 FgColor NeonWhite Linear 0.05 0.12
 	Animate NeonHP0W2 FgColor NeonYellow Linear 0.40 0.02
+	Animate NeonHPCW2 FgColor NeonYellow Linear 0.40 0.02
 	Animate NeonHP0W2 FgColor NeonWhite Linear 0.45 0.12
+	Animate NeonHPCW2 FgColor NeonWhite Linear 0.45 0.12
 	Animate NeonHP0W2 FgColor NeonYellow Linear 0.80 0.02
+	Animate NeonHPCW2 FgColor NeonYellow Linear 0.80 0.02
 	Animate NeonHP0W2 FgColor NeonWhite Linear 0.85 0.12
-	Animate NeonHP0W2 xpos 52 Linear 0.92 0.01
-	Animate NeonHP0W2 xpos 42 Linear 0.97 0.01
-	Animate NeonHP0W2 xpos 48 Linear 1.02 0.01
+	Animate NeonHPCW2 FgColor NeonWhite Linear 0.85 0.12
+	Animate NeonHP0W2 xpos 86 Linear 0.92 0.01
+	Animate NeonHPCW2 xpos 126 Linear 0.92 0.01
+	Animate NeonHP0W2 xpos 76 Linear 0.97 0.01
+	Animate NeonHPCW2 xpos 116 Linear 0.97 0.01
+	Animate NeonHP0W2 xpos 82 Linear 1.02 0.01
+	Animate NeonHPCW2 xpos 122 Linear 1.02 0.01
 	Animate NeonHP1A0 FgColor NeonCyan Linear 0.00 0.03
 	Animate NeonHP1A0 FgColor NeonYellow Linear 0.40 0.03
 	Animate NeonHP1A0 FgColor NeonMagenta Linear 0.80 0.03
-	Animate NeonHP1A0 xpos 85 Linear 0.92 0.01
-	Animate NeonHP1A0 xpos 74 Linear 0.97 0.01
-	Animate NeonHP1A0 xpos 75 Linear 1.02 0.01
+	Animate NeonHP1A0 xpos 110 Linear 0.92 0.01
+	Animate NeonHP1A0 xpos 99 Linear 0.97 0.01
+	Animate NeonHP1A0 xpos 100 Linear 1.02 0.01
 	Animate NeonHP1A1 FgColor NeonCyan Linear 0.00 0.03
 	Animate NeonHP1A1 FgColor NeonYellow Linear 0.40 0.03
 	Animate NeonHP1A1 FgColor NeonMagenta Linear 0.80 0.03
-	Animate NeonHP1A1 xpos 73 Linear 0.92 0.01
-	Animate NeonHP1A1 xpos 84 Linear 0.97 0.01
-	Animate NeonHP1A1 xpos 75 Linear 1.02 0.01
+	Animate NeonHP1A1 xpos 98 Linear 0.92 0.01
+	Animate NeonHP1A1 xpos 109 Linear 0.97 0.01
+	Animate NeonHP1A1 xpos 100 Linear 1.02 0.01
 	Animate NeonHP1A2 FgColor NeonCyan Linear 0.00 0.03
 	Animate NeonHP1A2 FgColor NeonYellow Linear 0.40 0.03
 	Animate NeonHP1A2 FgColor NeonMagenta Linear 0.80 0.03
-	Animate NeonHP1A2 xpos 82 Linear 0.92 0.01
-	Animate NeonHP1A2 xpos 72 Linear 0.97 0.01
-	Animate NeonHP1A2 xpos 75 Linear 1.02 0.01
+	Animate NeonHP1A2 xpos 107 Linear 0.92 0.01
+	Animate NeonHP1A2 xpos 97 Linear 0.97 0.01
+	Animate NeonHP1A2 xpos 100 Linear 1.02 0.01
 	Animate NeonHP1B0 FgColor NeonYellow Linear 0.00 0.03
 	Animate NeonHP1B0 FgColor NeonMagenta Linear 0.40 0.03
 	Animate NeonHP1B0 FgColor NeonCyan Linear 0.80 0.03
-	Animate NeonHP1B0 xpos 75 Linear 0.92 0.01
-	Animate NeonHP1B0 xpos 64 Linear 0.97 0.01
-	Animate NeonHP1B0 xpos 71 Linear 1.02 0.01
+	Animate NeonHP1B0 xpos 102 Linear 0.92 0.01
+	Animate NeonHP1B0 xpos 91 Linear 0.97 0.01
+	Animate NeonHP1B0 xpos 98 Linear 1.02 0.01
 	Animate NeonHP1B1 FgColor NeonYellow Linear 0.00 0.03
 	Animate NeonHP1B1 FgColor NeonMagenta Linear 0.40 0.03
 	Animate NeonHP1B1 FgColor NeonCyan Linear 0.80 0.03
-	Animate NeonHP1B1 xpos 63 Linear 0.92 0.01
-	Animate NeonHP1B1 xpos 74 Linear 0.97 0.01
-	Animate NeonHP1B1 xpos 71 Linear 1.02 0.01
+	Animate NeonHP1B1 xpos 90 Linear 0.92 0.01
+	Animate NeonHP1B1 xpos 101 Linear 0.97 0.01
+	Animate NeonHP1B1 xpos 98 Linear 1.02 0.01
 	Animate NeonHP1B2 FgColor NeonYellow Linear 0.00 0.03
 	Animate NeonHP1B2 FgColor NeonMagenta Linear 0.40 0.03
 	Animate NeonHP1B2 FgColor NeonCyan Linear 0.80 0.03
-	Animate NeonHP1B2 xpos 72 Linear 0.92 0.01
-	Animate NeonHP1B2 xpos 62 Linear 0.97 0.01
-	Animate NeonHP1B2 xpos 71 Linear 1.02 0.01
+	Animate NeonHP1B2 xpos 99 Linear 0.92 0.01
+	Animate NeonHP1B2 xpos 89 Linear 0.97 0.01
+	Animate NeonHP1B2 xpos 98 Linear 1.02 0.01
 	Animate NeonHP1W0 FgColor NeonYellow Linear 0.00 0.02
 	Animate NeonHP1W0 FgColor NeonWhite Linear 0.05 0.12
 	Animate NeonHP1W0 FgColor NeonYellow Linear 0.40 0.02
 	Animate NeonHP1W0 FgColor NeonWhite Linear 0.45 0.12
 	Animate NeonHP1W0 FgColor NeonYellow Linear 0.80 0.02
 	Animate NeonHP1W0 FgColor NeonWhite Linear 0.85 0.12
-	Animate NeonHP1W0 xpos 80 Linear 0.92 0.01
-	Animate NeonHP1W0 xpos 69 Linear 0.97 0.01
-	Animate NeonHP1W0 xpos 73 Linear 1.02 0.01
+	Animate NeonHP1W0 xpos 106 Linear 0.92 0.01
+	Animate NeonHP1W0 xpos 95 Linear 0.97 0.01
+	Animate NeonHP1W0 xpos 99 Linear 1.02 0.01
 	Animate NeonHP1W1 FgColor NeonYellow Linear 0.00 0.02
 	Animate NeonHP1W1 FgColor NeonWhite Linear 0.05 0.12
 	Animate NeonHP1W1 FgColor NeonYellow Linear 0.40 0.02
 	Animate NeonHP1W1 FgColor NeonWhite Linear 0.45 0.12
 	Animate NeonHP1W1 FgColor NeonYellow Linear 0.80 0.02
 	Animate NeonHP1W1 FgColor NeonWhite Linear 0.85 0.12
-	Animate NeonHP1W1 xpos 68 Linear 0.92 0.01
-	Animate NeonHP1W1 xpos 79 Linear 0.97 0.01
-	Animate NeonHP1W1 xpos 73 Linear 1.02 0.01
+	Animate NeonHP1W1 xpos 94 Linear 0.92 0.01
+	Animate NeonHP1W1 xpos 105 Linear 0.97 0.01
+	Animate NeonHP1W1 xpos 99 Linear 1.02 0.01
 	Animate NeonHP1W2 FgColor NeonYellow Linear 0.00 0.02
 	Animate NeonHP1W2 FgColor NeonWhite Linear 0.05 0.12
 	Animate NeonHP1W2 FgColor NeonYellow Linear 0.40 0.02
 	Animate NeonHP1W2 FgColor NeonWhite Linear 0.45 0.12
 	Animate NeonHP1W2 FgColor NeonYellow Linear 0.80 0.02
 	Animate NeonHP1W2 FgColor NeonWhite Linear 0.85 0.12
-	Animate NeonHP1W2 xpos 77 Linear 0.92 0.01
-	Animate NeonHP1W2 xpos 67 Linear 0.97 0.01
-	Animate NeonHP1W2 xpos 73 Linear 1.02 0.01
+	Animate NeonHP1W2 xpos 103 Linear 0.92 0.01
+	Animate NeonHP1W2 xpos 93 Linear 0.97 0.01
+	Animate NeonHP1W2 xpos 99 Linear 1.02 0.01
 	Animate NeonHP2A0 FgColor NeonCyan Linear 0.00 0.03
 	Animate NeonHP2A0 FgColor NeonYellow Linear 0.40 0.03
 	Animate NeonHP2A0 FgColor NeonMagenta Linear 0.80 0.03
-	Animate NeonHP2A0 xpos 110 Linear 0.92 0.01
-	Animate NeonHP2A0 xpos 99 Linear 0.97 0.01
-	Animate NeonHP2A0 xpos 100 Linear 1.02 0.01
+	Animate NeonHP2A0 xpos 127 Linear 0.92 0.01
+	Animate NeonHP2A0 xpos 116 Linear 0.97 0.01
+	Animate NeonHP2A0 xpos 117 Linear 1.02 0.01
 	Animate NeonHP2A1 FgColor NeonCyan Linear 0.00 0.03
 	Animate NeonHP2A1 FgColor NeonYellow Linear 0.40 0.03
 	Animate NeonHP2A1 FgColor NeonMagenta Linear 0.80 0.03
-	Animate NeonHP2A1 xpos 98 Linear 0.92 0.01
-	Animate NeonHP2A1 xpos 109 Linear 0.97 0.01
-	Animate NeonHP2A1 xpos 100 Linear 1.02 0.01
+	Animate NeonHP2A1 xpos 115 Linear 0.92 0.01
+	Animate NeonHP2A1 xpos 126 Linear 0.97 0.01
+	Animate NeonHP2A1 xpos 117 Linear 1.02 0.01
 	Animate NeonHP2A2 FgColor NeonCyan Linear 0.00 0.03
 	Animate NeonHP2A2 FgColor NeonYellow Linear 0.40 0.03
 	Animate NeonHP2A2 FgColor NeonMagenta Linear 0.80 0.03
-	Animate NeonHP2A2 xpos 107 Linear 0.92 0.01
-	Animate NeonHP2A2 xpos 97 Linear 0.97 0.01
-	Animate NeonHP2A2 xpos 100 Linear 1.02 0.01
+	Animate NeonHP2A2 xpos 124 Linear 0.92 0.01
+	Animate NeonHP2A2 xpos 114 Linear 0.97 0.01
+	Animate NeonHP2A2 xpos 117 Linear 1.02 0.01
 	Animate NeonHP2B0 FgColor NeonYellow Linear 0.00 0.03
 	Animate NeonHP2B0 FgColor NeonMagenta Linear 0.40 0.03
 	Animate NeonHP2B0 FgColor NeonCyan Linear 0.80 0.03
-	Animate NeonHP2B0 xpos 100 Linear 0.92 0.01
-	Animate NeonHP2B0 xpos 89 Linear 0.97 0.01
-	Animate NeonHP2B0 xpos 96 Linear 1.02 0.01
+	Animate NeonHP2B0 xpos 119 Linear 0.92 0.01
+	Animate NeonHP2B0 xpos 108 Linear 0.97 0.01
+	Animate NeonHP2B0 xpos 115 Linear 1.02 0.01
 	Animate NeonHP2B1 FgColor NeonYellow Linear 0.00 0.03
 	Animate NeonHP2B1 FgColor NeonMagenta Linear 0.40 0.03
 	Animate NeonHP2B1 FgColor NeonCyan Linear 0.80 0.03
-	Animate NeonHP2B1 xpos 88 Linear 0.92 0.01
-	Animate NeonHP2B1 xpos 99 Linear 0.97 0.01
-	Animate NeonHP2B1 xpos 96 Linear 1.02 0.01
+	Animate NeonHP2B1 xpos 107 Linear 0.92 0.01
+	Animate NeonHP2B1 xpos 118 Linear 0.97 0.01
+	Animate NeonHP2B1 xpos 115 Linear 1.02 0.01
 	Animate NeonHP2B2 FgColor NeonYellow Linear 0.00 0.03
 	Animate NeonHP2B2 FgColor NeonMagenta Linear 0.40 0.03
 	Animate NeonHP2B2 FgColor NeonCyan Linear 0.80 0.03
-	Animate NeonHP2B2 xpos 97 Linear 0.92 0.01
-	Animate NeonHP2B2 xpos 87 Linear 0.97 0.01
-	Animate NeonHP2B2 xpos 96 Linear 1.02 0.01
+	Animate NeonHP2B2 xpos 116 Linear 0.92 0.01
+	Animate NeonHP2B2 xpos 106 Linear 0.97 0.01
+	Animate NeonHP2B2 xpos 115 Linear 1.02 0.01
 	Animate NeonHP2W0 FgColor NeonYellow Linear 0.00 0.02
 	Animate NeonHP2W0 FgColor NeonWhite Linear 0.05 0.12
 	Animate NeonHP2W0 FgColor NeonYellow Linear 0.40 0.02
 	Animate NeonHP2W0 FgColor NeonWhite Linear 0.45 0.12
 	Animate NeonHP2W0 FgColor NeonYellow Linear 0.80 0.02
 	Animate NeonHP2W0 FgColor NeonWhite Linear 0.85 0.12
-	Animate NeonHP2W0 xpos 105 Linear 0.92 0.01
-	Animate NeonHP2W0 xpos 94 Linear 0.97 0.01
-	Animate NeonHP2W0 xpos 98 Linear 1.02 0.01
+	Animate NeonHP2W0 xpos 123 Linear 0.92 0.01
+	Animate NeonHP2W0 xpos 112 Linear 0.97 0.01
+	Animate NeonHP2W0 xpos 116 Linear 1.02 0.01
 	Animate NeonHP2W1 FgColor NeonYellow Linear 0.00 0.02
 	Animate NeonHP2W1 FgColor NeonWhite Linear 0.05 0.12
 	Animate NeonHP2W1 FgColor NeonYellow Linear 0.40 0.02
 	Animate NeonHP2W1 FgColor NeonWhite Linear 0.45 0.12
 	Animate NeonHP2W1 FgColor NeonYellow Linear 0.80 0.02
 	Animate NeonHP2W1 FgColor NeonWhite Linear 0.85 0.12
-	Animate NeonHP2W1 xpos 93 Linear 0.92 0.01
-	Animate NeonHP2W1 xpos 104 Linear 0.97 0.01
-	Animate NeonHP2W1 xpos 98 Linear 1.02 0.01
+	Animate NeonHP2W1 xpos 111 Linear 0.92 0.01
+	Animate NeonHP2W1 xpos 122 Linear 0.97 0.01
+	Animate NeonHP2W1 xpos 116 Linear 1.02 0.01
 	Animate NeonHP2W2 FgColor NeonYellow Linear 0.00 0.02
 	Animate NeonHP2W2 FgColor NeonWhite Linear 0.05 0.12
 	Animate NeonHP2W2 FgColor NeonYellow Linear 0.40 0.02
 	Animate NeonHP2W2 FgColor NeonWhite Linear 0.45 0.12
 	Animate NeonHP2W2 FgColor NeonYellow Linear 0.80 0.02
 	Animate NeonHP2W2 FgColor NeonWhite Linear 0.85 0.12
-	Animate NeonHP2W2 xpos 102 Linear 0.92 0.01
-	Animate NeonHP2W2 xpos 92 Linear 0.97 0.01
-	Animate NeonHP2W2 xpos 98 Linear 1.02 0.01
+	Animate NeonHP2W2 xpos 120 Linear 0.92 0.01
+	Animate NeonHP2W2 xpos 110 Linear 0.97 0.01
+	Animate NeonHP2W2 xpos 116 Linear 1.02 0.01
 	RunEvent HudHealthBonusPulseLoop 1.2000000000000002
 }
 event HudHealthBonusPulseLoop
@@ -732,58 +950,80 @@ event HudHealthBonusPulseStop
 {
 	StopEvent HudHealthBonusPulse 0.0
 	StopEvent HudHealthBonusPulseLoop 0.0
-	Animate NeonHP0S xpos 51 Linear 0.0 0.03
-	Animate NeonHP0A0 xpos 50 Linear 0.0 0.03
-	Animate NeonHP0A1 xpos 50 Linear 0.0 0.03
-	Animate NeonHP0A2 xpos 50 Linear 0.0 0.03
-	Animate NeonHP0B0 xpos 46 Linear 0.0 0.03
-	Animate NeonHP0B1 xpos 46 Linear 0.0 0.03
-	Animate NeonHP0B2 xpos 46 Linear 0.0 0.03
-	Animate NeonHP0W0 xpos 48 Linear 0.0 0.03
+	Animate NeonHP0S xpos 84 Linear 0.0 0.03
+	Animate NeonHPCS xpos 124 Linear 0.0 0.03
+	Animate NeonHP0A0 xpos 83 Linear 0.0 0.03
+	Animate NeonHPCA0 xpos 123 Linear 0.0 0.03
+	Animate NeonHP0A1 xpos 83 Linear 0.0 0.03
+	Animate NeonHPCA1 xpos 123 Linear 0.0 0.03
+	Animate NeonHP0A2 xpos 83 Linear 0.0 0.03
+	Animate NeonHPCA2 xpos 123 Linear 0.0 0.03
+	Animate NeonHP0B0 xpos 81 Linear 0.0 0.03
+	Animate NeonHPCB0 xpos 121 Linear 0.0 0.03
+	Animate NeonHP0B1 xpos 81 Linear 0.0 0.03
+	Animate NeonHPCB1 xpos 121 Linear 0.0 0.03
+	Animate NeonHP0B2 xpos 81 Linear 0.0 0.03
+	Animate NeonHPCB2 xpos 121 Linear 0.0 0.03
+	Animate NeonHP0W0 xpos 82 Linear 0.0 0.03
+	Animate NeonHPCW0 xpos 122 Linear 0.0 0.03
 	Animate NeonHP0W0 FgColor NeonWhite Linear 0.0 0.03
-	Animate NeonHP0W1 xpos 48 Linear 0.0 0.03
+	Animate NeonHPCW0 FgColor NeonWhite Linear 0.0 0.03
+	Animate NeonHP0W1 xpos 82 Linear 0.0 0.03
+	Animate NeonHPCW1 xpos 122 Linear 0.0 0.03
 	Animate NeonHP0W1 FgColor NeonWhite Linear 0.0 0.03
-	Animate NeonHP0W2 xpos 48 Linear 0.0 0.03
+	Animate NeonHPCW1 FgColor NeonWhite Linear 0.0 0.03
+	Animate NeonHP0W2 xpos 82 Linear 0.0 0.03
+	Animate NeonHPCW2 xpos 122 Linear 0.0 0.03
 	Animate NeonHP0W2 FgColor NeonWhite Linear 0.0 0.03
-	Animate NeonHP1S xpos 76 Linear 0.0 0.03
-	Animate NeonHP1A0 xpos 75 Linear 0.0 0.03
-	Animate NeonHP1A1 xpos 75 Linear 0.0 0.03
-	Animate NeonHP1A2 xpos 75 Linear 0.0 0.03
-	Animate NeonHP1B0 xpos 71 Linear 0.0 0.03
-	Animate NeonHP1B1 xpos 71 Linear 0.0 0.03
-	Animate NeonHP1B2 xpos 71 Linear 0.0 0.03
-	Animate NeonHP1W0 xpos 73 Linear 0.0 0.03
+	Animate NeonHPCW2 FgColor NeonWhite Linear 0.0 0.03
+	Animate NeonHP1S xpos 101 Linear 0.0 0.03
+	Animate NeonHP1A0 xpos 100 Linear 0.0 0.03
+	Animate NeonHP1A1 xpos 100 Linear 0.0 0.03
+	Animate NeonHP1A2 xpos 100 Linear 0.0 0.03
+	Animate NeonHP1B0 xpos 98 Linear 0.0 0.03
+	Animate NeonHP1B1 xpos 98 Linear 0.0 0.03
+	Animate NeonHP1B2 xpos 98 Linear 0.0 0.03
+	Animate NeonHP1W0 xpos 99 Linear 0.0 0.03
 	Animate NeonHP1W0 FgColor NeonWhite Linear 0.0 0.03
-	Animate NeonHP1W1 xpos 73 Linear 0.0 0.03
+	Animate NeonHP1W1 xpos 99 Linear 0.0 0.03
 	Animate NeonHP1W1 FgColor NeonWhite Linear 0.0 0.03
-	Animate NeonHP1W2 xpos 73 Linear 0.0 0.03
+	Animate NeonHP1W2 xpos 99 Linear 0.0 0.03
 	Animate NeonHP1W2 FgColor NeonWhite Linear 0.0 0.03
-	Animate NeonHP2S xpos 101 Linear 0.0 0.03
-	Animate NeonHP2A0 xpos 100 Linear 0.0 0.03
-	Animate NeonHP2A1 xpos 100 Linear 0.0 0.03
-	Animate NeonHP2A2 xpos 100 Linear 0.0 0.03
-	Animate NeonHP2B0 xpos 96 Linear 0.0 0.03
-	Animate NeonHP2B1 xpos 96 Linear 0.0 0.03
-	Animate NeonHP2B2 xpos 96 Linear 0.0 0.03
-	Animate NeonHP2W0 xpos 98 Linear 0.0 0.03
+	Animate NeonHP2S xpos 118 Linear 0.0 0.03
+	Animate NeonHP2A0 xpos 117 Linear 0.0 0.03
+	Animate NeonHP2A1 xpos 117 Linear 0.0 0.03
+	Animate NeonHP2A2 xpos 117 Linear 0.0 0.03
+	Animate NeonHP2B0 xpos 115 Linear 0.0 0.03
+	Animate NeonHP2B1 xpos 115 Linear 0.0 0.03
+	Animate NeonHP2B2 xpos 115 Linear 0.0 0.03
+	Animate NeonHP2W0 xpos 116 Linear 0.0 0.03
 	Animate NeonHP2W0 FgColor NeonWhite Linear 0.0 0.03
-	Animate NeonHP2W1 xpos 98 Linear 0.0 0.03
+	Animate NeonHP2W1 xpos 116 Linear 0.0 0.03
 	Animate NeonHP2W1 FgColor NeonWhite Linear 0.0 0.03
-	Animate NeonHP2W2 xpos 98 Linear 0.0 0.03
+	Animate NeonHP2W2 xpos 116 Linear 0.0 0.03
 	Animate NeonHP2W2 FgColor NeonWhite Linear 0.0 0.03
 	Animate NeonHPMosh Alpha 0 Linear 0.0 0.03
 	Animate NeonHPGlow0 Alpha 0 Linear 0.0 0.15
 	Animate NeonHPGlow1 Alpha 0 Linear 0.0 0.15
 	Animate NeonHPGlow2 Alpha 0 Linear 0.0 0.15
 	Animate NeonHP0A0 FgColor NeonMagenta Linear 0.0 0.1
+	Animate NeonHPCA0 FgColor NeonMagenta Linear 0.0 0.1
 	Animate NeonHP0A1 FgColor NeonMagenta Linear 0.0 0.1
+	Animate NeonHPCA1 FgColor NeonMagenta Linear 0.0 0.1
 	Animate NeonHP0A2 FgColor NeonMagenta Linear 0.0 0.1
+	Animate NeonHPCA2 FgColor NeonMagenta Linear 0.0 0.1
 	Animate NeonHP0B0 FgColor NeonCyan Linear 0.0 0.1
+	Animate NeonHPCB0 FgColor NeonCyan Linear 0.0 0.1
 	Animate NeonHP0B1 FgColor NeonCyan Linear 0.0 0.1
+	Animate NeonHPCB1 FgColor NeonCyan Linear 0.0 0.1
 	Animate NeonHP0B2 FgColor NeonCyan Linear 0.0 0.1
+	Animate NeonHPCB2 FgColor NeonCyan Linear 0.0 0.1
 	Animate NeonHP0W0 FgColor NeonWhite Linear 0.0 0.1
+	Animate NeonHPCW0 FgColor NeonWhite Linear 0.0 0.1
 	Animate NeonHP0W1 FgColor NeonWhite Linear 0.0 0.1
+	Animate NeonHPCW1 FgColor NeonWhite Linear 0.0 0.1
 	Animate NeonHP0W2 FgColor NeonWhite Linear 0.0 0.1
+	Animate NeonHPCW2 FgColor NeonWhite Linear 0.0 0.1
 	Animate NeonHP1A0 FgColor NeonMagenta Linear 0.0 0.1
 	Animate NeonHP1A1 FgColor NeonMagenta Linear 0.0 0.1
 	Animate NeonHP1A2 FgColor NeonMagenta Linear 0.0 0.1
@@ -866,218 +1106,290 @@ event HudMedicChargedStop
 
 event HudLowAmmoPulse
 {
-	Animate NeonAM0S xpos 43 Linear 0.00 0.01
-	Animate NeonAM0S xpos 36 Linear 0.05 0.01
-	Animate NeonAM0S xpos 43 Linear 0.09 0.01
-	Animate NeonAM0S xpos 44 Linear 0.15 0.01
-	Animate NeonAM0S xpos 44 Linear 0.20 0.01
-	Animate NeonAM0S xpos 39 Linear 0.26 0.01
-	Animate NeonAM0A0 xpos 33 Linear 0.00 0.01
-	Animate NeonAM0A0 xpos 25 Linear 0.05 0.01
-	Animate NeonAM0A0 xpos 33 Linear 0.09 0.01
-	Animate NeonAM0A0 xpos 35 Linear 0.15 0.01
-	Animate NeonAM0A0 xpos 55 Linear 0.20 0.01
-	Animate NeonAM0A0 xpos 38 Linear 0.26 0.01
-	Animate NeonAM0A1 xpos 54 Linear 0.00 0.01
+	Animate NeonAM0S xpos 29 Linear 0.00 0.01
+	Animate NeonAMCS wide 95 Linear 0.00 0.01
+	Animate NeonAM0S xpos 28 Linear 0.05 0.01
+	Animate NeonAMCS wide 94 Linear 0.05 0.01
+	Animate NeonAM0S xpos 23 Linear 0.09 0.01
+	Animate NeonAMCS wide 89 Linear 0.09 0.01
+	Animate NeonAM0S xpos 30 Linear 0.15 0.01
+	Animate NeonAMCS wide 96 Linear 0.15 0.01
+	Animate NeonAM0S xpos 29 Linear 0.20 0.01
+	Animate NeonAMCS wide 95 Linear 0.20 0.01
+	Animate NeonAM0S xpos 26 Linear 0.26 0.01
+	Animate NeonAMCS wide 92 Linear 0.26 0.01
+	Animate NeonAM0A0 xpos 24 Linear 0.00 0.01
+	Animate NeonAMCA0 wide 90 Linear 0.00 0.01
+	Animate NeonAM0A0 xpos 17 Linear 0.05 0.01
+	Animate NeonAMCA0 wide 83 Linear 0.05 0.01
+	Animate NeonAM0A0 xpos 23 Linear 0.09 0.01
+	Animate NeonAMCA0 wide 89 Linear 0.09 0.01
+	Animate NeonAM0A0 xpos 28 Linear 0.15 0.01
+	Animate NeonAMCA0 wide 94 Linear 0.15 0.01
+	Animate NeonAM0A0 xpos 26 Linear 0.20 0.01
+	Animate NeonAMCA0 wide 92 Linear 0.20 0.01
+	Animate NeonAM0A0 xpos 25 Linear 0.26 0.01
+	Animate NeonAMCA0 wide 91 Linear 0.26 0.01
+	Animate NeonAM0A1 xpos 35 Linear 0.00 0.01
+	Animate NeonAMCA1 wide 101 Linear 0.00 0.01
 	Animate NeonAM0A1 xpos 25 Linear 0.05 0.01
-	Animate NeonAM0A1 xpos 55 Linear 0.09 0.01
-	Animate NeonAM0A1 xpos 43 Linear 0.15 0.01
-	Animate NeonAM0A1 xpos 54 Linear 0.20 0.01
-	Animate NeonAM0A1 xpos 38 Linear 0.26 0.01
-	Animate NeonAM0A2 xpos 39 Linear 0.00 0.01
-	Animate NeonAM0A2 xpos 39 Linear 0.05 0.01
-	Animate NeonAM0A2 xpos 54 Linear 0.09 0.01
-	Animate NeonAM0A2 xpos 42 Linear 0.15 0.01
-	Animate NeonAM0A2 xpos 52 Linear 0.20 0.01
-	Animate NeonAM0A2 xpos 38 Linear 0.26 0.01
-	Animate NeonAM0B0 xpos 13 Linear 0.00 0.01
-	Animate NeonAM0B0 xpos 38 Linear 0.05 0.01
-	Animate NeonAM0B0 xpos 13 Linear 0.09 0.01
-	Animate NeonAM0B0 xpos 46 Linear 0.15 0.01
-	Animate NeonAM0B0 xpos 37 Linear 0.20 0.01
-	Animate NeonAM0B0 xpos 34 Linear 0.26 0.01
-	Animate NeonAM0B1 xpos 38 Linear 0.00 0.01
-	Animate NeonAM0B1 xpos 33 Linear 0.05 0.01
-	Animate NeonAM0B1 xpos 36 Linear 0.09 0.01
-	Animate NeonAM0B1 xpos 54 Linear 0.15 0.01
-	Animate NeonAM0B1 xpos 39 Linear 0.20 0.01
-	Animate NeonAM0B1 xpos 34 Linear 0.26 0.01
-	Animate NeonAM0B2 xpos 25 Linear 0.00 0.01
-	Animate NeonAM0B2 xpos 48 Linear 0.05 0.01
-	Animate NeonAM0B2 xpos 37 Linear 0.09 0.01
-	Animate NeonAM0B2 xpos 51 Linear 0.15 0.01
-	Animate NeonAM0B2 xpos 34 Linear 0.20 0.01
-	Animate NeonAM0B2 xpos 34 Linear 0.26 0.01
-	Animate NeonAM0W0 xpos 22 Linear 0.00 0.01
-	Animate NeonAM0W0 xpos 29 Linear 0.05 0.01
-	Animate NeonAM0W0 xpos 25 Linear 0.09 0.01
-	Animate NeonAM0W0 xpos 39 Linear 0.15 0.01
-	Animate NeonAM0W0 xpos 45 Linear 0.20 0.01
-	Animate NeonAM0W0 xpos 36 Linear 0.26 0.01
+	Animate NeonAMCA1 wide 91 Linear 0.05 0.01
+	Animate NeonAM0A1 xpos 24 Linear 0.09 0.01
+	Animate NeonAMCA1 wide 90 Linear 0.09 0.01
+	Animate NeonAM0A1 xpos 29 Linear 0.15 0.01
+	Animate NeonAMCA1 wide 95 Linear 0.15 0.01
+	Animate NeonAM0A1 xpos 36 Linear 0.20 0.01
+	Animate NeonAMCA1 wide 102 Linear 0.20 0.01
+	Animate NeonAM0A1 xpos 25 Linear 0.26 0.01
+	Animate NeonAMCA1 wide 91 Linear 0.26 0.01
+	Animate NeonAM0A2 xpos 36 Linear 0.00 0.01
+	Animate NeonAMCA2 wide 102 Linear 0.00 0.01
+	Animate NeonAM0A2 xpos 13 Linear 0.05 0.01
+	Animate NeonAMCA2 wide 79 Linear 0.05 0.01
+	Animate NeonAM0A2 xpos 26 Linear 0.09 0.01
+	Animate NeonAMCA2 wide 92 Linear 0.09 0.01
+	Animate NeonAM0A2 xpos 25 Linear 0.15 0.01
+	Animate NeonAMCA2 wide 91 Linear 0.15 0.01
+	Animate NeonAM0A2 xpos 33 Linear 0.20 0.01
+	Animate NeonAMCA2 wide 99 Linear 0.20 0.01
+	Animate NeonAM0A2 xpos 25 Linear 0.26 0.01
+	Animate NeonAMCA2 wide 91 Linear 0.26 0.01
+	Animate NeonAM0B0 xpos 11 Linear 0.00 0.01
+	Animate NeonAMCB0 wide 77 Linear 0.00 0.01
+	Animate NeonAM0B0 xpos 25 Linear 0.05 0.01
+	Animate NeonAMCB0 wide 91 Linear 0.05 0.01
+	Animate NeonAM0B0 xpos 12 Linear 0.09 0.01
+	Animate NeonAMCB0 wide 78 Linear 0.09 0.01
+	Animate NeonAM0B0 xpos 37 Linear 0.15 0.01
+	Animate NeonAMCB0 wide 103 Linear 0.15 0.01
+	Animate NeonAM0B0 xpos 12 Linear 0.20 0.01
+	Animate NeonAMCB0 wide 78 Linear 0.20 0.01
+	Animate NeonAM0B0 xpos 23 Linear 0.26 0.01
+	Animate NeonAMCB0 wide 89 Linear 0.26 0.01
+	Animate NeonAM0B1 xpos 26 Linear 0.00 0.01
+	Animate NeonAMCB1 wide 92 Linear 0.00 0.01
+	Animate NeonAM0B1 xpos 31 Linear 0.05 0.01
+	Animate NeonAMCB1 wide 97 Linear 0.05 0.01
+	Animate NeonAM0B1 xpos 13 Linear 0.09 0.01
+	Animate NeonAMCB1 wide 79 Linear 0.09 0.01
+	Animate NeonAM0B1 xpos 37 Linear 0.15 0.01
+	Animate NeonAMCB1 wide 103 Linear 0.15 0.01
+	Animate NeonAM0B1 xpos 26 Linear 0.20 0.01
+	Animate NeonAMCB1 wide 92 Linear 0.20 0.01
+	Animate NeonAM0B1 xpos 23 Linear 0.26 0.01
+	Animate NeonAMCB1 wide 89 Linear 0.26 0.01
+	Animate NeonAM0B2 xpos 22 Linear 0.00 0.01
+	Animate NeonAMCB2 wide 88 Linear 0.00 0.01
+	Animate NeonAM0B2 xpos 20 Linear 0.05 0.01
+	Animate NeonAMCB2 wide 86 Linear 0.05 0.01
+	Animate NeonAM0B2 xpos 15 Linear 0.09 0.01
+	Animate NeonAMCB2 wide 81 Linear 0.09 0.01
+	Animate NeonAM0B2 xpos 36 Linear 0.15 0.01
+	Animate NeonAMCB2 wide 102 Linear 0.15 0.01
+	Animate NeonAM0B2 xpos 25 Linear 0.20 0.01
+	Animate NeonAMCB2 wide 91 Linear 0.20 0.01
+	Animate NeonAM0B2 xpos 23 Linear 0.26 0.01
+	Animate NeonAMCB2 wide 89 Linear 0.26 0.01
+	Animate NeonAM0W0 xpos 16 Linear 0.00 0.01
+	Animate NeonAMCW0 wide 82 Linear 0.00 0.01
+	Animate NeonAM0W0 xpos 22 Linear 0.05 0.01
+	Animate NeonAMCW0 wide 88 Linear 0.05 0.01
+	Animate NeonAM0W0 xpos 17 Linear 0.09 0.01
+	Animate NeonAMCW0 wide 83 Linear 0.09 0.01
+	Animate NeonAM0W0 xpos 33 Linear 0.15 0.01
+	Animate NeonAMCW0 wide 99 Linear 0.15 0.01
+	Animate NeonAM0W0 xpos 18 Linear 0.20 0.01
+	Animate NeonAMCW0 wide 84 Linear 0.20 0.01
+	Animate NeonAM0W0 xpos 24 Linear 0.26 0.01
+	Animate NeonAMCW0 wide 90 Linear 0.26 0.01
 	Animate NeonAM0W0 FgColor NeonYellow Linear 0.00 0.01
+	Animate NeonAMCW0 FgColor NeonYellow Linear 0.00 0.01
 	Animate NeonAM0W0 FgColor NeonCyan Linear 0.09 0.01
+	Animate NeonAMCW0 FgColor NeonCyan Linear 0.09 0.01
 	Animate NeonAM0W0 FgColor NeonWhite Linear 0.20 0.01
+	Animate NeonAMCW0 FgColor NeonWhite Linear 0.20 0.01
 	Animate NeonAM0W0 FgColor NeonWhite Linear 0.26 0.01
-	Animate NeonAM0W1 xpos 46 Linear 0.00 0.01
+	Animate NeonAMCW0 FgColor NeonWhite Linear 0.26 0.01
+	Animate NeonAM0W1 xpos 28 Linear 0.00 0.01
+	Animate NeonAMCW1 wide 94 Linear 0.00 0.01
 	Animate NeonAM0W1 xpos 30 Linear 0.05 0.01
-	Animate NeonAM0W1 xpos 42 Linear 0.09 0.01
-	Animate NeonAM0W1 xpos 47 Linear 0.15 0.01
-	Animate NeonAM0W1 xpos 49 Linear 0.20 0.01
-	Animate NeonAM0W1 xpos 36 Linear 0.26 0.01
+	Animate NeonAMCW1 wide 96 Linear 0.05 0.01
+	Animate NeonAM0W1 xpos 17 Linear 0.09 0.01
+	Animate NeonAMCW1 wide 83 Linear 0.09 0.01
+	Animate NeonAM0W1 xpos 32 Linear 0.15 0.01
+	Animate NeonAMCW1 wide 98 Linear 0.15 0.01
+	Animate NeonAM0W1 xpos 31 Linear 0.20 0.01
+	Animate NeonAMCW1 wide 97 Linear 0.20 0.01
+	Animate NeonAM0W1 xpos 24 Linear 0.26 0.01
+	Animate NeonAMCW1 wide 90 Linear 0.26 0.01
 	Animate NeonAM0W1 FgColor NeonCyan Linear 0.00 0.01
+	Animate NeonAMCW1 FgColor NeonCyan Linear 0.00 0.01
 	Animate NeonAM0W1 FgColor NeonWhite Linear 0.09 0.01
+	Animate NeonAMCW1 FgColor NeonWhite Linear 0.09 0.01
 	Animate NeonAM0W1 FgColor NeonMagenta Linear 0.20 0.01
+	Animate NeonAMCW1 FgColor NeonMagenta Linear 0.20 0.01
 	Animate NeonAM0W1 FgColor NeonWhite Linear 0.26 0.01
-	Animate NeonAM0W2 xpos 32 Linear 0.00 0.01
-	Animate NeonAM0W2 xpos 42 Linear 0.05 0.01
-	Animate NeonAM0W2 xpos 46 Linear 0.09 0.01
-	Animate NeonAM0W2 xpos 48 Linear 0.15 0.01
-	Animate NeonAM0W2 xpos 41 Linear 0.20 0.01
-	Animate NeonAM0W2 xpos 36 Linear 0.26 0.01
+	Animate NeonAMCW1 FgColor NeonWhite Linear 0.26 0.01
+	Animate NeonAM0W2 xpos 30 Linear 0.00 0.01
+	Animate NeonAMCW2 wide 96 Linear 0.00 0.01
+	Animate NeonAM0W2 xpos 13 Linear 0.05 0.01
+	Animate NeonAMCW2 wide 79 Linear 0.05 0.01
+	Animate NeonAM0W2 xpos 19 Linear 0.09 0.01
+	Animate NeonAMCW2 wide 85 Linear 0.09 0.01
+	Animate NeonAM0W2 xpos 33 Linear 0.15 0.01
+	Animate NeonAMCW2 wide 99 Linear 0.15 0.01
+	Animate NeonAM0W2 xpos 29 Linear 0.20 0.01
+	Animate NeonAMCW2 wide 95 Linear 0.20 0.01
+	Animate NeonAM0W2 xpos 24 Linear 0.26 0.01
+	Animate NeonAMCW2 wide 90 Linear 0.26 0.01
 	Animate NeonAM0W2 FgColor NeonWhite Linear 0.00 0.01
+	Animate NeonAMCW2 FgColor NeonWhite Linear 0.00 0.01
 	Animate NeonAM0W2 FgColor NeonYellow Linear 0.09 0.01
+	Animate NeonAMCW2 FgColor NeonYellow Linear 0.09 0.01
 	Animate NeonAM0W2 FgColor NeonCyan Linear 0.20 0.01
+	Animate NeonAMCW2 FgColor NeonCyan Linear 0.20 0.01
 	Animate NeonAM0W2 FgColor NeonWhite Linear 0.26 0.01
-	Animate NeonAM1S xpos 67 Linear 0.00 0.01
-	Animate NeonAM1S xpos 61 Linear 0.05 0.01
-	Animate NeonAM1S xpos 69 Linear 0.09 0.01
-	Animate NeonAM1S xpos 68 Linear 0.15 0.01
-	Animate NeonAM1S xpos 70 Linear 0.20 0.01
-	Animate NeonAM1S xpos 64 Linear 0.26 0.01
-	Animate NeonAM1A0 xpos 59 Linear 0.00 0.01
-	Animate NeonAM1A0 xpos 53 Linear 0.05 0.01
-	Animate NeonAM1A0 xpos 56 Linear 0.09 0.01
-	Animate NeonAM1A0 xpos 58 Linear 0.15 0.01
-	Animate NeonAM1A0 xpos 80 Linear 0.20 0.01
-	Animate NeonAM1A0 xpos 63 Linear 0.26 0.01
-	Animate NeonAM1A1 xpos 78 Linear 0.00 0.01
-	Animate NeonAM1A1 xpos 51 Linear 0.05 0.01
-	Animate NeonAM1A1 xpos 80 Linear 0.09 0.01
-	Animate NeonAM1A1 xpos 67 Linear 0.15 0.01
-	Animate NeonAM1A1 xpos 82 Linear 0.20 0.01
-	Animate NeonAM1A1 xpos 63 Linear 0.26 0.01
-	Animate NeonAM1A2 xpos 68 Linear 0.00 0.01
-	Animate NeonAM1A2 xpos 63 Linear 0.05 0.01
-	Animate NeonAM1A2 xpos 77 Linear 0.09 0.01
-	Animate NeonAM1A2 xpos 66 Linear 0.15 0.01
-	Animate NeonAM1A2 xpos 78 Linear 0.20 0.01
-	Animate NeonAM1A2 xpos 63 Linear 0.26 0.01
-	Animate NeonAM1B0 xpos 40 Linear 0.00 0.01
-	Animate NeonAM1B0 xpos 61 Linear 0.05 0.01
-	Animate NeonAM1B0 xpos 39 Linear 0.09 0.01
-	Animate NeonAM1B0 xpos 72 Linear 0.15 0.01
-	Animate NeonAM1B0 xpos 63 Linear 0.20 0.01
-	Animate NeonAM1B0 xpos 59 Linear 0.26 0.01
-	Animate NeonAM1B1 xpos 61 Linear 0.00 0.01
-	Animate NeonAM1B1 xpos 61 Linear 0.05 0.01
-	Animate NeonAM1B1 xpos 59 Linear 0.09 0.01
-	Animate NeonAM1B1 xpos 77 Linear 0.15 0.01
-	Animate NeonAM1B1 xpos 65 Linear 0.20 0.01
-	Animate NeonAM1B1 xpos 59 Linear 0.26 0.01
-	Animate NeonAM1B2 xpos 47 Linear 0.00 0.01
-	Animate NeonAM1B2 xpos 76 Linear 0.05 0.01
-	Animate NeonAM1B2 xpos 59 Linear 0.09 0.01
-	Animate NeonAM1B2 xpos 74 Linear 0.15 0.01
-	Animate NeonAM1B2 xpos 60 Linear 0.20 0.01
-	Animate NeonAM1B2 xpos 59 Linear 0.26 0.01
-	Animate NeonAM1W0 xpos 48 Linear 0.00 0.01
-	Animate NeonAM1W0 xpos 57 Linear 0.05 0.01
-	Animate NeonAM1W0 xpos 46 Linear 0.09 0.01
-	Animate NeonAM1W0 xpos 64 Linear 0.15 0.01
-	Animate NeonAM1W0 xpos 69 Linear 0.20 0.01
-	Animate NeonAM1W0 xpos 61 Linear 0.26 0.01
+	Animate NeonAMCW2 FgColor NeonWhite Linear 0.26 0.01
+	Animate NeonAM1S xpos 45 Linear 0.00 0.01
+	Animate NeonAM1S xpos 45 Linear 0.05 0.01
+	Animate NeonAM1S xpos 41 Linear 0.09 0.01
+	Animate NeonAM1S xpos 46 Linear 0.15 0.01
+	Animate NeonAM1S xpos 45 Linear 0.20 0.01
+	Animate NeonAM1S xpos 43 Linear 0.26 0.01
+	Animate NeonAM1A0 xpos 41 Linear 0.00 0.01
+	Animate NeonAM1A0 xpos 36 Linear 0.05 0.01
+	Animate NeonAM1A0 xpos 38 Linear 0.09 0.01
+	Animate NeonAM1A0 xpos 47 Linear 0.15 0.01
+	Animate NeonAM1A0 xpos 44 Linear 0.20 0.01
+	Animate NeonAM1A0 xpos 42 Linear 0.26 0.01
+	Animate NeonAM1A1 xpos 55 Linear 0.00 0.01
+	Animate NeonAM1A1 xpos 40 Linear 0.05 0.01
+	Animate NeonAM1A1 xpos 39 Linear 0.09 0.01
+	Animate NeonAM1A1 xpos 46 Linear 0.15 0.01
+	Animate NeonAM1A1 xpos 52 Linear 0.20 0.01
+	Animate NeonAM1A1 xpos 42 Linear 0.26 0.01
+	Animate NeonAM1A2 xpos 54 Linear 0.00 0.01
+	Animate NeonAM1A2 xpos 30 Linear 0.05 0.01
+	Animate NeonAM1A2 xpos 42 Linear 0.09 0.01
+	Animate NeonAM1A2 xpos 45 Linear 0.15 0.01
+	Animate NeonAM1A2 xpos 54 Linear 0.20 0.01
+	Animate NeonAM1A2 xpos 42 Linear 0.26 0.01
+	Animate NeonAM1B0 xpos 27 Linear 0.00 0.01
+	Animate NeonAM1B0 xpos 40 Linear 0.05 0.01
+	Animate NeonAM1B0 xpos 28 Linear 0.09 0.01
+	Animate NeonAM1B0 xpos 55 Linear 0.15 0.01
+	Animate NeonAM1B0 xpos 31 Linear 0.20 0.01
+	Animate NeonAM1B0 xpos 40 Linear 0.26 0.01
+	Animate NeonAM1B1 xpos 41 Linear 0.00 0.01
+	Animate NeonAM1B1 xpos 49 Linear 0.05 0.01
+	Animate NeonAM1B1 xpos 31 Linear 0.09 0.01
+	Animate NeonAM1B1 xpos 55 Linear 0.15 0.01
+	Animate NeonAM1B1 xpos 41 Linear 0.20 0.01
+	Animate NeonAM1B1 xpos 40 Linear 0.26 0.01
+	Animate NeonAM1B2 xpos 42 Linear 0.00 0.01
+	Animate NeonAM1B2 xpos 35 Linear 0.05 0.01
+	Animate NeonAM1B2 xpos 30 Linear 0.09 0.01
+	Animate NeonAM1B2 xpos 54 Linear 0.15 0.01
+	Animate NeonAM1B2 xpos 39 Linear 0.20 0.01
+	Animate NeonAM1B2 xpos 40 Linear 0.26 0.01
+	Animate NeonAM1W0 xpos 36 Linear 0.00 0.01
+	Animate NeonAM1W0 xpos 36 Linear 0.05 0.01
+	Animate NeonAM1W0 xpos 32 Linear 0.09 0.01
+	Animate NeonAM1W0 xpos 51 Linear 0.15 0.01
+	Animate NeonAM1W0 xpos 36 Linear 0.20 0.01
+	Animate NeonAM1W0 xpos 41 Linear 0.26 0.01
 	Animate NeonAM1W0 FgColor NeonYellow Linear 0.00 0.01
 	Animate NeonAM1W0 FgColor NeonCyan Linear 0.09 0.01
 	Animate NeonAM1W0 FgColor NeonWhite Linear 0.20 0.01
 	Animate NeonAM1W0 FgColor NeonWhite Linear 0.26 0.01
-	Animate NeonAM1W1 xpos 71 Linear 0.00 0.01
-	Animate NeonAM1W1 xpos 57 Linear 0.05 0.01
-	Animate NeonAM1W1 xpos 71 Linear 0.09 0.01
-	Animate NeonAM1W1 xpos 70 Linear 0.15 0.01
-	Animate NeonAM1W1 xpos 74 Linear 0.20 0.01
-	Animate NeonAM1W1 xpos 61 Linear 0.26 0.01
+	Animate NeonAM1W1 xpos 48 Linear 0.00 0.01
+	Animate NeonAM1W1 xpos 43 Linear 0.05 0.01
+	Animate NeonAM1W1 xpos 34 Linear 0.09 0.01
+	Animate NeonAM1W1 xpos 48 Linear 0.15 0.01
+	Animate NeonAM1W1 xpos 48 Linear 0.20 0.01
+	Animate NeonAM1W1 xpos 41 Linear 0.26 0.01
 	Animate NeonAM1W1 FgColor NeonCyan Linear 0.00 0.01
 	Animate NeonAM1W1 FgColor NeonWhite Linear 0.09 0.01
 	Animate NeonAM1W1 FgColor NeonMagenta Linear 0.20 0.01
 	Animate NeonAM1W1 FgColor NeonWhite Linear 0.26 0.01
-	Animate NeonAM1W2 xpos 55 Linear 0.00 0.01
-	Animate NeonAM1W2 xpos 71 Linear 0.05 0.01
-	Animate NeonAM1W2 xpos 69 Linear 0.09 0.01
-	Animate NeonAM1W2 xpos 69 Linear 0.15 0.01
-	Animate NeonAM1W2 xpos 67 Linear 0.20 0.01
-	Animate NeonAM1W2 xpos 61 Linear 0.26 0.01
+	Animate NeonAM1W2 xpos 49 Linear 0.00 0.01
+	Animate NeonAM1W2 xpos 34 Linear 0.05 0.01
+	Animate NeonAM1W2 xpos 34 Linear 0.09 0.01
+	Animate NeonAM1W2 xpos 50 Linear 0.15 0.01
+	Animate NeonAM1W2 xpos 44 Linear 0.20 0.01
+	Animate NeonAM1W2 xpos 41 Linear 0.26 0.01
 	Animate NeonAM1W2 FgColor NeonWhite Linear 0.00 0.01
 	Animate NeonAM1W2 FgColor NeonYellow Linear 0.09 0.01
 	Animate NeonAM1W2 FgColor NeonCyan Linear 0.20 0.01
 	Animate NeonAM1W2 FgColor NeonWhite Linear 0.26 0.01
-	Animate NeonAM2S xpos 94 Linear 0.00 0.01
-	Animate NeonAM2S xpos 86 Linear 0.05 0.01
-	Animate NeonAM2S xpos 93 Linear 0.09 0.01
-	Animate NeonAM2S xpos 95 Linear 0.15 0.01
-	Animate NeonAM2S xpos 95 Linear 0.20 0.01
-	Animate NeonAM2S xpos 89 Linear 0.26 0.01
-	Animate NeonAM2A0 xpos 80 Linear 0.00 0.01
-	Animate NeonAM2A0 xpos 77 Linear 0.05 0.01
-	Animate NeonAM2A0 xpos 81 Linear 0.09 0.01
-	Animate NeonAM2A0 xpos 86 Linear 0.15 0.01
-	Animate NeonAM2A0 xpos 106 Linear 0.20 0.01
-	Animate NeonAM2A0 xpos 88 Linear 0.26 0.01
-	Animate NeonAM2A1 xpos 105 Linear 0.00 0.01
-	Animate NeonAM2A1 xpos 73 Linear 0.05 0.01
-	Animate NeonAM2A1 xpos 102 Linear 0.09 0.01
-	Animate NeonAM2A1 xpos 93 Linear 0.15 0.01
-	Animate NeonAM2A1 xpos 104 Linear 0.20 0.01
-	Animate NeonAM2A1 xpos 88 Linear 0.26 0.01
-	Animate NeonAM2A2 xpos 91 Linear 0.00 0.01
-	Animate NeonAM2A2 xpos 91 Linear 0.05 0.01
-	Animate NeonAM2A2 xpos 102 Linear 0.09 0.01
-	Animate NeonAM2A2 xpos 92 Linear 0.15 0.01
-	Animate NeonAM2A2 xpos 100 Linear 0.20 0.01
-	Animate NeonAM2A2 xpos 88 Linear 0.26 0.01
-	Animate NeonAM2B0 xpos 66 Linear 0.00 0.01
-	Animate NeonAM2B0 xpos 86 Linear 0.05 0.01
-	Animate NeonAM2B0 xpos 65 Linear 0.09 0.01
-	Animate NeonAM2B0 xpos 93 Linear 0.15 0.01
-	Animate NeonAM2B0 xpos 85 Linear 0.20 0.01
-	Animate NeonAM2B0 xpos 84 Linear 0.26 0.01
-	Animate NeonAM2B1 xpos 87 Linear 0.00 0.01
-	Animate NeonAM2B1 xpos 84 Linear 0.05 0.01
-	Animate NeonAM2B1 xpos 87 Linear 0.09 0.01
-	Animate NeonAM2B1 xpos 100 Linear 0.15 0.01
-	Animate NeonAM2B1 xpos 88 Linear 0.20 0.01
-	Animate NeonAM2B1 xpos 84 Linear 0.26 0.01
-	Animate NeonAM2B2 xpos 71 Linear 0.00 0.01
-	Animate NeonAM2B2 xpos 98 Linear 0.05 0.01
-	Animate NeonAM2B2 xpos 88 Linear 0.09 0.01
-	Animate NeonAM2B2 xpos 103 Linear 0.15 0.01
-	Animate NeonAM2B2 xpos 83 Linear 0.20 0.01
-	Animate NeonAM2B2 xpos 84 Linear 0.26 0.01
-	Animate NeonAM2W0 xpos 75 Linear 0.00 0.01
-	Animate NeonAM2W0 xpos 82 Linear 0.05 0.01
-	Animate NeonAM2W0 xpos 74 Linear 0.09 0.01
-	Animate NeonAM2W0 xpos 89 Linear 0.15 0.01
-	Animate NeonAM2W0 xpos 98 Linear 0.20 0.01
-	Animate NeonAM2W0 xpos 86 Linear 0.26 0.01
+	Animate NeonAM2S xpos 64 Linear 0.00 0.01
+	Animate NeonAM2S xpos 61 Linear 0.05 0.01
+	Animate NeonAM2S xpos 56 Linear 0.09 0.01
+	Animate NeonAM2S xpos 64 Linear 0.15 0.01
+	Animate NeonAM2S xpos 63 Linear 0.20 0.01
+	Animate NeonAM2S xpos 60 Linear 0.26 0.01
+	Animate NeonAM2A0 xpos 58 Linear 0.00 0.01
+	Animate NeonAM2A0 xpos 51 Linear 0.05 0.01
+	Animate NeonAM2A0 xpos 59 Linear 0.09 0.01
+	Animate NeonAM2A0 xpos 65 Linear 0.15 0.01
+	Animate NeonAM2A0 xpos 57 Linear 0.20 0.01
+	Animate NeonAM2A0 xpos 59 Linear 0.26 0.01
+	Animate NeonAM2A1 xpos 71 Linear 0.00 0.01
+	Animate NeonAM2A1 xpos 57 Linear 0.05 0.01
+	Animate NeonAM2A1 xpos 59 Linear 0.09 0.01
+	Animate NeonAM2A1 xpos 64 Linear 0.15 0.01
+	Animate NeonAM2A1 xpos 71 Linear 0.20 0.01
+	Animate NeonAM2A1 xpos 59 Linear 0.26 0.01
+	Animate NeonAM2A2 xpos 68 Linear 0.00 0.01
+	Animate NeonAM2A2 xpos 44 Linear 0.05 0.01
+	Animate NeonAM2A2 xpos 60 Linear 0.09 0.01
+	Animate NeonAM2A2 xpos 59 Linear 0.15 0.01
+	Animate NeonAM2A2 xpos 69 Linear 0.20 0.01
+	Animate NeonAM2A2 xpos 59 Linear 0.26 0.01
+	Animate NeonAM2B0 xpos 47 Linear 0.00 0.01
+	Animate NeonAM2B0 xpos 57 Linear 0.05 0.01
+	Animate NeonAM2B0 xpos 46 Linear 0.09 0.01
+	Animate NeonAM2B0 xpos 69 Linear 0.15 0.01
+	Animate NeonAM2B0 xpos 49 Linear 0.20 0.01
+	Animate NeonAM2B0 xpos 57 Linear 0.26 0.01
+	Animate NeonAM2B1 xpos 58 Linear 0.00 0.01
+	Animate NeonAM2B1 xpos 67 Linear 0.05 0.01
+	Animate NeonAM2B1 xpos 44 Linear 0.09 0.01
+	Animate NeonAM2B1 xpos 69 Linear 0.15 0.01
+	Animate NeonAM2B1 xpos 59 Linear 0.20 0.01
+	Animate NeonAM2B1 xpos 57 Linear 0.26 0.01
+	Animate NeonAM2B2 xpos 57 Linear 0.00 0.01
+	Animate NeonAM2B2 xpos 55 Linear 0.05 0.01
+	Animate NeonAM2B2 xpos 45 Linear 0.09 0.01
+	Animate NeonAM2B2 xpos 69 Linear 0.15 0.01
+	Animate NeonAM2B2 xpos 55 Linear 0.20 0.01
+	Animate NeonAM2B2 xpos 57 Linear 0.26 0.01
+	Animate NeonAM2W0 xpos 50 Linear 0.00 0.01
+	Animate NeonAM2W0 xpos 57 Linear 0.05 0.01
+	Animate NeonAM2W0 xpos 53 Linear 0.09 0.01
+	Animate NeonAM2W0 xpos 66 Linear 0.15 0.01
+	Animate NeonAM2W0 xpos 55 Linear 0.20 0.01
+	Animate NeonAM2W0 xpos 58 Linear 0.26 0.01
 	Animate NeonAM2W0 FgColor NeonYellow Linear 0.00 0.01
 	Animate NeonAM2W0 FgColor NeonCyan Linear 0.09 0.01
 	Animate NeonAM2W0 FgColor NeonWhite Linear 0.20 0.01
 	Animate NeonAM2W0 FgColor NeonWhite Linear 0.26 0.01
-	Animate NeonAM2W1 xpos 93 Linear 0.00 0.01
-	Animate NeonAM2W1 xpos 80 Linear 0.05 0.01
-	Animate NeonAM2W1 xpos 96 Linear 0.09 0.01
-	Animate NeonAM2W1 xpos 96 Linear 0.15 0.01
-	Animate NeonAM2W1 xpos 98 Linear 0.20 0.01
-	Animate NeonAM2W1 xpos 86 Linear 0.26 0.01
+	Animate NeonAM2W1 xpos 65 Linear 0.00 0.01
+	Animate NeonAM2W1 xpos 63 Linear 0.05 0.01
+	Animate NeonAM2W1 xpos 51 Linear 0.09 0.01
+	Animate NeonAM2W1 xpos 69 Linear 0.15 0.01
+	Animate NeonAM2W1 xpos 62 Linear 0.20 0.01
+	Animate NeonAM2W1 xpos 58 Linear 0.26 0.01
 	Animate NeonAM2W1 FgColor NeonCyan Linear 0.00 0.01
 	Animate NeonAM2W1 FgColor NeonWhite Linear 0.09 0.01
 	Animate NeonAM2W1 FgColor NeonMagenta Linear 0.20 0.01
 	Animate NeonAM2W1 FgColor NeonWhite Linear 0.26 0.01
-	Animate NeonAM2W2 xpos 82 Linear 0.00 0.01
-	Animate NeonAM2W2 xpos 92 Linear 0.05 0.01
-	Animate NeonAM2W2 xpos 95 Linear 0.09 0.01
-	Animate NeonAM2W2 xpos 97 Linear 0.15 0.01
-	Animate NeonAM2W2 xpos 91 Linear 0.20 0.01
-	Animate NeonAM2W2 xpos 86 Linear 0.26 0.01
+	Animate NeonAM2W2 xpos 64 Linear 0.00 0.01
+	Animate NeonAM2W2 xpos 51 Linear 0.05 0.01
+	Animate NeonAM2W2 xpos 52 Linear 0.09 0.01
+	Animate NeonAM2W2 xpos 66 Linear 0.15 0.01
+	Animate NeonAM2W2 xpos 63 Linear 0.20 0.01
+	Animate NeonAM2W2 xpos 58 Linear 0.26 0.01
 	Animate NeonAM2W2 FgColor NeonWhite Linear 0.00 0.01
 	Animate NeonAM2W2 FgColor NeonYellow Linear 0.09 0.01
 	Animate NeonAM2W2 FgColor NeonCyan Linear 0.20 0.01
@@ -1094,18 +1406,18 @@ event HudLowAmmoPulse
 	Animate NeonAMBracket Alpha 255 Linear 0.27 0.01
 	Animate NeonAMBracket Alpha 90 Linear 0.40 0.01
 	Animate NeonAMBracket Alpha 255 Linear 0.50 0.01
-	Animate NeonAMBracket xpos 10 Linear 0.04 0.01
-	Animate NeonAMBracket xpos 3 Linear 0.14 0.01
-	Animate NeonAMBracket xpos 8 Linear 0.27 0.01
-	Animate NeonAMBracket xpos 6 Linear 0.40 0.01
+	Animate NeonAMBracket xpos 4 Linear 0.04 0.01
+	Animate NeonAMBracket xpos -3 Linear 0.14 0.01
+	Animate NeonAMBracket xpos 2 Linear 0.27 0.01
+	Animate NeonAMBracket xpos 0 Linear 0.40 0.01
 	Animate AmmoInReserve FgColor NeonWhite Linear 0.0 0.04
 	Animate AmmoInReserve FgColor NeonYellow Linear 0.16 0.1
-	Animate AmmoInReserve xpos 53 Linear 0.0 0.04
-	Animate AmmoInReserve xpos 60 Linear 0.08 0.04
-	Animate AmmoInReserve xpos 58 Linear 0.16 0.04
-	Animate AmmoInReserveShadow xpos 68 Linear 0.0 0.04
-	Animate AmmoInReserveShadow xpos 56 Linear 0.08 0.04
-	Animate AmmoInReserveShadow xpos 59 Linear 0.16 0.04
+	Animate AmmoInReserve xpos "(nw:NeonAMTabAt)-3" Linear 0.0 0.04
+	Animate AmmoInReserve xpos "(nw:NeonAMTabAt)1" Linear 0.08 0.04
+	Animate AmmoInReserve xpos "(nw:NeonAMTabAt)0" Linear 0.16 0.04
+	Animate AmmoInReserveShadow xpos "(nw:NeonAMTabAt)7" Linear 0.0 0.04
+	Animate AmmoInReserveShadow xpos "(nw:NeonAMTabAt)-1" Linear 0.08 0.04
+	Animate AmmoInReserveShadow xpos "(nw:NeonAMTabAt)1" Linear 0.16 0.04
 	RunEvent HudLowAmmoPulseLoop 0.85
 }
 event HudLowAmmoPulseLoop
@@ -1116,51 +1428,64 @@ event HudLowAmmoPulseStop
 {
 	StopEvent HudLowAmmoPulse 0.0
 	StopEvent HudLowAmmoPulseLoop 0.0
-	Animate NeonAM0S xpos 39 Linear 0.0 0.03
-	Animate NeonAM0A0 xpos 38 Linear 0.0 0.03
-	Animate NeonAM0A1 xpos 38 Linear 0.0 0.03
-	Animate NeonAM0A2 xpos 38 Linear 0.0 0.03
-	Animate NeonAM0B0 xpos 34 Linear 0.0 0.03
-	Animate NeonAM0B1 xpos 34 Linear 0.0 0.03
-	Animate NeonAM0B2 xpos 34 Linear 0.0 0.03
-	Animate NeonAM0W0 xpos 36 Linear 0.0 0.03
+	Animate NeonAM0S xpos 26 Linear 0.0 0.03
+	Animate NeonAMCS wide 92 Linear 0.0 0.03
+	Animate NeonAM0A0 xpos 25 Linear 0.0 0.03
+	Animate NeonAMCA0 wide 91 Linear 0.0 0.03
+	Animate NeonAM0A1 xpos 25 Linear 0.0 0.03
+	Animate NeonAMCA1 wide 91 Linear 0.0 0.03
+	Animate NeonAM0A2 xpos 25 Linear 0.0 0.03
+	Animate NeonAMCA2 wide 91 Linear 0.0 0.03
+	Animate NeonAM0B0 xpos 23 Linear 0.0 0.03
+	Animate NeonAMCB0 wide 89 Linear 0.0 0.03
+	Animate NeonAM0B1 xpos 23 Linear 0.0 0.03
+	Animate NeonAMCB1 wide 89 Linear 0.0 0.03
+	Animate NeonAM0B2 xpos 23 Linear 0.0 0.03
+	Animate NeonAMCB2 wide 89 Linear 0.0 0.03
+	Animate NeonAM0W0 xpos 24 Linear 0.0 0.03
+	Animate NeonAMCW0 wide 90 Linear 0.0 0.03
 	Animate NeonAM0W0 FgColor NeonWhite Linear 0.0 0.03
-	Animate NeonAM0W1 xpos 36 Linear 0.0 0.03
+	Animate NeonAMCW0 FgColor NeonWhite Linear 0.0 0.03
+	Animate NeonAM0W1 xpos 24 Linear 0.0 0.03
+	Animate NeonAMCW1 wide 90 Linear 0.0 0.03
 	Animate NeonAM0W1 FgColor NeonWhite Linear 0.0 0.03
-	Animate NeonAM0W2 xpos 36 Linear 0.0 0.03
+	Animate NeonAMCW1 FgColor NeonWhite Linear 0.0 0.03
+	Animate NeonAM0W2 xpos 24 Linear 0.0 0.03
+	Animate NeonAMCW2 wide 90 Linear 0.0 0.03
 	Animate NeonAM0W2 FgColor NeonWhite Linear 0.0 0.03
-	Animate NeonAM1S xpos 64 Linear 0.0 0.03
-	Animate NeonAM1A0 xpos 63 Linear 0.0 0.03
-	Animate NeonAM1A1 xpos 63 Linear 0.0 0.03
-	Animate NeonAM1A2 xpos 63 Linear 0.0 0.03
-	Animate NeonAM1B0 xpos 59 Linear 0.0 0.03
-	Animate NeonAM1B1 xpos 59 Linear 0.0 0.03
-	Animate NeonAM1B2 xpos 59 Linear 0.0 0.03
-	Animate NeonAM1W0 xpos 61 Linear 0.0 0.03
+	Animate NeonAMCW2 FgColor NeonWhite Linear 0.0 0.03
+	Animate NeonAM1S xpos 43 Linear 0.0 0.03
+	Animate NeonAM1A0 xpos 42 Linear 0.0 0.03
+	Animate NeonAM1A1 xpos 42 Linear 0.0 0.03
+	Animate NeonAM1A2 xpos 42 Linear 0.0 0.03
+	Animate NeonAM1B0 xpos 40 Linear 0.0 0.03
+	Animate NeonAM1B1 xpos 40 Linear 0.0 0.03
+	Animate NeonAM1B2 xpos 40 Linear 0.0 0.03
+	Animate NeonAM1W0 xpos 41 Linear 0.0 0.03
 	Animate NeonAM1W0 FgColor NeonWhite Linear 0.0 0.03
-	Animate NeonAM1W1 xpos 61 Linear 0.0 0.03
+	Animate NeonAM1W1 xpos 41 Linear 0.0 0.03
 	Animate NeonAM1W1 FgColor NeonWhite Linear 0.0 0.03
-	Animate NeonAM1W2 xpos 61 Linear 0.0 0.03
+	Animate NeonAM1W2 xpos 41 Linear 0.0 0.03
 	Animate NeonAM1W2 FgColor NeonWhite Linear 0.0 0.03
-	Animate NeonAM2S xpos 89 Linear 0.0 0.03
-	Animate NeonAM2A0 xpos 88 Linear 0.0 0.03
-	Animate NeonAM2A1 xpos 88 Linear 0.0 0.03
-	Animate NeonAM2A2 xpos 88 Linear 0.0 0.03
-	Animate NeonAM2B0 xpos 84 Linear 0.0 0.03
-	Animate NeonAM2B1 xpos 84 Linear 0.0 0.03
-	Animate NeonAM2B2 xpos 84 Linear 0.0 0.03
-	Animate NeonAM2W0 xpos 86 Linear 0.0 0.03
+	Animate NeonAM2S xpos 60 Linear 0.0 0.03
+	Animate NeonAM2A0 xpos 59 Linear 0.0 0.03
+	Animate NeonAM2A1 xpos 59 Linear 0.0 0.03
+	Animate NeonAM2A2 xpos 59 Linear 0.0 0.03
+	Animate NeonAM2B0 xpos 57 Linear 0.0 0.03
+	Animate NeonAM2B1 xpos 57 Linear 0.0 0.03
+	Animate NeonAM2B2 xpos 57 Linear 0.0 0.03
+	Animate NeonAM2W0 xpos 58 Linear 0.0 0.03
 	Animate NeonAM2W0 FgColor NeonWhite Linear 0.0 0.03
-	Animate NeonAM2W1 xpos 86 Linear 0.0 0.03
+	Animate NeonAM2W1 xpos 58 Linear 0.0 0.03
 	Animate NeonAM2W1 FgColor NeonWhite Linear 0.0 0.03
-	Animate NeonAM2W2 xpos 86 Linear 0.0 0.03
+	Animate NeonAM2W2 xpos 58 Linear 0.0 0.03
 	Animate NeonAM2W2 FgColor NeonWhite Linear 0.0 0.03
 	Animate NeonAMMosh Alpha 0 Linear 0.0 0.03
 	Animate AmmoInReserve FgColor NeonYellow Linear 0.0 0.05
 	Animate NeonAMBracket Alpha 255 Linear 0.0 0.05
-	Animate NeonAMBracket xpos 6 Linear 0.0 0.05
-	Animate AmmoInReserve xpos 58 Linear 0.0 0.05
-	Animate AmmoInReserveShadow xpos 59 Linear 0.0 0.05
+	Animate NeonAMBracket xpos 0 Linear 0.0 0.05
+	Animate AmmoInReserve xpos "(nw:NeonAMTabAt)0" Linear 0.0 0.05
+	Animate AmmoInReserveShadow xpos "(nw:NeonAMTabAt)1" Linear 0.0 0.05
 	StopEvent NeonStaticAM 0.0
 	StopEvent NeonStaticAMLoop 0.0
 	RunEvent NeonStaticAM 0.1

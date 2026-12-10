@@ -165,7 +165,7 @@
 			"labelText"	"%title_token%"
 			"textinsetx"	"5"
 			"use_proportional_insets"	"1"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"textAlignment"	"east"
 			"dulltext"	"0"
 			"brighttext"	"0"

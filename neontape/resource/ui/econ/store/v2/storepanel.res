@@ -192,7 +192,7 @@
 		"zpos"	"5"
 		"wide"	"25"
 		"tall"	"25"
-		"font"	"NeonRC9"
+		"font"	"NeonRC9Plain"
 		"labelText"	""
 		"visible"	"0"
 	}
@@ -206,7 +206,7 @@
 		"zpos"	"5"
 		"wide"	"70"
 		"tall"	"100"
-		"font"	"NeonRC9"
+		"font"	"NeonRC9Plain"
 		"wrap"	"1"
 		"labelText"	"#Store_ConfirmStampDonationAddTitle"
 		"visible"	"0"

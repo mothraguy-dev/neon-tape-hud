@@ -144,7 +144,7 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"	"MapNameLabel"
-		"font"	"HudFontMedium"
+		"font"	"NeonRC15"
 		"labelText"	"%mapname%"
 		"textAlignment"	"center"
 		"xpos"	"60"
@@ -248,7 +248,7 @@
 	{
 		"ControlName"	"ComboBox"
 		"fieldName"	"DifficultyComboBox"
-		"Font"	"NeonRC9"
+		"Font"	"NeonRC9Plain"
 		"xpos"	"200"
 		"ypos"	"200"
 		"zpos"	"1"
@@ -295,7 +295,7 @@
 	{
 		"ControlName"	"TextEntry"
 		"fieldName"	"NumPlayersTextEntry"
-		"font"	"NeonRC9"
+		"font"	"NeonRC9Plain"
 		"textHidden"	"0"
 		"textAlignment"	"west"
 		"unicode"	"1"
@@ -320,7 +320,7 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"	"SuggestedPlayerCountLabel"
-		"font"	"NeonRC9"
+		"font"	"NeonRC9Plain"
 		"labelText"	""
 		"textAlignment"	"west"
 		"xpos"	"230"

@@ -37,7 +37,7 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"	"ExplanationLabel"
-		"font"	"NeonRC11"
+		"font"	"NeonRC11Plain"
 		"labelText"	"%text%"
 		"textAlignment"	"north"
 		"xpos"	"40"
@@ -81,7 +81,7 @@
 		"enabled"	"1"
 		"tabPosition"	"0"
 		"labelText"	"#GameUI_OK"
-		"font"	"NeonRC11"
+		"font"	"NeonRC11Plain"
 		"textAlignment"	"center"
 		"textinsetx"	"50"
 		"dulltext"	"0"

@@ -100,7 +100,7 @@
 		"dulltext"	"0"
 		"brighttext"	"0"
 		"wrap"	"0"
-		"font"	"CenterPrintText"
+		"font"	"NeonRC11Plain"
 		"fgcolor_override"	"0 160 0 255"
 	}
 	"NotCompletedLabel"
@@ -121,7 +121,7 @@
 		"dulltext"	"0"
 		"brighttext"	"0"
 		"wrap"	"0"
-		"font"	"CenterPrintText"
+		"font"	"NeonRC11Plain"
 		"fgcolor_override"	"192 28 0 255"
 	}
 }

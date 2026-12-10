@@ -374,7 +374,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"	"TitleLabel"
-			"font"	"NeonRC11"
+			"font"	"NeonRC11Plain"
 			"labelText"	"%highlighttext%"
 			"textAlignment"	"center"
 			"xpos"	"20"
@@ -392,7 +392,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"	"TextLabel"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"labelText"	"#MMenu_TutorialHighlight_Text"
 			"textAlignment"	"south-west"
 			"xpos"	"20"
@@ -495,7 +495,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"	"TitleLabel"
-			"font"	"NeonRC11"
+			"font"	"NeonRC11Plain"
 			"labelText"	"#MMenu_PracticeHighlight_Title"
 			"textAlignment"	"center"
 			"xpos"	"20"
@@ -617,7 +617,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"	"TitleLabel"
-			"font"	"NeonRC11"
+			"font"	"NeonRC11Plain"
 			"labelText"	"#MMenu_NewUserForumHighlight_Title"
 			"textAlignment"	"north-west"
 			"xpos"	"10"
@@ -635,7 +635,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"	"TextLabel"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"labelText"	"#MMenu_NewUserForumHighlight_Text"
 			"textAlignment"	"north-west"
 			"xpos"	"20"
@@ -740,7 +740,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"	"TitleLabel"
-			"font"	"NeonRC11"
+			"font"	"NeonRC11Plain"
 			"labelText"	"#MMenu_OptionsHighlightPanel_Title"
 			"textAlignment"	"north-west"
 			"xpos"	"10"
@@ -758,7 +758,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"	"TextLabel"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"labelText"	"#MMenu_OptionsHighlightPanel_Text"
 			"textAlignment"	"north-west"
 			"xpos"	"20"
@@ -863,7 +863,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"	"TitleLabel"
-			"font"	"NeonRC11"
+			"font"	"NeonRC11Plain"
 			"labelText"	"#MMenu_LoadoutHighlightPanel_Title"
 			"textAlignment"	"north-west"
 			"xpos"	"10"
@@ -881,7 +881,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"	"TextLabel"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"labelText"	"#MMenu_LoadoutHighlightPanel_Text"
 			"textAlignment"	"north-west"
 			"xpos"	"20"
@@ -986,7 +986,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"	"TitleLabel"
-			"font"	"NeonRC11"
+			"font"	"NeonRC11Plain"
 			"labelText"	"#MMenu_StoreHighlightPanel_Title"
 			"textAlignment"	"north-west"
 			"xpos"	"10"
@@ -1004,7 +1004,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"	"TextLabel"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"labelText"	"%highlighttext%"
 			"textAlignment"	"north-west"
 			"xpos"	"20"

@@ -81,7 +81,7 @@
 				"fgcolor"	"255 255 255 255"
 				"border_selected"	"NoBorder"
 				"border_disabled"	"NoBorder"
-				"font"	"NeonRC11"
+				"font"	"NeonRC11Plain"
 				"wide"	"28"
 				"tall"	"15"
 			}
@@ -89,14 +89,12 @@
 			{
 				"ControlName"	"CExLabel"
 				"fieldName"	"New"
-				"font"	"NeonTapeRow"
 				"textAlignment"	"east"
 				"ypos"	"0"
 				"xpos"	"0"
 				"zpos"	"0"
 				"wide"	"f1"
 				"tall"	"f-3"
-				"textinsetx"	"8"
 				"autoResize"	"1"
 				"pinCorner"	"0"
 				"visible"	"0"
@@ -106,7 +104,9 @@
 				"paintbackground"	"0"
 				"proportionaltoparent"	"1"
 				"border"	"NoBorder"
-				"fgcolor"	"10 10 10 255"
+				"font"	"NeonRC8"
+				"fgcolor"	"255 225 77 255"
+				"textinsetx"	"2"
 			}
 		}
 		"modelpanels_kv"
@@ -139,14 +139,11 @@
 			{
 				"ControlName"	"CExLabel"
 				"fieldName"	"New"
-				"font"	"NeonTapeRow"
 				"textAlignment"	"east"
 				"xpos"	"rs1"
 				"ypos"	"0"
 				"zpos"	"15"
-				"wide"	"25"
 				"tall"	"12"
-				"textinsetx"	"8"
 				"autoResize"	"0"
 				"skip_autoresize"	"1"
 				"pinCorner"	"0"
@@ -157,7 +154,10 @@
 				"paintbackground"	"0"
 				"proportionaltoparent"	"1"
 				"border"	"NoBorder"
-				"fgcolor"	"10 10 10 255"
+				"font"	"NeonRC8"
+				"fgcolor"	"255 225 77 255"
+				"textinsetx"	"2"
+				"wide"	"30"
 			}
 			"use_item_sounds"	"1"
 		}
@@ -166,7 +166,7 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"	"CaratLabel"
-		"font"	"NeonRC9"
+		"font"	"NeonRC9Plain"
 		"labelText"	">>"
 		"textAlignment"	"west"
 		"xpos"	"c-300"
@@ -217,7 +217,7 @@
 	{
 		"ControlName"	"ComboBox"
 		"fieldName"	"ShowRarityComboBox"
-		"Font"	"NeonRC9"
+		"Font"	"NeonRC9Plain"
 		"wrap"	"0"
 		"xpos"	"c-85"
 		"ypos"	"37"
@@ -247,7 +247,7 @@
 		"ControlName"	"CheckButton"
 		"fieldName"	"ShowBaseItemsCheckbox"
 		"labelText"	"#ShowBaseItemsCheckBox"
-		"Font"	"NeonRC9"
+		"Font"	"NeonRC9Plain"
 		"textAlignment"	"east"
 		"xpos"	"c-70"
 		"ypos"	"15"
@@ -265,7 +265,7 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"	"NameFilterLabel"
-		"font"	"NeonRC9"
+		"font"	"NeonRC9Plain"
 		"labelText"	"#Store_NameFilterLabel"
 		"textAlignment"	"west"
 		"xpos"	"c+137"
@@ -298,13 +298,13 @@
 		"fgcolor_override"	"200 210 255 255"
 		"bgcolor_override"	"14 24 130 255"
 		"paintbackgroundtype"	"2"
-		"font"	"NeonRC9"
+		"font"	"NeonRC9Plain"
 	}
 	"SortByComboBox"
 	{
 		"ControlName"	"ComboBox"
 		"fieldName"	"SortByComboBox"
-		"Font"	"NeonRC9"
+		"Font"	"NeonRC9Plain"
 		"xpos"	"c137"
 		"ypos"	"37"
 		"zpos"	"1"
@@ -348,7 +348,7 @@
 		"padding_height"	"15"
 		"attriblabel"
 		{
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"xpos"	"0"
 			"ypos"	"30"
 			"zpos"	"2"
@@ -620,7 +620,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"	"TextLabel"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"labelText"	"#BackpackItemsExplanation_Text"
 			"textAlignment"	"north-west"
 			"xpos"	"20"
@@ -821,7 +821,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"	"TextLabel"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"labelText"	"#BackpackPagesExplanation_Text"
 			"textAlignment"	"north-west"
 			"xpos"	"20"
@@ -1084,7 +1084,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"	"TextLabel"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"labelText"	"#BackpackContextExplanation_Text"
 			"textAlignment"	"north-west"
 			"xpos"	"20"
@@ -1347,7 +1347,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"	"TextLabel"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"labelText"	"#BackpackStockExplanation_Text"
 			"textAlignment"	"north-west"
 			"xpos"	"20"
@@ -1609,7 +1609,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"	"TextLabel"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"labelText"	"#BackpackSortExplanation_Text"
 			"textAlignment"	"north-west"
 			"xpos"	"20"

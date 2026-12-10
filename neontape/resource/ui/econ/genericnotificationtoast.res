@@ -58,7 +58,7 @@
 		"wrap"	"1"
 		"labelText"	"%avatartext%"
 		"textAlignment"	"West"
-		"font"	"TFFontSmall"
+		"font"	"NeonVHSPlain"
 		"fgcolor"	"235 235 255 255"
 		"fgcolor_override"	"235 235 255 255"
 	}
@@ -78,7 +78,7 @@
 		"wrap"	"1"
 		"labelText"	"%text%"
 		"textAlignment"	"West"
-		"font"	"TFFontSmall"
+		"font"	"NeonVHSPlain"
 		"fgcolor"	"235 235 255 255"
 		"fgcolor_override"	"235 235 255 255"
 	}

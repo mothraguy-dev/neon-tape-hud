@@ -76,7 +76,7 @@
 		}
 		"modelpanel_labels_kv"
 		{
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"textAlignment"	"north-east"
 			"xpos"	"c-61"
 			"ypos"	"32"
@@ -120,7 +120,7 @@
 		}
 		"cart_labels_kv"
 		{
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"textAlignment"	"north-east"
 			"xpos"	"c-61"
 			"ypos"	"32"
@@ -153,7 +153,7 @@
 		"fgcolor_override"	"200 210 255 255"
 		"bgcolor_override"	"14 24 130 255"
 		"paintbackgroundtype"	"0"
-		"font"	"NeonRC9"
+		"font"	"NeonRC9Plain"
 	}
 	"SubcategoryFilterComboBox"
 	{
@@ -252,7 +252,7 @@
 		"padding_height"	"15"
 		"attriblabel"
 		{
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"xpos"	"0"
 			"ypos"	"30"
 			"zpos"	"2"
@@ -284,13 +284,12 @@
 		"visible"	"0"
 		"enabled"	"1"
 		"centerwrap"	"1"
-		"paintborder"	"1"
 		"textinsetx"	"100"
-		"border"	"NoBorder"
 		"fgcolor"	"243 234 216 255"
-		"bgcolor_override"	"14 24 130 255"
-		"paintbackground"	"1"
 		"PaintBackgroundType"	"0"
+		"border"	"NeonTipBorder"
+		"paintborder"	"1"
+		"paintbackground"	"0"
 	}
 	"PrevPageButton"
 	{
@@ -427,7 +426,7 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"	"NameFilterLabel"
-		"font"	"NeonRC9"
+		"font"	"NeonRC9Plain"
 		"labelText"	"#Store_NameFilterLabel"
 		"textAlignment"	"west"
 		"xpos"	"c-70"
@@ -445,7 +444,7 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"	"SubcategoryFiltersLabel"
-		"font"	"NeonRC9"
+		"font"	"NeonRC9Plain"
 		"labelText"	"#Store_ItemTypeFilterLabel"
 		"textAlignment"	"west"
 		"xpos"	"c30"
@@ -463,7 +462,7 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"	"SortFilterLabel"
-		"font"	"NeonRC9"
+		"font"	"NeonRC9Plain"
 		"labelText"	"#Store_SortByLabel"
 		"textAlignment"	"west"
 		"xpos"	"c152"
@@ -481,7 +480,7 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"	"ClassFilterLabel"
-		"font"	"NeonRC9"
+		"font"	"NeonRC9Plain"
 		"labelText"	"#Store_ClassFilterLabel"
 		"textAlignment"	"west"
 		"xpos"	"c-300"
@@ -784,7 +783,7 @@
 		"enabled"	"1"
 		"tabPosition"	"0"
 		"labelText"	"RELOADSCHEME"
-		"font"	"NeonRC9"
+		"font"	"NeonRC9Plain"
 		"textAlignment"	"center"
 		"textinsetx"	"50"
 		"dulltext"	"0"
@@ -905,7 +904,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"	"TextLabel"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"labelText"	"#StoreWelcomeExplanation_Text"
 			"textAlignment"	"north-west"
 			"xpos"	"20"
@@ -1106,7 +1105,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"	"TextLabel"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"labelText"	"#StoreTabsExplanation_Text"
 			"textAlignment"	"north-west"
 			"xpos"	"20"
@@ -1369,7 +1368,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"	"TextLabel"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"labelText"	"#StoreItemsExplanation_Text"
 			"textAlignment"	"north-west"
 			"xpos"	"20"
@@ -1632,7 +1631,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"	"TextLabel"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"labelText"	"#StoreDetailsExplanation_Text"
 			"textAlignment"	"north-west"
 			"xpos"	"20"
@@ -1895,7 +1894,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"	"TextLabel"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"labelText"	"#StorePreviewToggleExplanation_Text"
 			"textAlignment"	"north-west"
 			"xpos"	"20"
@@ -2158,7 +2157,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"	"TextLabel"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"labelText"	"#StoreAddToCartExplanation_Text"
 			"textAlignment"	"north-west"
 			"xpos"	"20"
@@ -2421,7 +2420,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"	"TextLabel"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"labelText"	"#StoreCartStatusExplanation_Text"
 			"textAlignment"	"north-west"
 			"xpos"	"20"
@@ -2684,7 +2683,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"	"TextLabel"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"labelText"	"#StoreCheckoutExplanation_Text"
 			"textAlignment"	"north-west"
 			"xpos"	"20"
@@ -2946,7 +2945,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"	"TextLabel"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"labelText"	"#StoreHelpExplanation_Text"
 			"textAlignment"	"north-west"
 			"xpos"	"20"

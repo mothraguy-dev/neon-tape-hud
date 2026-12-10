@@ -39,7 +39,7 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"	"SectionOneTextLabel"
-		"font"	"NeonRC9"
+		"font"	"NeonRC9Plain"
 		"labelText"	"%text%"
 		"textAlignment"	"north"
 		"proportionalToParent"	"1"
@@ -71,7 +71,7 @@
 		"enabled"	"1"
 		"tabPosition"	"0"
 		"labelText"	"#TF_OK"
-		"font"	"NeonRC9"
+		"font"	"NeonRC9Plain"
 		"textAlignment"	"center"
 		"textinsetx"	"50"
 		"dulltext"	"0"
@@ -125,7 +125,7 @@
 		"brighttext"	"0"
 		"wrap"	"0"
 		"URLText"	"https://"
-		"font"	"NeonRC9"
+		"font"	"NeonRC9Plain"
 		"fgcolor_override"	"HUDBlueTeamSolid"
 	}
 }

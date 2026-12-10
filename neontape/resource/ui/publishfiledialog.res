@@ -134,7 +134,7 @@
 			"dulltext"	"0"
 			"brighttext"	"0"
 			"wrap"	"1"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 		}
 	}
 	"PreviewImage"
@@ -165,7 +165,7 @@
 		"brighttext"	"0"
 		"wrap"	"0"
 		"Command"	"PreviewBrowse"
-		"font"	"NeonRC11"
+		"font"	"NeonRC11Plain"
 		"border_default"	"NoBorder"
 		"border_armed"	"NoBorder"
 		"border_depressed"	"NoBorder"
@@ -233,7 +233,7 @@
 		"fgcolor_override"	"0 0 0 255"
 		"bgcolor_override"	"14 24 130 255"
 		"paintbackgroundtype"	"0"
-		"font"	"NeonRC9"
+		"font"	"NeonRC9Plain"
 	}
 	"LabelDesc"
 	{
@@ -276,7 +276,7 @@
 		"fgcolor_override"	"0 0 0 255"
 		"bgcolor_override"	"14 24 130 255"
 		"paintbackgroundtype"	"0"
-		"font"	"NeonRC9"
+		"font"	"NeonRC9Plain"
 	}
 	"LabelSourceFile"
 	{
@@ -394,7 +394,7 @@
 		"brighttext"	"0"
 		"wrap"	"0"
 		"Command"	"MainFileOther"
-		"font"	"NeonRC11"
+		"font"	"NeonRC11Plain"
 		"border_default"	"NoBorder"
 		"border_armed"	"NoBorder"
 		"border_depressed"	"NoBorder"
@@ -440,7 +440,7 @@
 		"brighttext"	"0"
 		"wrap"	"0"
 		"Command"	"MainFileMaps"
-		"font"	"NeonRC11"
+		"font"	"NeonRC11Plain"
 		"border_default"	"NoBorder"
 		"border_armed"	"NoBorder"
 		"border_depressed"	"NoBorder"
@@ -484,7 +484,7 @@
 		"dulltext"	"0"
 		"brighttext"	"0"
 		"wrap"	"1"
-		"font"	"NeonRC9"
+		"font"	"NeonRC9Plain"
 		"fgcolor_override"	"255 225 77 255"
 	}
 	"TagsTitle"
@@ -1397,7 +1397,7 @@
 		"brighttext"	"0"
 		"wrap"	"0"
 		"Command"	"Close"
-		"font"	"NeonRC11"
+		"font"	"NeonRC11Plain"
 		"border_default"	"NoBorder"
 		"border_armed"	"NoBorder"
 		"border_depressed"	"NoBorder"
@@ -1442,7 +1442,7 @@
 		"brighttext"	"0"
 		"wrap"	"0"
 		"Command"	"Publish"
-		"font"	"NeonRC11"
+		"font"	"NeonRC11Plain"
 		"border_default"	"NoBorder"
 		"border_armed"	"NoBorder"
 		"border_depressed"	"NoBorder"

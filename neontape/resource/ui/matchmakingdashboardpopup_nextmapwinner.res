@@ -100,7 +100,7 @@
 				"tall"	"20"
 				"visible"	"1"
 				"enabled"	"1"
-				"font"	"MapVotesPercentage"
+				"font"	"NeonRC9"
 				"fgcolor_override"	"255 255 255 255"
 				"textAlignment"	"south"
 				"labelText"	"%mapname%"

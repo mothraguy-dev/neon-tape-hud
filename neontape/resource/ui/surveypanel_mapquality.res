@@ -30,7 +30,7 @@
 			{
 				"ControlName"	"CExLabel"
 				"fieldName"	"MapLabel"
-				"font"	"NeonRC11"
+				"font"	"NeonRC11Plain"
 				"labelText"	"%mapname%"
 				"textAlignment"	"north"
 				"xpos"	"cs-0.5"
@@ -242,7 +242,7 @@
 				"wide"	"130"
 				"tall"	"25"
 				"labelText"	"#AbuseReport_Submit"
-				"font"	"NeonRC11"
+				"font"	"NeonRC11Plain"
 				"textAlignment"	"center"
 				"Command"	"submit"
 				"sound_depressed"	"UI/buttonclick.wav"

@@ -66,7 +66,7 @@
 	}
 	"BuyButton"
 	{
-		"font"	"NeonRC9"
+		"font"	"NeonRC9Plain"
 		"xpos"	"r78"
 		"ypos"	"r15"
 		"wide"	"34"

@@ -141,7 +141,7 @@
 		"enabled"	"1"
 		"tabPosition"	"0"
 		"labelText"	"#Store_NextWeapon"
-		"font"	"NeonRC9"
+		"font"	"NeonRC9Plain"
 		"textAlignment"	"center"
 		"textinsetx"	"50"
 		"dulltext"	"0"

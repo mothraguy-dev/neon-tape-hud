@@ -35,12 +35,12 @@
 		"xpos"	"5"
 		"ypos"	"0"
 		"wide"	"270"
-		"tall"	"10"
+		"tall"	"13"
 		"zpos"	"4"
 		"fgcolor_override"	"235 226 202 255"
 		"textinsetx"	"5"
 		"textAlignment"	"north-west"
-		"font"	"NeonVHSPlain"
+		"font"	"NeonVHS"
 	}
 	"AchievementDesc"
 	{

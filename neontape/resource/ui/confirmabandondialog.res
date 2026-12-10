@@ -37,7 +37,7 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"	"ExplanationLabel"
-		"font"	"NeonRC11"
+		"font"	"NeonRC11Plain"
 		"labelText"	"%text%"
 		"textAlignment"	"center"
 		"xpos"	"40"
@@ -67,7 +67,7 @@
 		"enabled"	"1"
 		"tabPosition"	"0"
 		"labelText"	"#Cancel"
-		"font"	"NeonRC11"
+		"font"	"NeonRC11Plain"
 		"textAlignment"	"center"
 		"textinsetx"	"50"
 		"dulltext"	"0"
@@ -128,7 +128,7 @@
 		"enabled"	"1"
 		"tabPosition"	"0"
 		"labelText"	"#ConfirmButtonText"
-		"font"	"NeonRC11"
+		"font"	"NeonRC11Plain"
 		"textAlignment"	"center"
 		"textinsetx"	"50"
 		"dulltext"	"0"
@@ -193,7 +193,7 @@
 		"dulltext"	"0"
 		"brighttext"	"0"
 		"wrap"	"0"
-		"font"	"NeonRC9"
+		"font"	"NeonRC9Plain"
 		"selected_fgcolor_override"	"255 0 0 255"
 	}
 }

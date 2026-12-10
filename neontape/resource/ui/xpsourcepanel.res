@@ -24,7 +24,7 @@
 		"proportionaltoparent"	"1"
 		"labelText"	"%source%"
 		"fgcolor_override"	"255 225 77 255"
-		"font"	"XPSource"
+		"font"	"NeonRC9Plain"
 		"textAlignment"	"south"
 	}
 	"SourceLabelGlow"
@@ -39,7 +39,7 @@
 		"proportionaltoparent"	"1"
 		"labelText"	"%source%"
 		"fgcolor_override"	"255 225 77 255"
-		"font"	"XPSource_Glow"
+		"font"	"NeonRC9Plain"
 		"textAlignment"	"south"
 	}
 }

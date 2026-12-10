@@ -31,7 +31,7 @@
 			"brighttext"	"0"
 			"wrap"	"0"
 			"command"	"next"
-			"font"	"MenuSmallFont"
+			"font"	"NeonRC11Plain"
 			"sound_depressed"	"UI/buttonclick.wav"
 			"sound_released"	"UI/buttonclickrelease.wav"
 			"border_default"	"NoBorder"
@@ -79,7 +79,7 @@
 			"brighttext"	"0"
 			"wrap"	"0"
 			"command"	"quit"
-			"font"	"MenuSmallFont"
+			"font"	"NeonRC11Plain"
 			"sound_depressed"	"UI/buttonclick.wav"
 			"sound_released"	"UI/buttonclickrelease.wav"
 			"border_default"	"NoBorder"
@@ -125,7 +125,7 @@
 			"dulltext"	"0"
 			"brighttext"	"0"
 			"command"	"replay"
-			"font"	"MenuSmallFont"
+			"font"	"NeonRC11Plain"
 			"sound_depressed"	"UI/buttonclick.wav"
 			"sound_released"	"UI/buttonclickrelease.wav"
 			"border_default"	"NoBorder"
@@ -260,7 +260,7 @@
 			"text"	""
 			"wrap"	"1"
 			"textAlignment"	"north-west"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 		}
 	}
 }

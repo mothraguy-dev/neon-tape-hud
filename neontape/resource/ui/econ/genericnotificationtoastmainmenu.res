@@ -58,7 +58,7 @@
 		"wrap"	"1"
 		"labelText"	"%avatartext%"
 		"textAlignment"	"West"
-		"font"	"NeonRC9"
+		"font"	"NeonRC9Plain"
 		"fgcolor"	"235 235 255 255"
 		"fgcolor_override"	"235 235 255 255"
 	}
@@ -84,7 +84,7 @@
 		"wrap"	"1"
 		"labelText"	"%text%"
 		"textAlignment"	"West"
-		"font"	"NeonRC9"
+		"font"	"NeonRC9Plain"
 		"fgcolor"	"235 235 255 255"
 		"fgcolor_override"	"235 235 255 255"
 	}

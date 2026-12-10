@@ -20,7 +20,7 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"	"CasualTitleLabel"
-		"font"	"NeonRC11"
+		"font"	"NeonRC11Plain"
 		"labelText"	"#TF_Casual_Welcome_Title"
 		"textAlignment"	"north"
 		"proportionalToParent"	"1"
@@ -40,7 +40,7 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"	"SubtitleLabel"
-		"font"	"Link"
+		"font"	"NeonVHS"
 		"labelText"	"#TF_Casual_Welcome_Subtitle"
 		"textAlignment"	"north"
 		"proportionalToParent"	"1"
@@ -59,7 +59,7 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"	"SectionOneTitleLabel"
-		"font"	"NeonRC9"
+		"font"	"NeonRC9Plain"
 		"labelText"	"#TF_Casual_Welcome_Section_One_Title"
 		"textAlignment"	"north"
 		"proportionalToParent"	"1"
@@ -79,7 +79,7 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"	"SectionOneTextLabel"
-		"font"	"NeonRC9"
+		"font"	"NeonRC9Plain"
 		"labelText"	"#TF_Casual_Welcome_Section_One_Text"
 		"textAlignment"	"north"
 		"proportionalToParent"	"1"
@@ -99,7 +99,7 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"	"SectionThreeTitleLabel"
-		"font"	"NeonRC9"
+		"font"	"NeonRC9Plain"
 		"labelText"	"#TF_Casual_Welcome_Section_Three_Title"
 		"textAlignment"	"north"
 		"proportionalToParent"	"1"
@@ -119,7 +119,7 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"	"SectionThreeTextLabel"
-		"font"	"NeonRC9"
+		"font"	"NeonRC9Plain"
 		"labelText"	"#TF_Casual_Welcome_Section_Three_Text"
 		"textAlignment"	"north"
 		"proportionalToParent"	"1"
@@ -151,7 +151,7 @@
 		"enabled"	"1"
 		"tabPosition"	"0"
 		"labelText"	"#TF_MM_TakeUITour"
-		"font"	"NeonRC9"
+		"font"	"NeonRC9Plain"
 		"textAlignment"	"center"
 		"textinsetx"	"50"
 		"dulltext"	"0"
@@ -200,7 +200,7 @@
 		"enabled"	"1"
 		"tabPosition"	"0"
 		"labelText"	"#TF_Competitive_Welcome_Confirm"
-		"font"	"NeonRC9"
+		"font"	"NeonRC9Plain"
 		"textAlignment"	"center"
 		"textinsetx"	"50"
 		"dulltext"	"0"
@@ -242,7 +242,7 @@
 		"zpos"	"-1"
 		"wide"	"200"
 		"tall"	"20"
-		"font"	"NeonRC9"
+		"font"	"NeonRC9Plain"
 		"labelText"	"#TF_Competitive_Welcome_DontShow"
 		"proportionalToParent"	"1"
 	}

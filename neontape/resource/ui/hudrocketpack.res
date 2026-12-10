@@ -38,7 +38,7 @@
 		"font"	"NeonVHS"
 		"tall"	"13"
 		"zpos"	"5"
-		"ypos"	"0"
+		"ypos"	"-1"
 		"textAlignment"	"west"
 		"fgcolor"	"NeonWhite"
 		"wide"	"46"

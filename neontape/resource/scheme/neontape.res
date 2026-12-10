@@ -35,6 +35,13 @@ Scheme
 		"NeonBig1"	{ "1" { "name" "Neon Tape 1" "tall" "60" "weight" "400" "antialias" "1" } }
 		"NeonBig2"	{ "1" { "name" "Neon Tape 2" "tall" "60" "weight" "400" "antialias" "1" } }
 		"NeonSlash"	{ "1" { "name" "Neon Slash" "tall" "30" "weight" "400" "antialias" "1" } }
+		// the reticle's health and ammo digits (make_res.py: NUMFONT, LINE), their strips, and the reserve count under the ammo
+		"NeonNum"	{ "1" { "name" "Neon Tape"   "tall" "40" "weight" "400" "antialias" "1" } }
+		"NeonNum0"	{ "1" { "name" "Neon Tape 0" "tall" "40" "weight" "400" "antialias" "1" } }
+		"NeonNum1"	{ "1" { "name" "Neon Tape 1" "tall" "40" "weight" "400" "antialias" "1" } }
+		"NeonNum2"	{ "1" { "name" "Neon Tape 2" "tall" "40" "weight" "400" "antialias" "1" } }
+		"NeonTabS"	{ "1" { "name" "Neon Tape"   "tall" "20" "weight" "400" "antialias" "1" } }
+		"NeonSlashS"	{ "1" { "name" "Neon Slash" "tall" "20" "weight" "400" "antialias" "1" } }
 		"NeonSmall"	{ "1" { "name" "Neon Tape"   "tall" "40" "weight" "400" "antialias" "1" } }
 		"NeonMidR"	{ "1" { "name" "Neon Tape R" "tall" "40" "weight" "400" "antialias" "1" } }
 		"NeonTab"	{ "1" { "name" "Neon Tape"   "tall" "30" "weight" "400" "antialias" "1" } }
@@ -102,8 +109,15 @@ Scheme
 		"NeonVHS16"	{ "1" { "name" "VT323"       "tall" "16" "weight" "400" "antialias" "0" } }
 		"NeonVHS22"	{ "1" { "name" "VT323"       "tall" "22" "weight" "400" "antialias" "0" } }
 		"NeonRC8"	{ "1" { "name" "Retro Computer" "tall" "8" "weight" "400" "antialias" "0" } }
-		"NeonRC9"	{ "1" { "name" "Retro Computer" "tall" "9" "weight" "400" "antialias" "0" } }
-		"NeonRC11"	{ "1" { "name" "Retro Computer" "tall" "11" "weight" "400" "antialias" "0" } }
+		// Retro Computer 9 and 11 with the neon split and shadow baked in (tools/vhs_fx_fonts.py), white, for plain labels;
+		// make_res.py gives every other control, and any label that is not white, the Plain one
+		"NeonRC9"	{ "1" { "bitmap" "1" "name" "NeonRC9Fx" "scalex" "0.2424" "scaley" "0.2424" } }
+		"NeonRC11"	{ "1" { "bitmap" "1" "name" "NeonRC11Fx" "scalex" "0.2424" "scaley" "0.2424" } }
+		// the symbol font of a small tick box ("smallcheckimage" 1): ours, whose box is ticked while its setting is OFF
+		// (tools/lamp_font.py). "symbol" and "range" are given so the stock entry's own do not come through the #base merge
+		"MarlettSmall"	{ "1" { "name" "Neon Lamp" "tall" "20" "weight" "0" "symbol" "0" "range" "0x0000 0x007F" "antialias" "0" } }
+		"NeonRC9Plain"	{ "1" { "name" "Retro Computer" "tall" "9" "weight" "400" "antialias" "0" } }
+		"NeonRC11Plain"	{ "1" { "name" "Retro Computer" "tall" "11" "weight" "400" "antialias" "0" } }
 		"NeonRC15"	{ "1" { "name" "Retro Computer" "tall" "15" "weight" "400" "antialias" "0" } }
 		"NeonTapeBig"	{ "1" { "name" "Neon Tape"   "tall" "30" "weight" "400" "antialias" "1" } }
 		"NeonBrush"	{ "1" { "name" "DJ Gross" "tall" "44" "weight" "400" "antialias" "1" "dropshadow" "1" } }
@@ -118,6 +132,8 @@ Scheme
 	BitmapFontFiles
 	{
 		"NeonVHSFx"	"materials/vgui/fonts/neonvhsfx.vbf"
+		"NeonRC9Fx"	"materials/vgui/fonts/neonrc9fx.vbf"
+		"NeonRC11Fx"	"materials/vgui/fonts/neonrc11fx.vbf"
 		"NeonVHSBigFx"	"materials/vgui/fonts/neonvhsbigfx.vbf"
 		"NeonVHSFxY"	"materials/vgui/fonts/neonvhsfxy.vbf"
 		"NeonVHSBigFxY"	"materials/vgui/fonts/neonvhsbigfxy.vbf"
@@ -147,6 +163,7 @@ Scheme
 	CustomFontFiles
 	{
 		"neon1" { "font" "resource/fonts/neontape.ttf"      "name" "Neon Tape" }
+		"neonlamp" { "font" "resource/fonts/neontick2.ttf" "name" "Neon Lamp" }
 		"neon2" { "font" "resource/fonts/neontape_l.ttf"    "name" "Neon Tape L" }
 		"neon3" { "font" "resource/fonts/neontape_r.ttf"    "name" "Neon Tape R" }
 		"neon5" { "font" "resource/fonts/BulletInYourHead.ttf" "name" "Bullet In Your Head" }

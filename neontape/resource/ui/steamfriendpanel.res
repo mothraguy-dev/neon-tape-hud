@@ -47,7 +47,7 @@
 		"image_armedcolor"	"255 225 77 255"
 		"image_depressedcolor"	"255 225 77 255"
 		"ControlName"	"CExButton"
-		"font"	"NeonRC11"
+		"font"	"NeonRC11Plain"
 		"fgcolor"	"255 255 255 255"
 		"border_selected"	"NoBorder"
 		"border_disabled"	"NoBorder"
@@ -68,7 +68,7 @@
 		"wrap"	"0"
 		"labelText"	"%name%"
 		"proportionaltoparent"	"1"
-		"font"	"ControlPointTimer"
+		"font"	"NeonRC8"
 		"mouseinputenabled"	"0"
 	}
 	"StatusLabel"
@@ -86,7 +86,7 @@
 		"wrap"	"0"
 		"labelText"	"%status%"
 		"proportionaltoparent"	"1"
-		"font"	"QuestObjectiveTracker_Desc"
+		"font"	"DefaultVerySmall"
 		"fgcolor_override"	"255 225 77 255"
 		"mouseinputenabled"	"0"
 	}

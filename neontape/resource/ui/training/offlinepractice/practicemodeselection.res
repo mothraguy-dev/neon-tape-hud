@@ -166,7 +166,7 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"	"DescLabel"
-		"font"	"NeonRC9"
+		"font"	"NeonRC9Plain"
 		"labelText"	"%description%"
 		"textAlignment"	"center"
 		"xpos"	"60"

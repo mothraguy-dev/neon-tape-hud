@@ -339,7 +339,7 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"	"NumberLabel"
-		"font"	"Default"
+		"font"	"NeonVHSPlain"
 		"fgcolor"	"Black"
 		"xpos"	"75"
 		"ypos"	"140"
@@ -374,7 +374,7 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"	"NumberLabel"
-		"font"	"Default"
+		"font"	"NeonVHSPlain"
 		"fgcolor"	"Black"
 		"xpos"	"227"
 		"ypos"	"140"
@@ -409,7 +409,7 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"	"NumberLabel"
-		"font"	"Default"
+		"font"	"NeonVHSPlain"
 		"fgcolor"	"Black"
 		"xpos"	"379"
 		"ypos"	"140"

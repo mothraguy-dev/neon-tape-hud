@@ -72,7 +72,7 @@
 		"padding_height"	"15"
 		"attriblabel"
 		{
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"xpos"	"0"
 			"ypos"	"30"
 			"zpos"	"2"
@@ -92,7 +92,7 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"	"CaratLabel2"
-		"font"	"NeonRC9"
+		"font"	"NeonRC9Plain"
 		"labelText"	">>"
 		"textAlignment"	"west"
 		"xpos"	"c-105"
@@ -110,7 +110,7 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"	"ExplanationLabel"
-		"font"	"NeonRC9"
+		"font"	"NeonRC9Plain"
 		"labelText"	"#DiscardExplanation"
 		"textAlignment"	"north"
 		"xpos"	"c-280"
@@ -128,7 +128,7 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"	"ExplanationLabel2"
-		"font"	"NeonRC9"
+		"font"	"NeonRC9Plain"
 		"labelText"	"#DiscardExplanation2"
 		"textAlignment"	"north"
 		"xpos"	"c90"
@@ -374,7 +374,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"	"TextLabel"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"labelText"	"#DiscardItemsExplanation_Text"
 			"textAlignment"	"north-west"
 			"xpos"	"20"
@@ -575,7 +575,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"	"TextLabel"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"labelText"	"#DiscardButtonExplanation_Text"
 			"textAlignment"	"north-west"
 			"xpos"	"20"
@@ -837,7 +837,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"	"TextLabel"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"labelText"	"#DiscardDeleteExplanation_Text"
 			"textAlignment"	"north-west"
 			"xpos"	"20"

@@ -403,7 +403,7 @@
 		{
 			"ControlName"	"Label"
 			"fieldName"	"URLHelpLabel"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"labelText"	"#TF_TradeStartDialog_ProfileHelp"
 			"textAlignment"	"center"
 			"xpos"	"0"
@@ -423,7 +423,7 @@
 		{
 			"ControlName"	"Label"
 			"fieldName"	"URLFailLabel"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"labelText"	"#TF_TradeStartDialog_ProfileFail"
 			"textAlignment"	"center"
 			"xpos"	"0"
@@ -443,7 +443,7 @@
 		{
 			"ControlName"	"Label"
 			"fieldName"	"URLSearchingLabel"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"labelText"	"#TF_TradeStartDialog_ProfileLookup"
 			"textAlignment"	"center"
 			"xpos"	"0"
@@ -482,7 +482,7 @@
 			"bgcolor_override"	"0 0 0 60"
 			"paintbackgroundtype"	"2"
 			"labelText"	""
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"textAlignment"	"west"
 		}
 		"subbutton0"

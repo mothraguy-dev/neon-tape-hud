@@ -30,7 +30,7 @@
 			{
 				"ControlName"	"CExLabel"
 				"fieldName"	"name_label"
-				"font"	"NeonRC9"
+				"font"	"NeonRC9Plain"
 				"labelText"	"%playername%"
 				"textAlignment"	"west"
 				"xpos"	"10"
@@ -65,7 +65,7 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"	"CaratLabel"
-		"font"	"NeonRC9"
+		"font"	"NeonRC9Plain"
 		"labelText"	">>"
 		"textAlignment"	"west"
 		"xpos"	"c-300"
@@ -150,7 +150,7 @@
 		"enabled"	"1"
 		"tabPosition"	"0"
 		"labelText"	"#CloseItemPanel"
-		"font"	"NeonRC11"
+		"font"	"NeonRC11Plain"
 		"textAlignment"	"center"
 		"dulltext"	"0"
 		"brighttext"	"0"

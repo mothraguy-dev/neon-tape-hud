@@ -257,7 +257,7 @@
 		"fieldName"	"JoinLateCheckButton"
 		"zpos"	"50"
 		"tall"	"20"
-		"font"	"NeonRC9"
+		"font"	"NeonRC9Plain"
 		"labelText"	""
 		"proportionaltoparent"	"1"
 		"ypos"	"rs1-20"

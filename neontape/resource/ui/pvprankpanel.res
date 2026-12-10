@@ -180,7 +180,7 @@
 			"image_armedcolor"	"255 225 77 255"
 			"image_depressedcolor"	"255 225 77 255"
 			"ControlName"	"CExButton"
-			"font"	"NeonRC11"
+			"font"	"NeonRC11Plain"
 			"fgcolor"	"255 255 255 255"
 			"border_selected"	"NoBorder"
 			"border_disabled"	"NoBorder"
@@ -249,7 +249,7 @@
 			}
 			"fonts"
 			{
-				"0"	"NeonRC9"
+				"0"	"NeonRC9Plain"
 				"1"	"NeonTapeRow"
 				"2"	"NeonTapeRow"
 			}
@@ -277,7 +277,7 @@
 			}
 			"fonts"
 			{
-				"0"	"NeonRC9"
+				"0"	"NeonRC9Plain"
 				"1"	"NeonTapeRow"
 				"2"	"NeonTapeRow"
 			}

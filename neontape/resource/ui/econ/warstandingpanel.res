@@ -32,7 +32,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"	"Team0YourSide"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"labelText"	"#TF_War_YourSide"
 			"textAlignment"	"east"
 			"xpos"	"rp0.7+s-1-40"
@@ -113,7 +113,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"	"Team1YourSide"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"labelText"	"#TF_War_YourSide"
 			"textAlignment"	"east"
 			"xpos"	"rp0.7+s-1-40"

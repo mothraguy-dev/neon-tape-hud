@@ -93,7 +93,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"	"MapsDescLabel"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"labelText"	"#Store_MapsDesc"
 			"textAlignment"	"north"
 			"xpos"	"20"

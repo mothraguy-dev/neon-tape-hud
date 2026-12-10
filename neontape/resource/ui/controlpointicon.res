@@ -10,9 +10,7 @@
 		"visible"	"1"
 		"enabled"	"1"
 		"wide"	"17.1"
-		"wide_minmode"	"17.1"
 		"tall"	"17.1"
-		"tall_minmode"	"17.1"
 	}
 	"Countdown"
 	{
@@ -24,9 +22,7 @@
 		"visible"	"1"
 		"enabled"	"1"
 		"wide"	"17.1"
-		"wide_minmode"	"17.1"
 		"tall"	"17.1"
-		"tall_minmode"	"17.1"
 	}
 	"CapPlayerImage"
 	{
@@ -40,9 +36,7 @@
 		"image"	"capture_icon"
 		"scaleImage"	"1"
 		"wide"	"1"
-		"wide_minmode"	"1"
 		"tall"	"1"
-		"tall_minmode"	"1"
 		"drawcolor"	"0 0 0 0"
 	}
 	"CapNumPlayers"
@@ -58,16 +52,11 @@
 		"dulltext"	"0"
 		"brighttext"	"0"
 		"font"	"NeonVHS"
-		"font_minmode"	"NeonVHS"
 		"xpos"	"0"
-		"xpos_minmode"	"0"
 		"ypos"	"0"
-		"ypos_minmode"	"0"
 		"textAlignment"	"center"
 		"wide"	"17.1"
-		"wide_minmode"	"17.1"
 		"tall"	"17.1"
-		"tall_minmode"	"17.1"
 	}
 	"OverlayImage"
 	{
@@ -80,11 +69,8 @@
 		"image"	"capture_icon"
 		"scaleImage"	"1"
 		"xpos"	"12.100000000000001"
-		"xpos_minmode"	"12.100000000000001"
 		"wide"	"5"
-		"wide_minmode"	"5"
 		"tall"	"5"
-		"tall_minmode"	"5"
 	}
 	"CPTimerLabel"
 	{
@@ -101,9 +87,7 @@
 		"brighttext"	"0"
 		"wrap"	"0"
 		"font"	"NeonVHS"
-		"font_minmode"	"NeonVHS"
 		"wide"	"12"
-		"wide_minmode"	"12"
 		"tall"	"17.1"
 	}
 	"CPTimerBG"
@@ -118,8 +102,6 @@
 		"image"	"../sprites/obj_icons/icon_obj_timer"
 		"scaleImage"	"1"
 		"wide"	"1"
-		"wide_minmode"	"1"
 		"tall"	"1"
-		"tall_minmode"	"1"
 	}
 }

@@ -57,7 +57,7 @@
 		"padding_height"	"15"
 		"attriblabel"
 		{
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"xpos"	"0"
 			"ypos"	"30"
 			"zpos"	"2"
@@ -88,7 +88,7 @@
 		"enabled"	"1"
 		"tabPosition"	"0"
 		"labelText"	"#GameUI_Ok"
-		"font"	"NeonRC11"
+		"font"	"NeonRC11Plain"
 		"textAlignment"	"center"
 		"dulltext"	"0"
 		"brighttext"	"0"

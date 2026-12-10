@@ -137,7 +137,7 @@
 		{
 			"ControlName"	"Label"
 			"fieldName"	"PlayForBraggingRightsExplanation"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"fgcolor_override"	"255 255 255 255"
 			"labelText"	"#TF_MvM_BraggingRightsExplaination"
 			"textAlignment"	"north-west"
@@ -300,7 +300,7 @@
 		{
 			"ControlName"	"Label"
 			"fieldName"	"PlayOnCommunityServerExplanation"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"fgcolor_override"	"255 255 255 255"
 			"labelText"	"#TF_MvM_PracticeExplaination"
 			"textAlignment"	"north-west"

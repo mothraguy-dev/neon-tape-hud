@@ -1,5 +1,47 @@
 # Changelog
 
+## 1.1
+
+### New
+- **HUD options menu.** A HUD OPTIONS button at the bottom left of the main menu opens a small menu. Its CENTER and
+  CORNER buttons move the health and ammo numbers between the crosshair and the bottom corners of the screen, and a
+  tick box shows which is on. It uses the game's own minimal-HUD setting, so if you
+  already play with the minimal HUD on you start in the corner layout, and the game hides its hint notices while it
+  is on.
+- **Arcs on or off.** The health and ammo arcs round the crosshair can be switched off: rename the folder
+  `neontape/options/_arcs_off` to `arcs_off`. `options/README.txt` explains both options.
+- **A tighter reticle.** The arcs are less than half their old size and fit round the largest crosshair. The health
+  and ammo numbers are smaller and sit just below and outside them.
+- **Status icons.** All 38 icons beside your health (bleeding, milk, gas, marked for death, the Vaccinator's resists,
+  the banners' buffs, the parachute, Mannpower's powerups, the Wheel of Doom cards) are redrawn in the HUD's style,
+  larger, in a row above the health number. The Buff Banner's is the HUD's own mini-crit picture.
+- **Neon split on more text.** The channel numbers on the meters, the round timer and the class TV, and the menus'
+  small white labels, now have the cyan / magenta split and hard shadow.
+- **Class TV.** The bottom-left class screen has the same grille, scanlines and rounded tube edges as the class
+  select.
+
+### Restyled
+- The item picker: the page selector, CANCEL and SHOW BACKPACK are on one row under the cards, and the heading and
+  rules span the grid.
+- The war paint page: the settings box sits under the item screen and the RED and BLU buttons beside it; the seed
+  number and the wear slider's captions use the HUD's lettering.
+- The trade-up and Mann Co. trade forms use VHS text.
+- About two dozen leftover stock fonts are replaced: coach and spectator labels, spectator key hints, the map info
+  and message-of-the-day buttons, the vote box title, map vote results, the friends list and others.
+
+### Fixed
+- Painted and festivized weapons are no longer cut off or smeared on item cards at high resolutions.
+- Stock-quality items have the same card border as every other item.
+- Long item names no longer run off the bottom of their card in the item picker.
+- The NEW flag on backpack pages and items is readable.
+- Meter labels and counters no longer rest on the bar.
+- With the game's minimal HUD on, meters and the killstreak counter are no longer pushed out of place.
+
+### Installing over an earlier version
+Replace both folders, `neontape` and `neontape_extras`. If you use the Casual Preloader, give it the new
+`neontape_extras` and run it again: the new status icons are in it. The `neontape` folder still must not go in the
+preloader or a VPK. Restart the game fully after installing.
+
 ## 1.0.2
 
 ### New

@@ -35,7 +35,7 @@
 	{	
 		"ControlName"	"CExLabel"
 		"fieldName"		"Notification_Label"
-		"font"			"Default"
+		"font"			"NeonVHS"
 		"xpos"			"30"
 		"ypos"			"27"
 		"wide"			"0"

@@ -866,7 +866,7 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"	"PlayerScoreLabel"
-		"font"	"ScoreboardMedium"
+		"font"	"NeonRC15"
 		"labelText"	"%playerscore%"
 		"textAlignment"	"east"
 		"xpos"	"440"
@@ -904,7 +904,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"	"DuelingLabel"
-			"font"	"ScoreboardSmall"
+			"font"	"NeonRC8"
 			"labelText"	"#TF_ScoreBoard_Dueling"
 			"textAlignment"	"center"
 			"xpos"	"250"
@@ -1005,7 +1005,7 @@
 				"pinCorner"	"0"
 				"visible"	"1"
 				"enabled"	"1"
-				"font"	"ScoreboardMedium"
+				"font"	"NeonRC15"
 			}
 		}
 		"OpponentData"
@@ -1082,7 +1082,7 @@
 				"pinCorner"	"0"
 				"visible"	"1"
 				"enabled"	"1"
-				"font"	"ScoreboardMedium"
+				"font"	"NeonRC15"
 			}
 		}
 	}

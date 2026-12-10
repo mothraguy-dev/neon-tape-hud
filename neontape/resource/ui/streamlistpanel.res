@@ -26,7 +26,9 @@
 			"enabled"	"1"
 			"PaintBackgroundType"	"0"
 			"fgcolor_override"	"255 255 255 255"
-			"bgcolor_override"	"184 108 55 255"
+			"border"	"NeonDeck"
+			"paintborder"	"1"
+			"paintbackground"	"0"
 		}
 	}
 	"CloseButton"
@@ -97,7 +99,7 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"	"TitleLabel"
-		"font"	"NeonRC11"
+		"font"	"NeonRC11Plain"
 		"labelText"	"#MMenu_Stream_Title"
 		"textAlignment"	"west"
 		"xpos"	"5"
@@ -196,7 +198,7 @@
 		"labelText"	"#MMenu_Stream_ViewMore"
 		"textinsetx"	"20"
 		"use_proportional_insets"	"1"
-		"font"	"NeonRC9"
+		"font"	"NeonRC9Plain"
 		"textAlignment"	"center"
 		"dulltext"	"0"
 		"brighttext"	"0"

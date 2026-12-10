@@ -152,7 +152,7 @@
 				{
 					"ControlName"	"CExLabel"
 					"fieldName"	"Title"
-					"font"	"NeonRC9"
+					"font"	"NeonRC9Plain"
 					"labelText"	"#TF_Duck_Stats_Desc"
 					"textAlignment"	"north"
 					"xpos"	"p0.05"
@@ -414,7 +414,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"	"TipLabel"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"labelText"	"%tiptext%"
 			"textAlignment"	"center"
 			"xpos"	"20"
@@ -486,7 +486,7 @@
 		"image_armedcolor"	"255 225 77 255"
 		"image_depressedcolor"	"255 225 77 255"
 		"ControlName"	"CExButton"
-		"font"	"NeonRC11"
+		"font"	"NeonRC11Plain"
 		"fgcolor"	"255 255 255 255"
 		"border_selected"	"NoBorder"
 		"border_disabled"	"NoBorder"

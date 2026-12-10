@@ -13,10 +13,12 @@
 
 	HudWeaponAmmo
 	{
+		"tall_MINMODE"	"264"
+		"wide_MINMODE"	"f0"
 		"tall"	"130"
-		"wide"	"155"
-		"ypos"	"167"
-		"xpos"	"c16"
+		"wide"	"185"
+		"ypos"	"216"
+		"xpos"	"c0"
 		"fieldName" "HudWeaponAmmo"
 		"visible" "1"
 		"enabled" "1"
@@ -44,10 +46,8 @@
 		"enabled" "1"
 		
 		"blue_active_xpos"			"16"
-		"blue_active_xpos_minmode"	"55"
 	
 		"red_active_xpos"			"106"
-		"red_active_xpos_minmode"	"105"
 	}	
 
 	HudItemEffectMeter
@@ -56,9 +56,7 @@
 		"visible"		"1"
 		"enabled"		"1"
 		"xpos"			"r162"	[$WIN32]
-		"xpos_minmode"	"r52"	[$WIN32]
 		"ypos"			"r52"	[$WIN32]
-		"ypos_minmode"	"r50"	[$WIN32]
 		"xpos"			"r194"	[$X360]
 		"ypos"			"r74"	[$X360]
 		"wide"			"100"
@@ -190,9 +188,7 @@
 	{
 		"fieldName"				"CHealthAccountPanel"
 		"xpos"					"76"
-		"xpos_minmode"			"61"
 		"ypos"					"r152"
-		"ypos_minmode"			"r134"
 		"wide"					"116"
 		"tall"  				"180"
 		"visible" 				"1"
@@ -219,6 +215,7 @@
 		"wide"	"146"
 		"ypos"	"r53"
 		"xpos"	"119"
+		"xpos_MINMODE"	"215"
 		"fieldName" "DisguiseStatus"
 		"visible"	"1"
 		"enabled"	"1"
@@ -329,8 +326,6 @@
 		"ypos"				"r100"
 		"wide"				"100"
 		"tall"				"100"
-		"xpos_minmode"		"65"
-		"ypos_minmode"		"r88"
 		"visible" 			"0"
 		"enabled" 			"1"
 		
@@ -1121,7 +1116,6 @@
 		"enabled"				"1"
 		"xpos"					"c-160"
 		"ypos"					"5"
-		"ypos_minmode"				"15"
 		"ypos_lodef"				"75"
 		"wide"					"125"
 		"tall"					"70"

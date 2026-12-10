@@ -22,7 +22,7 @@
 			}
 			"if_medium"
 			{
-				"font"	"NeonRC9"
+				"font"	"NeonRC9Plain"
 			}
 			"if_large"
 			{

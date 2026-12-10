@@ -65,7 +65,7 @@
 			"labeltext"	"%cash%"
 			"paintbackground"	"0"
 			"auto_wide_tocontents"	"1"
-			"font"	"NeonRC11"
+			"font"	"NeonRC11Plain"
 			"tall"	"15"
 		}
 		"ItemIcon"

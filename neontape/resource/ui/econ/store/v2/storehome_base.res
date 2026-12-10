@@ -77,7 +77,7 @@
 		}
 		"modelpanel_labels_kv"
 		{
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"textAlignment"	"north-east"
 			"xpos"	"c-61"
 			"ypos"	"32"
@@ -121,7 +121,7 @@
 		}
 		"cart_labels_kv"
 		{
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"textAlignment"	"north-east"
 			"xpos"	"c-61"
 			"ypos"	"32"
@@ -156,7 +156,7 @@
 		"padding_height"	"15"
 		"attriblabel"
 		{
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"xpos"	"0"
 			"ypos"	"30"
 			"zpos"	"2"
@@ -241,7 +241,7 @@
 		"enabled"	"1"
 		"tabPosition"	"0"
 		"labelText"	"RELOADSCHEME"
-		"font"	"NeonRC9"
+		"font"	"NeonRC9Plain"
 		"textAlignment"	"center"
 		"textinsetx"	"50"
 		"dulltext"	"0"
@@ -304,7 +304,7 @@
 			"tabPosition"	"0"
 			"textAlignment"	"center"
 			"scaleImage"	"1"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"fgcolor"	"200 210 255 255"
 			"defaultBgColor_override"	"14 24 130 255"
 			"defaultFgColor_override"	"200 210 255 255"

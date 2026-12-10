@@ -10,9 +10,7 @@
 		"visible"	"0"
 		"enabled"	"1"
 		"wide"	"17.1"
-		"wide_minmode"	"17.1"
 		"tall"	"17.1"
-		"tall_minmode"	"17.1"
 	}
 	"ProgressBar"
 	{
@@ -26,13 +24,9 @@
 		"fg_image"	"progress_bar_blu"
 		"bg_image"	"progress_bar_blu"
 		"xpos"	"0.0"
-		"xpos_minmode"	"0.0"
 		"ypos"	"0.0"
-		"ypos_minmode"	"0.0"
 		"wide"	"17.1"
-		"wide_minmode"	"17.1"
 		"tall"	"17.1"
-		"tall_minmode"	"17.1"
 	}
 	"Teardrop"
 	{
@@ -45,11 +39,8 @@
 		"scaleImage"	"1"
 		"icon"	"cappoint_progressbar_teardrop"
 		"xpos"	"0"
-		"xpos_minmode"	"0"
 		"wide"	"17.1"
-		"wide_minmode"	"17.1"
 		"tall"	"17.1"
-		"tall_minmode"	"17.1"
 		"iconColor"	"0 0 0 0"
 	}
 	"TeardropSide"
@@ -63,11 +54,8 @@
 		"scaleImage"	"1"
 		"icon"	"cappoint_progressbar_teardrop"
 		"xpos"	"0"
-		"xpos_minmode"	"0"
 		"wide"	"17.1"
-		"wide_minmode"	"17.1"
 		"tall"	"17.1"
-		"tall_minmode"	"17.1"
 		"iconColor"	"0 0 0 0"
 	}
 	"ProgressText"
@@ -85,13 +73,9 @@
 		"brighttext"	"0"
 		"centerwrap"	"1"
 		"xpos"	"0"
-		"xpos_minmode"	"0"
 		"ypos"	"0"
-		"ypos_minmode"	"0"
 		"wide"	"1"
-		"wide_minmode"	"1"
 		"tall"	"1"
-		"tall_minmode"	"1"
 		"fgcolor_override"	"0 0 0 0"
 	}
 	"Blocked"
@@ -105,12 +89,8 @@
 		"icon"	"cappoint_progressbar_blocked"
 		"iconColor"	"255 255 255 255"
 		"xpos"	"0.0"
-		"xpos_minmode"	"0.0"
 		"ypos"	"0.0"
-		"ypos_minmode"	"0.0"
 		"wide"	"17.1"
-		"wide_minmode"	"17.1"
 		"tall"	"17.1"
-		"tall_minmode"	"17.1"
 	}
 }

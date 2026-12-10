@@ -74,7 +74,7 @@
 			"enabled"	"1"
 			"tabPosition"	"0"
 			"labelText"	"#TF_Item_SelectStyle"
-			"font"	"NeonRC11"
+			"font"	"NeonRC11Plain"
 			"textAlignment"	"center"
 			"dulltext"	"0"
 			"brighttext"	"0"

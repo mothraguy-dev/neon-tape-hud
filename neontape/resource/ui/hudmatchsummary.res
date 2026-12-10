@@ -350,7 +350,7 @@
 				{
 					"ControlName"	"CExLabel"
 					"fieldName"	"BlueTeamLabel"
-					"font"	"CompMatchStartTeamNames"
+					"font"	"NeonRC11"
 					"labelText"	"%blueteamname%"
 					"textAlignment"	"west"
 					"xpos"	"60"
@@ -608,7 +608,7 @@
 				{
 					"ControlName"	"CExLabel"
 					"fieldName"	"RedTeamLabel"
-					"font"	"CompMatchStartTeamNames"
+					"font"	"NeonRC11"
 					"labelText"	"%redteamname%"
 					"textAlignment"	"east"
 					"xpos"	"r255"

@@ -4,7 +4,7 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"	"ItemName"
-		"font"	"Default"
+		"font"	"NeonVHS"
 		"xpos"	"0"
 		"ypos"	"10"
 		"zpos"	"1"

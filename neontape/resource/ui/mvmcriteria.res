@@ -95,7 +95,7 @@
 			{
 				"ControlName"	"SectionedListPanel"
 				"fieldName"	"TourList"
-				"font"	"NeonRC9"
+				"font"	"NeonRC9Plain"
 				"xpos"	"0"
 				"ypos"	"5"
 				"zpos"	"0"
@@ -110,7 +110,7 @@
 		{
 			"ControlName"	"Label"
 			"fieldName"	"TourDifficultyWarning"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"labelText"	"#TF_MVM_Tour_ExpertDifficulty_Warning"
 			"xpos"	"30"
 			"ypos"	"100"
@@ -169,7 +169,7 @@
 		{
 			"ControlName"	"Label"
 			"fieldName"	"TourLootDetailLabel"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"labelText"	"%tour_loot_detail%"
 			"textAlignment"	"west"
 			"wrap"	"1"
@@ -298,14 +298,14 @@
 			"zpos"	"2"
 			"wide"	"25"
 			"tall"	"25"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"labelText"	""
 		}
 		"ActivateSquadSurplusLabel"
 		{
 			"ControlName"	"Label"
 			"fieldName"	"SquadSurplusCheckLabel"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"labelText"	"#TF_MvM_ActivateSquadSurplus"
 			"textAlignment"	"north-west"
 			"wrap"	"1"
@@ -402,7 +402,7 @@
 		{
 			"ControlName"	"Label"
 			"fieldName"	"MissingTicketsLabel"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"fgcolor_override"	"255 225 77 255"
 			"labelText"	"#TF_Matchmaking_CantQueue_NoTicket"
 			"textAlignment"	"south-west"
@@ -465,7 +465,7 @@
 		{
 			"ControlName"	"Label"
 			"fieldName"	"NoMannUpDescriptionLabel"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"labelText"	"#TF_MvM_NoMannUpDescription"
 			"textAlignment"	"west"
 			"wrap"	"1"
@@ -620,7 +620,7 @@
 			{
 				"ControlName"	"SectionedListPanel"
 				"fieldName"	"ChallengeList"
-				"font"	"NeonRC9"
+				"font"	"NeonRC9Plain"
 				"xpos"	"70"
 				"ypos"	"5"
 				"zpos"	"0"

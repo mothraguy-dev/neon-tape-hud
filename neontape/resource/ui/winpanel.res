@@ -297,7 +297,7 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"	"AdvancingTeamLabelDropshadow"
-		"font"	"ScoreboardMedium"
+		"font"	"NeonRC15"
 		"fgcolor"	"black"
 		"ypos"	"73"
 		"zpos"	"1"

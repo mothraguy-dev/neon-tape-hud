@@ -221,7 +221,7 @@
 				"wide"	"130"
 				"tall"	"25"
 				"labelText"	"#AbuseReport_Submit"
-				"font"	"NeonRC11"
+				"font"	"NeonRC11Plain"
 				"textAlignment"	"center"
 				"Command"	"submit"
 				"sound_depressed"	"UI/buttonclick.wav"

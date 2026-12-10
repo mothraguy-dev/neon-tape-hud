@@ -84,7 +84,7 @@
 		}
 		"recipebuttons_kv"
 		{
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"xpos"	"0"
 			"ypos"	"0"
 			"zpos"	"1"
@@ -121,7 +121,7 @@
 			"labelText"	""
 			"textAlignment"	"south-west"
 			"Command"	""
-			"font"	"MenuKeys"
+			"font"	"NeonRC11Plain"
 			"scaleImage"	"1"
 			"sound_depressed"	"UI/buttonclick.wav"
 			"sound_released"	"UI/buttonclickrelease.wav"
@@ -204,7 +204,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"	"RecipeInputStringLabel"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"labelText"	"%recipeinputstring%"
 			"textAlignment"	"north-west"
 			"xpos"	"0"
@@ -307,7 +307,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"	"FreeAccountLabel"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"labelText"	"#Craft_PremiumRecipe"
 			"textAlignment"	"west"
 			"xpos"	"0"
@@ -416,7 +416,7 @@
 		"padding_height"	"15"
 		"attriblabel"
 		{
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"xpos"	"0"
 			"ypos"	"30"
 			"zpos"	"2"
@@ -473,7 +473,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"	"TipLabel"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"labelText"	"%tiptext%"
 			"textAlignment"	"center"
 			"xpos"	"20"

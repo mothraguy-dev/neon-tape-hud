@@ -12,7 +12,7 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"	"ConfirmLabel"
-		"font"	"NeonRC9"
+		"font"	"NeonRC9Plain"
 		"labelText"	"#ToolStrangifierConfirm"
 		"textAlignment"	"center"
 		"xpos"	"20"

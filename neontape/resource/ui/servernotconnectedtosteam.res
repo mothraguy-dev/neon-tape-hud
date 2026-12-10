@@ -16,7 +16,7 @@
 	{
 		"ControlName"	"Label"
 		"fieldName"	"TitleLabel"
-		"font"	"NeonRC11"
+		"font"	"NeonRC11Plain"
 		"xpos"	"0"
 		"ypos"	"13"
 		"zpos"	"1"
@@ -35,7 +35,7 @@
 	{
 		"ControlName"	"Label"
 		"fieldName"	"ExplanationLabel"
-		"font"	"NeonRC9"
+		"font"	"NeonRC9Plain"
 		"xpos"	"20"
 		"ypos"	"35"
 		"zpos"	"1"
@@ -65,7 +65,7 @@
 		"enabled"	"1"
 		"tabPosition"	"0"
 		"labelText"	"#GameUI_Ok"
-		"font"	"NeonRC11"
+		"font"	"NeonRC11Plain"
 		"textAlignment"	"center"
 		"dulltext"	"0"
 		"brighttext"	"0"

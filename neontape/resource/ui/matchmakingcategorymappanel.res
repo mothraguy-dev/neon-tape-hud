@@ -22,7 +22,7 @@
 		"proportionaltoparent"	"1"
 		"labeltext"	""
 		"textAlignment"	"west"
-		"font"	"NeonRC9"
+		"font"	"NeonRC9Plain"
 		"smallcheckimage"	"1"
 		"sound_depressed"	"UI/buttonclickrelease.wav"
 		"button_activation_type"	"1"

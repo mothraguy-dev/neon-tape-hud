@@ -43,7 +43,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"	"DescriptionLabel"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"labelText"	"#MMenu_Stream_Loading"
 			"textAlignment"	"west"
 			"xpos"	"90"
@@ -75,7 +75,7 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"	"DisplayNameLabel"
-		"font"	"NeonRC9"
+		"font"	"NeonRC9Plain"
 		"labelText"	"%display_name%"
 		"textAlignment"	"west"
 		"xpos"	"90"
@@ -92,7 +92,7 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"	"TextDescriptionLabel"
-		"font"	"NeonRC9"
+		"font"	"NeonRC9Plain"
 		"labelText"	"%text_description%"
 		"textAlignment"	"north-west"
 		"xpos"	"90"
@@ -109,7 +109,7 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"	"ViewerCountLabel"
-		"font"	"NeonRC9"
+		"font"	"NeonRC9Plain"
 		"labelText"	"%viewer_count%"
 		"textAlignment"	"west"
 		"xpos"	"90"
@@ -161,7 +161,7 @@
 		"image_drawcolor"	"255 255 255 255"
 		"image_armedcolor"	"255 225 77 255"
 		"image_depressedcolor"	"255 225 77 255"
-		"font"	"NeonRC11"
+		"font"	"NeonRC11Plain"
 		"fgcolor"	"255 255 255 255"
 		"border_selected"	"NoBorder"
 		"border_disabled"	"NoBorder"

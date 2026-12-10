@@ -53,7 +53,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"	"HeaderText"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"labelText"	"#Store_FreeTrial_UpgradeCalloutHeader"
 			"textAlignment"	"west"
 			"xpos"	"10"
@@ -71,7 +71,7 @@
 			"ControlName"	"CExLabel"
 			"fieldName"	"FreeTrialPoint1Dot"
 			"labelText"	">"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"xpos"	"15"
 			"ypos"	"45"
 			"zpos"	"2"
@@ -85,7 +85,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"	"FreeTrialPoint1"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"labelText"	"#Store_FreeTrial_Point1"
 			"textAlignment"	"west"
 			"xpos"	"24"
@@ -104,7 +104,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"labelText"	">"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"fieldName"	"FreeTrialPoint2Dot"
 			"xpos"	"15"
 			"ypos"	"61"
@@ -119,7 +119,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"	"FreeTrialPoint2"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"labelText"	"#Store_FreeTrial_Point2"
 			"textAlignment"	"west"
 			"xpos"	"24"
@@ -138,7 +138,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"labelText"	">"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"fieldName"	"FreeTrialPoint3Dot"
 			"xpos"	"15"
 			"ypos"	"77"
@@ -153,7 +153,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"	"FreeTrialPoint3"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"labelText"	"#Store_FreeTrial_Point4"
 			"textAlignment"	"west"
 			"xpos"	"24"
@@ -172,7 +172,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"labelText"	">"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"fieldName"	"FreeTrialPoint4Dot"
 			"xpos"	"15"
 			"ypos"	"93"
@@ -187,7 +187,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"	"FreeTrialPoint4"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"labelText"	"#Store_FreeTrial_Point3"
 			"textAlignment"	"north-west"
 			"xpos"	"24"
@@ -206,7 +206,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"	"PlusLabel"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"labelText"	"#Store_FreeTrial_Plus"
 			"textAlignment"	"north-west"
 			"xpos"	"55"
@@ -224,7 +224,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"	"Plus2Label"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"labelText"	"#Store_Promotion_FirstPurchaseGift2"
 			"textAlignment"	"north-west"
 			"xpos"	"55"

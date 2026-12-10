@@ -6,7 +6,6 @@
 		"xpos"	"cs-0.5"
 		"ypos"	"0"
 		"zpos"	"1"
-		"tall"	"p0.75"
 		"visible"	"1"
 		"enabled"	"1"
 		"image"	"item_carousel_bg"
@@ -14,6 +13,7 @@
 		"proportionaltoparent"	"1"
 		"ControlName"	"EditablePanel"
 		"wide"	"o1.5"
+		"tall"	"p.68"
 		"bgcolor_override"	"14 24 130 255"
 		"paintbackground"	"1"
 		"PaintBackgroundType"	"0"
@@ -280,7 +280,6 @@
 		"ypos"	"0"
 		"zpos"	"5"
 		"wide"	"o1.5"
-		"tall"	"p0.8"
 		"visible"	"1"
 		"proportionaltoparent"	"1"
 		"force_use_model"	"1"
@@ -335,12 +334,12 @@
 				"maxDistance"	"1000"
 			}
 		}
+		"tall"	"p.73"
 	}
 	"TeamNavPanel"
 	{
 		"ControlName"	"CNavigationPanel"
 		"fieldName"	"TeamNavPanel"
-		"xpos"	"cs-0.5"
 		"autoResize"	"0"
 		"pinCorner"	"0"
 		"visible"	"1"
@@ -419,7 +418,8 @@
 				}
 			}
 		}
-		"ypos"	"p.7-46"
+		"xpos"	"c158"
+		"ypos"	"p.7"
 		"wide"	"100"
 		"tall"	"44"
 		"zpos"	"150"
@@ -773,6 +773,7 @@
 			{
 				"ypos"	"30"
 				"wide"	"84"
+				"font"	"NeonRC9Plain"
 			}
 			"zpos"	"10"
 			"wide"	"115"
@@ -790,6 +791,7 @@
 			{
 				"visible"	"0"
 			}
+			"font"	"NeonRC9"
 			"ypos"	"77"
 		}
 		"MarketButton"
@@ -856,7 +858,7 @@
 		"ypos"	"0"
 		"zpos"	"6"
 		"wide"	"o1.5"
-		"tall"	"p.75"
+		"tall"	"p.68"
 		"paintbackground"	"0"
 		"visible"	"1"
 		"enabled"	"1"

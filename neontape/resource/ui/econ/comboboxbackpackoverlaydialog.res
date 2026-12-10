@@ -67,7 +67,7 @@
 	{
 		"ControlName"	"ComboBox"
 		"fieldName"	"ComboBox"
-		"Font"	"NeonRC9"
+		"Font"	"NeonRC9Plain"
 		"xpos"	"30"
 		"ypos"	"170"
 		"zpos"	"1"

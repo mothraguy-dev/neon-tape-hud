@@ -166,7 +166,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"	"TipLabel"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"labelText"	"%tiptext%"
 			"textAlignment"	"center"
 			"xpos"	"20"

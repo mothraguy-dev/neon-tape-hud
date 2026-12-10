@@ -162,7 +162,7 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"	"ConfirmLabel"
-		"font"	"NeonRC9"
+		"font"	"NeonRC9Plain"
 		"labelText"	"#CraftInvalidName"
 		"textAlignment"	"center"
 		"xpos"	"20"
@@ -198,7 +198,7 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"	"WarningLabel"
-		"font"	"NeonRC9"
+		"font"	"NeonRC9Plain"
 		"labelText"	"#CraftInvalidNameDetail"
 		"textAlignment"	"center"
 		"xpos"	"0"
@@ -227,7 +227,7 @@
 		"enabled"	"1"
 		"tabPosition"	"0"
 		"labelText"	"#TF_OK"
-		"font"	"NeonRC11"
+		"font"	"NeonRC11Plain"
 		"textAlignment"	"center"
 		"dulltext"	"0"
 		"brighttext"	"0"

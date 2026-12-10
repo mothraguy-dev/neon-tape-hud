@@ -36,7 +36,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"	"TextLabel"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"labelText"	"#MMenu_CompetitiveAccess_Desc"
 			"textAlignment"	"north-west"
 			"xpos"	"20"
@@ -73,7 +73,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"	"Option1DescLabel"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"labelText"	"#MMenu_CompetitiveAccessOption1_Desc"
 			"textAlignment"	"north-west"
 			"xpos"	"20"
@@ -379,7 +379,7 @@
 				"image_drawcolor"	"255 255 255 255"
 				"image_armedcolor"	"255 225 77 255"
 				"image_depressedcolor"	"255 225 77 255"
-				"font"	"NeonRC11"
+				"font"	"NeonRC11Plain"
 				"fgcolor"	"255 255 255 255"
 				"border_selected"	"NoBorder"
 				"border_disabled"	"NoBorder"
@@ -423,7 +423,7 @@
 		{
 			"ControlName"	"CExLabel"
 			"fieldName"	"Option2DescLabel"
-			"font"	"NeonRC9"
+			"font"	"NeonRC9Plain"
 			"labelText"	"#MMenu_CompetitiveAccessOption2_Desc"
 			"textAlignment"	"north-west"
 			"xpos"	"20"

@@ -154,7 +154,7 @@
 			{
 				"ControlName"	"CExLabel"
 				"fieldName"	"SaxtonQuote"
-				"font"	"TradeUp_Text"
+				"font"	"NeonVHSPlain"
 				"textAlignment"	"north-west"
 				"xpos"	"p0.66"
 				"ypos"	"p0.1"
@@ -176,7 +176,7 @@
 			{
 				"ControlName"	"CExLabel"
 				"fieldName"	"SaxtonMessage"
-				"font"	"TradeUp_Quote"
+				"font"	"NeonVHSPlain"
 				"textAlignment"	"north-west"
 				"xpos"	"p0.66"
 				"ypos"	"p0.20"
@@ -197,7 +197,7 @@
 			{
 				"ControlName"	"CExLabel"
 				"fieldName"	"Instructions"
-				"font"	"TradeUp_Text"
+				"font"	"NeonVHSPlain"
 				"textAlignment"	"north-west"
 				"xpos"	"28"
 				"ypos"	"p0.73"
@@ -230,7 +230,7 @@
 				"enabled"	"1"
 				"tabPosition"	"0"
 				"labelText"	"#TF_CollectionCrafting_Submit"
-				"font"	"NeonRC11"
+				"font"	"NeonRC11Plain"
 				"textAlignment"	"center"
 				"dulltext"	"0"
 				"brighttext"	"0"

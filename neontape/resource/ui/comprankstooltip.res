@@ -17,7 +17,7 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"	"TitleLabel"
-		"font"	"XPSource"
+		"font"	"NeonRC9"
 		"labelText"	"#TF_Competitive_RankTooltipTitle"
 		"textAlignment"	"north"
 		"xpos"	"cs-0.5"
