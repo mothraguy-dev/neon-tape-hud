@@ -5,7 +5,7 @@
 ### New
 - **HUD options menu.** A HUD OPTIONS button at the bottom left of the main menu opens a small menu. Its CENTER and
   CORNER buttons move the health and ammo numbers between the crosshair and the bottom corners of the screen, and a
-  tick box shows which is on. It uses the game's own minimal-HUD setting, so if you
+  tick box beside each shows which is on. It uses the game's own minimal-HUD setting, so if you
   already play with the minimal HUD on you start in the corner layout, and the game hides its hint notices while it
   is on.
 - **Arcs on or off.** The health and ammo arcs round the crosshair can be switched off: rename the folder
@@ -28,6 +28,7 @@
 - The trade-up and Mann Co. trade forms use VHS text.
 - About two dozen leftover stock fonts are replaced: coach and spectator labels, spectator key hints, the map info
   and message-of-the-day buttons, the vote box title, map vote results, the friends list and others.
+- Notices and cards that used to float with no frame now have the HUD's border and shadow.
 
 ### Fixed
 - Painted and festivized weapons are no longer cut off or smeared on item cards at high resolutions.
@@ -36,6 +37,7 @@
 - The NEW flag on backpack pages and items is readable.
 - Meter labels and counters no longer rest on the bar.
 - With the game's minimal HUD on, meters and the killstreak counter are no longer pushed out of place.
+- The class TV no longer shows a see-through strip on its left and bottom edges.
 
 ### Installing over an earlier version
 Replace both folders, `neontape` and `neontape_extras`. If you use the Casual Preloader, give it the new

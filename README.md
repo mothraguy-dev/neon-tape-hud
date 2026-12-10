@@ -14,6 +14,7 @@ This is a fan project. It is not affiliated with or endorsed by Valve, Dennaton 
 - **Menus:** an animated main menu, class and team select, the loadout screens, backpack, crafting, catalog, store,
   ConTracker, stats, options and the stock dialogs.
 - **Crosshairs:** one for each kind of weapon.
+- **Options:** health and ammo numbers at the crosshair or in the bottom corners, and the arcs on or off.
 - **Hit pop-ups:** new pictures for mini-crit, critical hit and double donk.
 - **Sound:** menu music, hit and kill sounds, Medi Gun music, class-select notes and domination stings, taken from
   the Hotline Miami games.
@@ -43,6 +44,15 @@ The download has two folders:
 be plain files on disk: packed, they stop loading and the HUD's text falls back to a plain font. Only
 `neontape_extras` goes in the preloader. The HUD works without the extras; you just get the game's own crosshairs,
 pop-ups and sounds.
+
+## Options
+
+- **Counters in the centre or the corners.** HUD OPTIONS, at the bottom left of the main menu, opens a small menu.
+  CENTER keeps the health and ammo numbers at the crosshair; CORNER moves them to the bottom corners of the screen. A
+  tick box beside each shows which is on. This is the game's own minimal-HUD setting (`cl_hud_minmode`), so with
+  CORNER on the game also stops showing its on-screen hint notices.
+- **Arcs off.** To hide the health and ammo arcs round the crosshair, rename the folder `neontape/options/_arcs_off`
+  to `arcs_off` and restart the game. Rename it back to bring them back.
 
 ## Screenshots
 
