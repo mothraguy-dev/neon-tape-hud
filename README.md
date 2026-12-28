@@ -53,9 +53,15 @@ way round that.
    - your screen is not 16:9 (for example 1280x960, 1920x1200 or 3440x1440)
    - your screen is 2000 lines tall or more (for example 3840x2160)
    - your game is not in English or another Western European language
+   - you have the Casual Preloader and want every word in two colours (see below)
 
-   It installs the sizes for your resolution and the two-colour lettering for your language. Run it again if you change
-   either, or update the HUD.
+   It installs the sizes for your resolution and the lettering for your language. Run it again if you change either, or
+   update the HUD. It asks if you have the Casual Preloader: if you are not sure, press N.
+
+**The lettering on Casual servers.** Two-colour letters are pictures to the game, and Valve's Casual servers block a
+HUD's own pictures, so they turned purple and black there. The HUD now starts out with letters built from normal fonts,
+which are not blocked. Most fixed words look the same; words that TF2 itself writes, hides or moves (the clock, names, the kill feed,
+buttons) are in one colour. With the preloader installed, press Y in `Fit to screen.bat` to get the picture letters.
 
 **Do not put the `neontape` folder through the Casual Preloader, and do not pack it into a VPK.** Its fonts have to
 be plain files on disk: packed, they stop loading and the HUD's text falls back to a plain font. Only

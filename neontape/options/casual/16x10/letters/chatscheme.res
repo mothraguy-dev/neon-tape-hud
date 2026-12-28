@@ -1,0 +1,668 @@
+#base "language.res"
+"Scheme"
+{
+	"Fonts"
+	{
+		"ChatFont"
+		{
+			"1"
+			{
+				"yres"	"480 599"
+				"bitmap"	"0"
+				"name"	"Neon VHS"
+				"tall"	"12"
+				"weight"	"0"
+				"antialias"	"0"
+				"dropshadow"	"1"
+			}
+			"2"
+			{
+				"yres"	"600 767"
+				"bitmap"	"0"
+				"name"	"Neon VHS"
+				"tall"	"12"
+				"weight"	"0"
+				"antialias"	"0"
+				"dropshadow"	"1"
+			}
+			"3"
+			{
+				"yres"	"768 1023"
+				"bitmap"	"0"
+				"name"	"Neon VHS"
+				"tall"	"15"
+				"weight"	"0"
+				"antialias"	"0"
+				"dropshadow"	"1"
+			}
+			"4"
+			{
+				"yres"	"1024 1199"
+				"bitmap"	"0"
+				"name"	"Neon VHS"
+				"tall"	"19"
+				"weight"	"0"
+				"antialias"	"0"
+				"dropshadow"	"1"
+			}
+			"5"
+			{
+				"yres"	"1200 1599"
+				"bitmap"	"0"
+				"name"	"Neon VHS"
+				"tall"	"25"
+				"weight"	"0"
+				"antialias"	"0"
+				"dropshadow"	"1"
+			}
+			"6"
+			{
+				"yres"	"1600 1999"
+				"bitmap"	"0"
+				"name"	"Neon VHS"
+				"tall"	"31"
+				"weight"	"0"
+				"antialias"	"0"
+				"dropshadow"	"1"
+			}
+			"7"
+			{
+				"yres"	"2000 10000"
+				"bitmap"	"0"
+				"name"	"Neon VHS"
+				"tall"	"37"
+				"weight"	"0"
+				"antialias"	"0"
+				"dropshadow"	"1"
+			}
+		}
+	}
+	"CustomFontFiles"
+	{
+		"neonvhsleft"
+		{
+			"font"	"resource/fonts/neonvhs_left.ttf"
+			"name"	"Neon VHS Left"
+			"russian"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"ukrainian"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"bulgarian"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"greek"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"polish"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"czech"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"hungarian"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"turkish"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"romanian"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"thai"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"korean"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"koreana"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"japanese"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"schinese"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"tchinese"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+		}
+		"neonvhsright"
+		{
+			"font"	"resource/fonts/neonvhs_right.ttf"
+			"name"	"Neon VHS Right"
+			"russian"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"ukrainian"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"bulgarian"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"greek"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"polish"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"czech"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"hungarian"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"turkish"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"romanian"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"thai"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"korean"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"koreana"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"japanese"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"schinese"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"tchinese"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+		}
+		"neonvhsink"
+		{
+			"font"	"resource/fonts/neonvhs_ink.ttf"
+			"name"	"Neon VHS Ink"
+			"russian"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"ukrainian"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"bulgarian"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"greek"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"polish"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"czech"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"hungarian"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"turkish"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"romanian"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"thai"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"korean"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"koreana"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"japanese"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"schinese"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"tchinese"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+		}
+		"neonretroleft"
+		{
+			"font"	"resource/fonts/neonretro_left.ttf"
+			"name"	"Neon Retro Left"
+			"russian"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"ukrainian"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"bulgarian"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"greek"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"polish"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"czech"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"hungarian"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"turkish"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"romanian"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"thai"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"korean"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"koreana"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"japanese"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"schinese"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"tchinese"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+		}
+		"neonretroright"
+		{
+			"font"	"resource/fonts/neonretro_right.ttf"
+			"name"	"Neon Retro Right"
+			"russian"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"ukrainian"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"bulgarian"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"greek"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"polish"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"czech"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"hungarian"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"turkish"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"romanian"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"thai"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"korean"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"koreana"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"japanese"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"schinese"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"tchinese"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+		}
+		"neonretroink"
+		{
+			"font"	"resource/fonts/neonretro_ink.ttf"
+			"name"	"Neon Retro Ink"
+			"russian"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"ukrainian"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"bulgarian"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"greek"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"polish"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"czech"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"hungarian"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"turkish"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"romanian"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"thai"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"korean"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"koreana"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"japanese"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"schinese"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"tchinese"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+		}
+		"neonleanleft"
+		{
+			"font"	"resource/fonts/neonlean_left.ttf"
+			"name"	"Neon Lean Left"
+			"russian"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"ukrainian"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"bulgarian"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"greek"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"polish"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"czech"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"hungarian"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"turkish"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"romanian"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"thai"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"korean"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"koreana"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"japanese"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"schinese"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"tchinese"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+		}
+		"neonleanright"
+		{
+			"font"	"resource/fonts/neonlean_right.ttf"
+			"name"	"Neon Lean Right"
+			"russian"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"ukrainian"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"bulgarian"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"greek"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"polish"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"czech"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"hungarian"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"turkish"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"romanian"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"thai"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"korean"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"koreana"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"japanese"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"schinese"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"tchinese"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+		}
+		"neonleanink"
+		{
+			"font"	"resource/fonts/neonlean_ink.ttf"
+			"name"	"Neon Lean Ink"
+			"russian"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"ukrainian"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"bulgarian"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"greek"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"polish"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"czech"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"hungarian"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"turkish"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"romanian"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"thai"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"korean"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"koreana"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"japanese"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"schinese"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+			"tchinese"
+			{
+				"range"	"0x0000 0xFFFF"
+			}
+		}
+	}
+}

@@ -1,5 +1,5 @@
 #base "../../options/fit/ui/votehud.res"
-#base "../../options/sizes/16x9/ui/votehud.res"
+#base "../../options/start/ui/votehud.res"
 "Resource/UI/VoteHud.res"
 {
 }

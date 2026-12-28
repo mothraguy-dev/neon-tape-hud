@@ -6,7 +6,14 @@ double-click "Fit to screen.bat" once and restart the game: it reads the resolut
 made for it (4:3, 16:10, 16:9, 21:9, 32:9). Everything on screen in a match then takes the same share of the screen on
 each of them. On 32:9 only the kill feed does: the rest has the 21:9 sizes, because the screen is no taller.
 Run it again if you change resolution or update the HUD. By hand: copy what is in the folder for your screen, in
-"sizes", to a new folder named fit. Delete fit to go back to the 16:9 sizes.
+"casual", to a new folder named fit. Delete fit to go back to the 16:9 sizes.
+
+LETTERS ON CASUAL SERVERS
+Valve's Casual servers block a HUD's own pictures, and letters in two colours are pictures to the game: they turn purple
+and black there. So the HUD starts out with letters that work everywhere, built from normal fonts. They look the same, but words
+that the game itself writes, hides or moves (the clock, names, the kill feed, buttons) are in one colour.
+The Casual Preloader, a separate download, lifts that block. If you have it, run "Fit to screen.bat" and press Y when it asks:
+you get the picture letters, with every word in two colours. Run it again and press N to go back.
 
 OTHER ALPHABETS
 The HUD starts out with the letters of Western Europe. If your game is in Russian, Ukrainian, Bulgarian,

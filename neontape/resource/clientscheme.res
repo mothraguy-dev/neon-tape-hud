@@ -1,5 +1,5 @@
 #base "../options/fit/scheme.res"
-#base "../options/sizes/16x9/scheme.res"
+#base "../options/start/scheme.res"
 #base "scheme/client_fonts.res"
 #base "scheme/neontape.res"
 #base "scheme/clientscheme_default.res"

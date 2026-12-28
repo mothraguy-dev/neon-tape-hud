@@ -1,5 +1,5 @@
 #base "../options/fit/chatscheme.res"
-#base "../options/sizes/16x9/chatscheme.res"
+#base "../options/start/chatscheme.res"
 "Scheme"
 {
 	"Colors"

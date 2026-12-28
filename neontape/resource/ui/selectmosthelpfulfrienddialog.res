@@ -1,5 +1,5 @@
 #base "../../options/fit/ui/selectmosthelpfulfrienddialog.res"
-#base "../../options/sizes/16x9/ui/selectmosthelpfulfrienddialog.res"
+#base "../../options/start/ui/selectmosthelpfulfrienddialog.res"
 "Resource/UI/SelectPlayerDialog.res"
 {
 }

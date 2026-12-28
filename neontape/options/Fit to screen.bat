@@ -1,7 +1,9 @@
 @echo off
 rem Neon Tape: picks the HUD sizes made for your screen's shape.
 rem It reads the resolution and language TF2 saved, then copies one folder from "sizes" to "fit". For a game in Russian,
-rem Thai, Chinese and so on it also puts that language's lettering there and its words in "resource". It changes nothing else.
+rem Thai, Chinese and so on it also puts that language's lettering there and its words in "resource". It asks which lettering
+rem to use: Valve's Casual servers block the picture letters unless the Casual Preloader is installed. It changes nothing else.
+rem By hand: "Fit to screen.bat" WIDTH HEIGHT LANGUAGE pictures ("" for the language TF2 has, no "pictures" for the letters Casual allows).
 setlocal
 cd /d "%~dp0"
 set W=0
@@ -19,11 +21,23 @@ if %R% LSS 200 set SHAPE=16x9
 if %R% LSS 170 set SHAPE=16x10
 if %R% LSS 150 set SHAPE=4x3
 if not exist "sizes\%SHAPE%\scheme.res" goto missing
+if not exist "casual\%SHAPE%\scheme.res" goto missing
+set SET=casual
+if /i "%~4"=="pictures" set SET=sizes
+if not "%~2"=="" goto chosen
+echo Is the Casual Preloader installed? It is a separate download, not a part of this HUD.
+echo   Y  the letters as pictures, all in two colours. Without the preloader they turn purple and black on Casual servers.
+echo   N  letters that work everywhere. Some words are in one colour. If you are not sure, press N.
+%SystemRoot%\System32\choice.exe /c YN /n /m "Y or N? "
+if %ERRORLEVEL%==1 set SET=sizes
+:chosen
 if exist fit rmdir /s /q fit
 for %%a in (russian ukrainian bulgarian greek polish czech hungarian turkish romanian thai korean koreana japanese schinese tchinese) do if exist "..\resource\closecaption_%%a.txt" del /q "..\resource\closecaption_%%a.txt"
-call :put "sizes\%SHAPE%" || goto failed
-if %H% GEQ 2000 if exist "sizes\%SHAPE%\2000" call :put "sizes\%SHAPE%\2000" || goto failed
-if %H% GTR 2190 call :put "sizes\%SHAPE%\2190" || goto failed
+rem (the menus of the picture letters are in the 16:9 folder; those of the others are in "start", which is always read)
+if %SET%==sizes call :put "sizes\16x9" || goto failed
+call :put "%SET%\%SHAPE%" || goto failed
+if %H% GEQ 2000 if exist "%SET%\%SHAPE%\2000" call :put "%SET%\%SHAPE%\2000" || goto failed
+if %H% GTR 2190 call :put "%SET%\%SHAPE%\2190" || goto failed
 rem A language of other letters than Western Europe's has lettering, layouts and words of its own. It is the setting the game's own font loader reads.
 set LETTERS=
 for /f "tokens=3" %%a in ('%SystemRoot%\System32\reg.exe query "HKCU\Software\Valve\Source" /v Language 2^>nul ^| %SystemRoot%\System32\find.exe "REG_SZ"') do set LETTERS=%%a
@@ -31,17 +45,25 @@ if not "%~3"=="" set LETTERS=%~3
 set FOUND=
 for %%a in (russian ukrainian bulgarian greek polish czech hungarian turkish romanian thai korean koreana japanese schinese tchinese) do if /i "%%a"=="%LETTERS%" set FOUND=1
 if not defined FOUND goto clean
-call :put "sizes\%SHAPE%\letters" || goto failed
-call :put "sizes\letters" || goto failed
-if %H% GEQ 2000 if exist "sizes\%SHAPE%\letters\2000" call :put "sizes\%SHAPE%\letters\2000" || goto failed
-if %H% GTR 2190 if exist "sizes\%SHAPE%\letters\2190" call :put "sizes\%SHAPE%\letters\2190" || goto failed
+call :put "%SET%\%SHAPE%\letters" || goto failed
+if exist "%SET%\letters" call :put "%SET%\letters" || goto failed
+if %H% GEQ 2000 if exist "%SET%\%SHAPE%\letters\2000" call :put "%SET%\%SHAPE%\letters\2000" || goto failed
+if %H% GTR 2190 if exist "%SET%\%SHAPE%\letters\2190" call :put "%SET%\%SHAPE%\letters\2190" || goto failed
 call :put "languages\%LETTERS%\fit" || goto failed
-%SystemRoot%\System32\xcopy.exe "languages\%LETTERS%\text" ..\resource /i /y /q >nul || goto failed
+rem (its respelled words are for its picture letters)
+if %SET%==sizes %SystemRoot%\System32\xcopy.exe "languages\%LETTERS%\text" ..\resource /i /y /q >nul || goto failed
 :clean
 if exist fit\letters rmdir /s /q fit\letters
 if exist fit\2000 rmdir /s /q fit\2000
 if exist fit\2190 rmdir /s /q fit\2190
+rem "start" is read under "fit". Its extra labels, one for each colour, would show beside the picture letters.
+if %SET%==casual if not exist start if exist _start ren _start start || goto failed
+if %SET%==casual goto done
+if exist start if exist _start rmdir /s /q _start
+if exist start ren start _start || goto failed
+:done
 echo Your TF2 runs at %W% x %H%: the HUD is set for %SHAPE:x=:%.
+if %SET%==sizes echo Its letters are pictures: they need the Casual Preloader on Casual servers.
 if defined FOUND echo Its language is %LETTERS%: the HUD uses the lettering made for it.
 echo Restart TF2 to see it. Run this again if you change resolution or update the HUD.
 goto end
@@ -52,7 +74,7 @@ exit /b %ERRORLEVEL%
 echo TF2 has not saved a resolution on this PC yet. Start the game once, then run this again.
 goto end
 :missing
-echo The "sizes" folder is missing. Put the HUD's options folder back as it was downloaded.
+echo The "sizes" or "casual" folder is missing. Put the HUD's options folder back as it was downloaded.
 goto end
 :failed
 echo Could not write to the options folder. Close TF2 and try again.
