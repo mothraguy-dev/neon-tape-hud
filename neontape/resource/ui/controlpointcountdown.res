@@ -1,23 +1,5 @@
+#base "../../options/fit/ui/controlpointcountdown.res"
+#base "../../options/sizes/16x9/ui/controlpointcountdown.res"
 "Resource/UI/ControlPointCountdown.res"
 {
-	"CapCountdownLabel"
-	{
-		"ControlName"	"CExLabel"
-		"fieldName"	"CapCountdownLabel"
-		"xpos"	"0"
-		"ypos"	"0"
-		"zpos"	"1"
-		"autoResize"	"0"
-		"pinCorner"	"0"
-		"visible"	"1"
-		"enabled"	"1"
-		"wrap"	"0"
-		"labelText"	"%capturetime%"
-		"bgcolor"	"235 226 202 255"
-		"font"	"NeonVHSY"
-		"fgcolor"	"255 255 255 255"
-		"wide"	"17.1"
-		"tall"	"17.1"
-		"textAlignment"	"center"
-	}
 }

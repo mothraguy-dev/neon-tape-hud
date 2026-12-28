@@ -1,19 +1,5 @@
-#base "base_notification.res"
-
+#base "../../../options/fit/ui/notifications/notify_rd_robot_attacked_red.res"
+#base "../../../options/sizes/16x9/ui/notifications/notify_rd_robot_attacked_red.res"
 "Resource/UI/notifications/notify_your_flag_taken_red.res"
-{	
-	"Notification_Background"
-	{
-		"image"			"replay/thumbnails/neontape/talk_bar_red"
-	}
-	
-	"Notification_Icon"	
-	{
-		"icon"			"neon_phone"
-	}
-	
-	"Notification_Label"
-	{	
-		"labelText"		"#TF_RD_RobotsUnderAttack"
-	}
+{
 }

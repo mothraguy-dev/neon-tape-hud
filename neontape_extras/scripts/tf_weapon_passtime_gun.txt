@@ -14,8 +14,8 @@
 	"secondary_ammo" "None"
 	"bucket" "0"
 	"bucket_position" "1"
-	"viewmodel" "models"
-	"playermodel" "models"
+	"viewmodel" "models/passtime/ball/passtime_ball.mdl"
+	"playermodel" "models/passtime/ball/passtime_ball.mdl"
 	"anim_prefix" "ball"
 	"SoundData"
 	{

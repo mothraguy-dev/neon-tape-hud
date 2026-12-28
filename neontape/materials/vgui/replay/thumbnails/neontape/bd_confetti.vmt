@@ -1,0 +1,15 @@
+"UnlitGeneric"
+{
+	"$basetexture" "vgui/replay/thumbnails/neontape/bd_confetti"
+	"$vertexcolor" 1
+	"$translucent" 1
+	"$vertexalpha" 1
+	"$no_fullbright" 1
+	"$ignorez" 1
+	"$basetexturetransform" "center .5 .5 scale 1 1 rotate 0 translate 0 0"
+	"Proxies"
+	{
+		"AnimatedTexture" { "animatedtexturevar" "$basetexture" "animatedtextureframenumvar" "$frame" "animatedtextureframerate" "12" }
+		"TextureScroll" { "texturescrollvar" "$basetexturetransform" "texturescrollrate" "0.036603" "texturescrollangle" "270" "texturescale" "1" }
+	}
+}

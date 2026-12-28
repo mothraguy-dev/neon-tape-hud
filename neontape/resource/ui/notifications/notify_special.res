@@ -1,14 +1,5 @@
-#base "base_notification.res"
-
+#base "../../../options/fit/ui/notifications/notify_special.res"
+#base "../../../options/sizes/16x9/ui/notifications/notify_special.res"
 "Resource/UI/notifications/notify_special.res"
-{	
-	"Notification_Icon"	
-	{
-		"icon"			"neon_phone"
-	}
-	
-	"Notification_Label"
-	{	
-		"labelText"		"You are on fire"
-	}
+{
 }

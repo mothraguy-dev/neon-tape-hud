@@ -6,13 +6,11 @@
 	"$vertexalpha" 1
 	"$no_fullbright" 1
 	"$ignorez" 1
+	"$loop" "0.0"
 	"Proxies"
 	{
-		"AnimatedTexture"
-		{
-			"animatedtexturevar" "$basetexture"
-			"animatedtextureframenumvar" "$frame"
-			"animatedtextureframerate" "24"
-		}
+		"LinearRamp" { "rate" "24" "initialValue" "-27" "resultVar" "$loop" }
+		"WrapMinMax" { "srcVar1" "$loop" "minVal" "0" "maxVal" "48" "resultVar" "$loop" }
+		"Clamp" { "srcVar1" "$loop" "min" "0" "max" "42" "resultVar" "$frame" }
 	}
 }

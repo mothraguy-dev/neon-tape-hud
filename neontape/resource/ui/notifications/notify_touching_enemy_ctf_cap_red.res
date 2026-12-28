@@ -1,19 +1,5 @@
-#base "base_notification.res"
-
+#base "../../../options/fit/ui/notifications/notify_touching_enemy_ctf_cap_red.res"
+#base "../../../options/sizes/16x9/ui/notifications/notify_touching_enemy_ctf_cap_red.res"
 "Resource/UI/notifications/notify_touching_enemy_ctf_cap_red.res"
-{	
-	"Notification_Background"
-	{
-		"image"			"replay/thumbnails/neontape/talk_bar_red"
-	}
-	
-	"Notification_Icon"	
-	{
-		"icon"			"neon_phone"
-	}
-	
-	"Notification_Label"
-	{	
-		"labelText"		"#TF_CTF_Wrong_Goal"
-	}
+{
 }

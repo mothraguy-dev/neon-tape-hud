@@ -1,9 +1,11 @@
+#base "../options/fit/scheme.res"
+#base "../options/sizes/16x9/scheme.res"
+#base "scheme/client_fonts.res"
 #base "scheme/neontape.res"
 #base "scheme/clientscheme_default.res"
-
-Scheme
+"Scheme"
 {
-	BaseSettings
+	"BaseSettings"
 	{
 		"Econ.Button.BgColor"	"117 107 94 255"
 		"ReplayBrowser.Search.BgColor"	"117 107 94 255"
@@ -54,7 +56,7 @@ Scheme
 		"Button.SelectedTextColor"	"255 255 255 255"
 		"Button.SelectedBgColor"	"0 0 0 0"
 	}
-	Colors
+	"Colors"
 	{
 		"ProgressOffWhite"	"255 255 255 255"
 		"LowHealthRed"	"255 43 94 255"
@@ -62,9 +64,9 @@ Scheme
 		"HudTimerProgressInActive"	"10 14 90 255"
 		"HudTimerProgressWarning"	"255 43 94 255"
 	}
-	Borders
+	"Borders"
 	{
-		QuestStatusBorder
+		"QuestStatusBorder"
 		{
 			"bordertype"	"scalable_image"
 			"backgroundtype"	"2"
@@ -74,7 +76,7 @@ Scheme
 			"draw_corner_width"	"5"
 			"draw_corner_height"	"5"
 		}
-		NeonTape1
+		"NeonTape1"
 		{
 			"bordertype"	"scalable_image"
 			"backgroundtype"	"2"
@@ -84,7 +86,7 @@ Scheme
 			"draw_corner_width"	"0"
 			"draw_corner_height"	"0"
 		}
-		NeonTape1Open
+		"NeonTape1Open"
 		{
 			"bordertype"	"scalable_image"
 			"backgroundtype"	"2"
@@ -94,7 +96,7 @@ Scheme
 			"draw_corner_width"	"0"
 			"draw_corner_height"	"0"
 		}
-		NeonTape2
+		"NeonTape2"
 		{
 			"bordertype"	"scalable_image"
 			"backgroundtype"	"2"
@@ -104,7 +106,7 @@ Scheme
 			"draw_corner_width"	"0"
 			"draw_corner_height"	"0"
 		}
-		NeonTape2Open
+		"NeonTape2Open"
 		{
 			"bordertype"	"scalable_image"
 			"backgroundtype"	"2"
@@ -114,7 +116,7 @@ Scheme
 			"draw_corner_width"	"0"
 			"draw_corner_height"	"0"
 		}
-		NeonTape3
+		"NeonTape3"
 		{
 			"bordertype"	"scalable_image"
 			"backgroundtype"	"2"
@@ -124,7 +126,7 @@ Scheme
 			"draw_corner_width"	"0"
 			"draw_corner_height"	"0"
 		}
-		NeonTape3Open
+		"NeonTape3Open"
 		{
 			"bordertype"	"scalable_image"
 			"backgroundtype"	"2"
@@ -134,7 +136,7 @@ Scheme
 			"draw_corner_width"	"0"
 			"draw_corner_height"	"0"
 		}
-		NeonTape4
+		"NeonTape4"
 		{
 			"bordertype"	"scalable_image"
 			"backgroundtype"	"2"
@@ -144,7 +146,7 @@ Scheme
 			"draw_corner_width"	"0"
 			"draw_corner_height"	"0"
 		}
-		NeonTape4Open
+		"NeonTape4Open"
 		{
 			"bordertype"	"scalable_image"
 			"backgroundtype"	"2"
@@ -154,7 +156,7 @@ Scheme
 			"draw_corner_width"	"0"
 			"draw_corner_height"	"0"
 		}
-		NeonStreakSplash
+		"NeonStreakSplash"
 		{
 			"bordertype"	"scalable_image"
 			"backgroundtype"	"0"
@@ -164,7 +166,7 @@ Scheme
 			"draw_corner_width"	"64"
 			"draw_corner_height"	"0"
 		}
-		NeonDeck
+		"NeonDeck"
 		{
 			"bordertype"	"scalable_image"
 			"backgroundtype"	"2"
@@ -174,7 +176,7 @@ Scheme
 			"draw_corner_width"	"5"
 			"draw_corner_height"	"5"
 		}
-		TFFatLineBorder
+		"TFFatLineBorder"
 		{
 			"bordertype"	"scalable_image"
 			"backgroundtype"	"2"
@@ -184,7 +186,7 @@ Scheme
 			"draw_corner_width"	"5"
 			"draw_corner_height"	"5"
 		}
-		NotificationDefault
+		"NotificationDefault"
 		{
 			"bordertype"	"scalable_image"
 			"backgroundtype"	"2"
@@ -194,7 +196,17 @@ Scheme
 			"draw_corner_width"	"5"
 			"draw_corner_height"	"5"
 		}
-		LoadoutItemPopupBorder
+		"LoadoutItemPopupBorder"
+		{
+			"bordertype"	"scalable_image"
+			"backgroundtype"	"2"
+			"image"	"replay/thumbnails/neontape/tip_drop"
+			"src_corner_height"	"16"
+			"src_corner_width"	"16"
+			"draw_corner_width"	"5"
+			"draw_corner_height"	"5"
+		}
+		"GrayDialogBorder"
 		{
 			"bordertype"	"scalable_image"
 			"backgroundtype"	"2"
@@ -204,7 +216,7 @@ Scheme
 			"draw_corner_width"	"5"
 			"draw_corner_height"	"5"
 		}
-		GrayDialogBorder
+		"NeonTipBorder"
 		{
 			"bordertype"	"scalable_image"
 			"backgroundtype"	"2"
@@ -214,17 +226,7 @@ Scheme
 			"draw_corner_width"	"5"
 			"draw_corner_height"	"5"
 		}
-		NeonTipBorder
-		{
-			"bordertype"	"scalable_image"
-			"backgroundtype"	"2"
-			"image"	"replay/thumbnails/neontape/tip_box"
-			"src_corner_height"	"16"
-			"src_corner_width"	"16"
-			"draw_corner_width"	"5"
-			"draw_corner_height"	"5"
-		}
-		NeonPageBorder
+		"NeonPageBorder"
 		{
 			"bordertype"	"scalable_image"
 			"backgroundtype"	"2"
@@ -234,7 +236,47 @@ Scheme
 			"draw_corner_width"	"5"
 			"draw_corner_height"	"5"
 		}
-		NeonCardBlu
+		"ReplayDefaultBorder"
+		{
+			"bordertype"	"scalable_image"
+			"backgroundtype"	"2"
+			"image"	"replay/thumbnails/neontape/thumb_box"
+			"src_corner_height"	"16"
+			"src_corner_width"	"16"
+			"draw_corner_width"	"5"
+			"draw_corner_height"	"5"
+		}
+		"ReplayHighlightBorder"
+		{
+			"bordertype"	"scalable_image"
+			"backgroundtype"	"2"
+			"image"	"replay/thumbnails/neontape/thumb_box_on"
+			"src_corner_height"	"16"
+			"src_corner_width"	"16"
+			"draw_corner_width"	"5"
+			"draw_corner_height"	"5"
+		}
+		"ReplayBalloonBorder"
+		{
+			"bordertype"	"scalable_image"
+			"backgroundtype"	"2"
+			"image"	"replay/thumbnails/neontape/tip_box"
+			"src_corner_height"	"16"
+			"src_corner_width"	"16"
+			"draw_corner_width"	"5"
+			"draw_corner_height"	"5"
+		}
+		"SteamWorkshopBorder"
+		{
+			"bordertype"	"scalable_image"
+			"backgroundtype"	"2"
+			"image"	"replay/thumbnails/neontape/line_box"
+			"src_corner_height"	"16"
+			"src_corner_width"	"16"
+			"draw_corner_width"	"5"
+			"draw_corner_height"	"5"
+		}
+		"NeonCardBlu"
 		{
 			"bordertype"	"scalable_image"
 			"backgroundtype"	"2"
@@ -244,7 +286,7 @@ Scheme
 			"draw_corner_width"	"1"
 			"draw_corner_height"	"1"
 		}
-		NeonCardRed
+		"NeonCardRed"
 		{
 			"bordertype"	"scalable_image"
 			"backgroundtype"	"2"
@@ -254,7 +296,7 @@ Scheme
 			"draw_corner_width"	"1"
 			"draw_corner_height"	"1"
 		}
-		NeonBoardBlu
+		"NeonBoardBlu"
 		{
 			"bordertype"	"scalable_image"
 			"backgroundtype"	"2"
@@ -264,7 +306,7 @@ Scheme
 			"draw_corner_width"	"1"
 			"draw_corner_height"	"1"
 		}
-		NeonBoardRed
+		"NeonBoardRed"
 		{
 			"bordertype"	"scalable_image"
 			"backgroundtype"	"2"
@@ -274,292 +316,105 @@ Scheme
 			"draw_corner_width"	"1"
 			"draw_corner_height"	"1"
 		}
-	}
-	Fonts
-	{
-		"NeonFirst"
+		"NeonClass_random"
 		{
-			"1"
-			{
-				"name"	"Retro Computer"
-				"tall"	"9"
-				"weight"	"400"
-				"antialias"	"0"
-			}
+			"bordertype"	"scalable_image"
+			"backgroundtype"	"2"
+			"image"	"replay/thumbnails/neontape/class_band_random"
+			"src_corner_height"	"2"
+			"src_corner_width"	"2"
+			"draw_corner_width"	"1"
+			"draw_corner_height"	"1"
 		}
-		"HudFontMediumSecondary"
+		"NeonClass_scout"
 		{
-			"1"
-			{
-				"name"	"Retro Computer"
-				"tall"	"15"
-				"weight"	"400"
-				"antialias"	"0"
-			}
+			"bordertype"	"scalable_image"
+			"backgroundtype"	"2"
+			"image"	"replay/thumbnails/neontape/class_band_scout"
+			"src_corner_height"	"2"
+			"src_corner_width"	"2"
+			"draw_corner_width"	"1"
+			"draw_corner_height"	"1"
 		}
-		"QuestMap_Small"
+		"NeonClass_soldier"
 		{
-			"1"
-			{
-				"name"	"Retro Computer"
-				"tall"	"9"
-				"weight"	"400"
-				"antialias"	"0"
-			}
+			"bordertype"	"scalable_image"
+			"backgroundtype"	"2"
+			"image"	"replay/thumbnails/neontape/class_band_soldier"
+			"src_corner_height"	"2"
+			"src_corner_width"	"2"
+			"draw_corner_width"	"1"
+			"draw_corner_height"	"1"
 		}
-		"QuestMap_Medium"
+		"NeonClass_pyro"
 		{
-			"1"
-			{
-				"name"	"Retro Computer"
-				"tall"	"12"
-				"weight"	"400"
-				"antialias"	"0"
-			}
+			"bordertype"	"scalable_image"
+			"backgroundtype"	"2"
+			"image"	"replay/thumbnails/neontape/class_band_pyro"
+			"src_corner_height"	"2"
+			"src_corner_width"	"2"
+			"draw_corner_width"	"1"
+			"draw_corner_height"	"1"
 		}
-		"QuestMap_Large"
+		"NeonClass_demo"
 		{
-			"1"
-			{
-				"name"	"Retro Computer"
-				"tall"	"13"
-				"weight"	"400"
-				"antialias"	"0"
-			}
+			"bordertype"	"scalable_image"
+			"backgroundtype"	"2"
+			"image"	"replay/thumbnails/neontape/class_band_demo"
+			"src_corner_height"	"2"
+			"src_corner_width"	"2"
+			"draw_corner_width"	"1"
+			"draw_corner_height"	"1"
 		}
-		"QuestMap_Huge"
+		"NeonClass_heavy"
 		{
-			"1"
-			{
-				"name"	"Neon Tape"
-				"tall"	"26"
-				"weight"	"400"
-				"antialias"	"1"
-			}
+			"bordertype"	"scalable_image"
+			"backgroundtype"	"2"
+			"image"	"replay/thumbnails/neontape/class_band_heavy"
+			"src_corner_height"	"2"
+			"src_corner_width"	"2"
+			"draw_corner_width"	"1"
+			"draw_corner_height"	"1"
 		}
-		"QuestLargeText"
+		"NeonClass_engineer"
 		{
-			"1"
-			{
-				"name"	"Neon Tape"
-				"tall"	"18"
-				"weight"	"400"
-				"antialias"	"1"
-			}
+			"bordertype"	"scalable_image"
+			"backgroundtype"	"2"
+			"image"	"replay/thumbnails/neontape/class_band_engineer"
+			"src_corner_height"	"2"
+			"src_corner_width"	"2"
+			"draw_corner_width"	"1"
+			"draw_corner_height"	"1"
 		}
-		"QuestFlavorText"
+		"NeonClass_medic"
 		{
-			"1"
-			{
-				"name"	"Retro Computer"
-				"tall"	"8"
-				"weight"	"400"
-				"antialias"	"0"
-			}
+			"bordertype"	"scalable_image"
+			"backgroundtype"	"2"
+			"image"	"replay/thumbnails/neontape/class_band_medic"
+			"src_corner_height"	"2"
+			"src_corner_width"	"2"
+			"draw_corner_width"	"1"
+			"draw_corner_height"	"1"
 		}
-		"ItemFontAttribSmall"
+		"NeonClass_sniper"
 		{
-			"1"
-			{
-				"name"	"Retro Computer"
-				"tall"	"8"
-				"weight"	"400"
-				"antialias"	"0"
-			}
+			"bordertype"	"scalable_image"
+			"backgroundtype"	"2"
+			"image"	"replay/thumbnails/neontape/class_band_sniper"
+			"src_corner_height"	"2"
+			"src_corner_width"	"2"
+			"draw_corner_width"	"1"
+			"draw_corner_height"	"1"
 		}
-		"ItemFontAttribLarge"
+		"NeonClass_spy"
 		{
-			"1"
-			{
-				"name"	"Retro Computer"
-				"tall"	"8"
-				"weight"	"400"
-				"antialias"	"0"
-			}
+			"bordertype"	"scalable_image"
+			"backgroundtype"	"2"
+			"image"	"replay/thumbnails/neontape/class_band_spy"
+			"src_corner_height"	"2"
+			"src_corner_width"	"2"
+			"draw_corner_width"	"1"
+			"draw_corner_height"	"1"
 		}
-		"ItemFontAttribLarger"
-		{
-			"1"
-			{
-				"name"	"Retro Computer"
-				"tall"	"8"
-				"weight"	"400"
-				"antialias"	"0"
-			}
-		}
-		"ItemFontAttribSmallest"
-		{
-			"1"
-			{
-				"name"	"Retro Computer"
-				"tall"	"8"
-				"weight"	"400"
-				"antialias"	"0"
-			}
-		}
-		"ItemFontAttribSmallv2"
-		{
-			"1"
-			{
-				"name"	"Retro Computer"
-				"tall"	"8"
-				"weight"	"400"
-				"antialias"	"0"
-			}
-		}
-		"HudFontMediumSmallBold"
-		{
-			"1"
-			{
-				"bitmap"	"1"
-				"name"	"NeonStreak"
-				"scalex"	"0.7273"
-				"scaley"	"0.7273"
-			}
-		}
-		"HudFontSmallBold"
-		{
-			"1"
-			{
-				"name"	"Retro Computer"
-				"tall"	"12"
-				"weight"	"400"
-				"antialias"	"0"
-			}
-		}
-		"ChatFont"
-		{
-			"1"
-			{
-				"bitmap"	"1"
-				"name"	"NeonChat"
-				"scalex"	"1"
-				"scaley"	"1"
-				"yres"	"480 599"
-			}
-			"2"
-			{
-				"bitmap"	"1"
-				"name"	"NeonChat"
-				"scalex"	"1"
-				"scaley"	"1"
-				"yres"	"600 767"
-			}
-			"3"
-			{
-				"bitmap"	"1"
-				"name"	"NeonChat"
-				"scalex"	"1.25"
-				"scaley"	"1.25"
-				"yres"	"768 1023"
-			}
-			"4"
-			{
-				"bitmap"	"1"
-				"name"	"NeonChat"
-				"scalex"	"1.5"
-				"scaley"	"1.5"
-				"yres"	"1024 1199"
-			}
-			"5"
-			{
-				"bitmap"	"1"
-				"name"	"NeonChat"
-				"scalex"	"2"
-				"scaley"	"2"
-				"yres"	"1200 1599"
-			}
-			"6"
-			{
-				"bitmap"	"1"
-				"name"	"NeonChat"
-				"scalex"	"2.5"
-				"scaley"	"2.5"
-				"yres"	"1600 1999"
-			}
-			"7"
-			{
-				"bitmap"	"1"
-				"name"	"NeonChat"
-				"scalex"	"3"
-				"scaley"	"3"
-				"yres"	"2000 10000"
-			}
-		}
-		"HudFontSmallest"
-		{
-			"1"
-			{
-				"name"	"Retro Computer"
-				"tall"	"8"
-				"weight"	"400"
-				"antialias"	"0"
-			}
-		}
-		"HudFontSmallestBold"
-		{
-			"1"
-			{
-				"name"	"Retro Computer"
-				"tall"	"9"
-				"weight"	"400"
-				"antialias"	"0"
-			}
-		}
-		"ItemFontNameLarger"
-		{
-			"1"
-			{
-				"name"	"Neon Tape"
-				"tall"	"22"
-				"weight"	"400"
-				"antialias"	"1"
-			}
-		}
-		"ItemFontNameLarge"
-		{
-			"1"
-			{
-				"name"	"Retro Computer"
-				"tall"	"9"
-				"weight"	"400"
-				"antialias"	"0"
-			}
-		}
-		"ItemFontNameSmall"
-		{
-			"1"
-			{
-				"name"	"Retro Computer"
-				"tall"	"9"
-				"weight"	"400"
-				"antialias"	"0"
-			}
-		}
-		"ItemFontNameSmallest"
-		{
-			"1"
-			{
-				"bitmap"	"1"
-				"name"	"NeonChat"
-				"scalex"	"0.7273"
-				"scaley"	"0.7273"
-			}
-		}
-		"HudHintText"
-		{
-			"1"
-			{
-				"bitmap"	"1"
-				"name"	"NeonTalk"
-				"scalex"	"0.7273"
-				"scaley"	"0.7273"
-			}
-		}
-	}
-	BitmapFontFiles
-	{
-		"NeonStreak"	"materials/vgui/fonts/neonstreak.vbf"
-		"NeonChat"	"materials/vgui/fonts/neonchat.vbf"
 	}
 }

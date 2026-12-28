@@ -45,7 +45,6 @@
 			"model_tall"	"35"
 			"text_center"	"1"
 			"name_only"	"1"
-			"text_forcesize"	"3"
 			"noitem_use_fullpanel"	"1"
 			"inset_eq_x"	"2"
 			"inset_eq_y"	"2"
@@ -54,6 +53,7 @@
 				"use_item_rendertarget"	"0"
 				"allow_rot"	"0"
 			}
+			"text_forcesize"	"2"
 		}
 		"filter_xoffset"	"-290"
 		"filter_ypos"	"30"

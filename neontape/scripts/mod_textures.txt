@@ -267,7 +267,7 @@
 		}
 		"voice_self"
 		{
-			"file"		"voice/neon_talk"
+			"file"		"vgui/replay/thumbnails/neontape/neon_talk"
 			"x"		"0"
 			"y"		"0"
 			"width"		"256"
@@ -276,7 +276,7 @@
 
 		"voice_player"
 		{
-			"file"		"voice/neon_talk"
+			"file"		"vgui/replay/thumbnails/neontape/neon_talk"
 			"x"		"0"
 			"y"		"0"
 			"width"		"256"
@@ -2101,29 +2101,29 @@
 		
 		"ico_notify_sixty_seconds"
 		{
-			"file"		"hud/ico_time_60"
+			"file"		"vgui/replay/thumbnails/neontape/ico_time_60"
 			"x"		"0"
 			"y"		"0"
-			"width"	"64"
-			"height"	"64"
+			"width"	"256"
+			"height"	"256"
 		}
 		
 		"ico_notify_thirty_seconds"
 		{
-			"file"		"hud/ico_time_30"
+			"file"		"vgui/replay/thumbnails/neontape/ico_time_30"
 			"x"		"0"
 			"y"		"0"
-			"width"	"64"
-			"height"	"64"
+			"width"	"256"
+			"height"	"256"
 		}
 		
 		"ico_notify_ten_seconds"
 		{
-			"file"		"hud/ico_time_10"
+			"file"		"vgui/replay/thumbnails/neontape/ico_time_10"
 			"x"		"0"
 			"y"		"0"
-			"width"	"64"
-			"height"	"64"
+			"width"	"256"
+			"height"	"256"
 		}
 		
 		"ico_notify_team_switch"
@@ -2137,20 +2137,20 @@
 		
 		"ico_notify_flag_dropped"
 		{
-			"file"		"hud/objectives_flagpanel_ico_flag_dropped"
+			"file"		"vgui/replay/thumbnails/neontape/phone_ring"
 			"x"		"0"
 			"y"		"0"
-			"width"	"256"
-			"height"	"256"
+			"width"	"128"
+			"height"	"128"
 		}
 		
 		"ico_notify_flag_home"
 		{
-			"file"		"hud/objectives_flagpanel_ico_flag_home"
+			"file"		"vgui/replay/thumbnails/neontape/phone_ring"
 			"x"		"0"
 			"y"		"0"
-			"width"	"256"
-			"height"	"256"
+			"width"	"128"
+			"height"	"128"
 		}
 
 		"ico_notify_flag_home_alt"
@@ -2164,11 +2164,11 @@
 		
 		"ico_notify_flag_moving"
 		{
-			"file"		"hud/objectives_flagpanel_ico_flag_moving"
+			"file"		"vgui/replay/thumbnails/neontape/phone_ring"
 			"x"		"0"
 			"y"		"0"
-			"width"	"256"
-			"height"	"256"
+			"width"	"128"
+			"height"	"128"
 		}
 
 		"ico_notify_flag_moving_alt"
@@ -3842,6 +3842,86 @@
 			"y"	"0"
 			"width"	"64"
 			"height"	"64"
+		}
+		"neon_sentry1"
+		{
+			"file"	"vgui/replay/thumbnails/neontape/mon_sentry1"
+			"x"	"0"
+			"y"	"0"
+			"width"	"256"
+			"height"	"256"
+		}
+		"neon_sentry2"
+		{
+			"file"	"vgui/replay/thumbnails/neontape/mon_sentry2"
+			"x"	"0"
+			"y"	"0"
+			"width"	"256"
+			"height"	"256"
+		}
+		"neon_sentry3"
+		{
+			"file"	"vgui/replay/thumbnails/neontape/mon_sentry3"
+			"x"	"0"
+			"y"	"0"
+			"width"	"256"
+			"height"	"256"
+		}
+		"neon_sap_sentry"
+		{
+			"file"	"vgui/replay/thumbnails/neontape/mon_sap_sentry"
+			"x"	"0"
+			"y"	"0"
+			"width"	"256"
+			"height"	"256"
+		}
+		"neon_sap_dispenser"
+		{
+			"file"	"vgui/replay/thumbnails/neontape/mon_sap_dispenser"
+			"x"	"0"
+			"y"	"0"
+			"width"	"256"
+			"height"	"256"
+		}
+		"neon_sap_entrance"
+		{
+			"file"	"vgui/replay/thumbnails/neontape/mon_sap_entrance"
+			"x"	"0"
+			"y"	"0"
+			"width"	"256"
+			"height"	"256"
+		}
+		"neon_sap_exit"
+		{
+			"file"	"vgui/replay/thumbnails/neontape/mon_sap_exit"
+			"x"	"0"
+			"y"	"0"
+			"width"	"256"
+			"height"	"256"
+		}
+		"neon_mon_lv1"
+		{
+			"file"	"vgui/replay/thumbnails/neontape/mon_lv1"
+			"x"	"0"
+			"y"	"0"
+			"width"	"256"
+			"height"	"256"
+		}
+		"neon_mon_lv2"
+		{
+			"file"	"vgui/replay/thumbnails/neontape/mon_lv2"
+			"x"	"0"
+			"y"	"0"
+			"width"	"256"
+			"height"	"256"
+		}
+		"neon_mon_lv3"
+		{
+			"file"	"vgui/replay/thumbnails/neontape/mon_lv3"
+			"x"	"0"
+			"y"	"0"
+			"width"	"256"
+			"height"	"256"
 		}
 		"neon_phone"
 		{

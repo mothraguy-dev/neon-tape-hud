@@ -43,8 +43,6 @@
 			"wide"	"f5"
 			"tall"	"f5"
 			"visible"	"1"
-			"PaintBackgroundType"	"2"
-			"border"	"NoBorder"
 			"proportionaltoparent"	"1"
 			"pinCorner"	"2"
 			"DescLabel"
@@ -87,6 +85,41 @@
 					"image"	"..\vgui\maps\menu_thumb_pl_goldrush"
 					"proportionaltoparent"	"1"
 					"mouseinputenabled"	"0"
+					"drawcolor"	"190 208 255 255"
+				}
+				"NeonGlass"
+				{
+					"fieldName"	"NeonGlass"
+					"ControlName"	"ImagePanel"
+					"xpos"	"0"
+					"ypos"	"0"
+					"zpos"	"1"
+					"wide"	"f0"
+					"tall"	"f0"
+					"image"	"replay/thumbnails/neontape/map_glass"
+					"visible"	"1"
+					"enabled"	"1"
+					"mouseinputenabled"	"0"
+					"proportionaltoparent"	"1"
+					"scaleImage"	"1"
+				}
+				"NeonGlassLines"
+				{
+					"fieldName"	"NeonGlassLines"
+					"ControlName"	"ImagePanel"
+					"xpos"	"0"
+					"ypos"	"0"
+					"zpos"	"2"
+					"wide"	"f0"
+					"tall"	"f0"
+					"image"	"replay/thumbnails/neontape/menu_lines"
+					"visible"	"1"
+					"enabled"	"1"
+					"mouseinputenabled"	"0"
+					"proportionaltoparent"	"1"
+					"scaleImage"	"0"
+					"tileImage"	"1"
+					"alpha"	"110"
 				}
 			}
 			"NameLabel"
@@ -107,6 +140,9 @@
 				"proportionaltoparent"	"1"
 				"mouseinputenabled"	"0"
 			}
+			"border"	"NeonDeck"
+			"paintborder"	"1"
+			"PaintBackgroundType"	"2"
 		}
 	}
 }

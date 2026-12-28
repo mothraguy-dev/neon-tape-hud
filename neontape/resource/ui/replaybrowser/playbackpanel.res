@@ -1,0 +1,17 @@
+"Resource/UI/PlaybackPanel.res"
+{
+	"PlaybackPanel"
+	{
+		"ControlName"	"CPlaybackPanel"
+		"fieldName"	"PlaybackPanel"
+		"autoResize"	"0"
+		"pinCorner"	"0"
+		"visible"	"1"
+		"enabled"	"1"
+		"tabPosition"	"0"
+		"border"	"NoBorder"
+		"bgcolor_override"	"14 24 130 255"
+		"paintbackground"	"1"
+		"PaintBackgroundType"	"0"
+	}
+}

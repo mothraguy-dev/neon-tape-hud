@@ -1,0 +1,10 @@
+"UnlitGeneric"
+{
+	"$basetexture" "vgui/replay/thumbnails/neontape/su_load_16x10"
+	"$vertexcolor" 1
+	"$translucent" 1
+	"$vertexalpha" 1
+	"$no_fullbright" 1
+	"$ignorez" 1
+	"$basetexturetransform" "center 0 0 scale 0.5625 0.761719 rotate 0 translate 0 0"
+}

@@ -135,8 +135,8 @@
 		"border_selected"	"NoBorder"
 		"border_disabled"	"NoBorder"
 		"ypos"	"rs1-20"
-		"xpos"	"126"
-		"wide"	"140"
+		"xpos"	"118"
+		"wide"	"156"
 	}
 	"BootCampToolTipButtonHack"
 	{

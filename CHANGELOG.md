@@ -1,5 +1,55 @@
 # Changelog
 
+## 2.0
+
+### New
+- **Fits your screen.** `neontape/options/Fit to screen.bat` reads the resolution TF2 uses and installs the sizes made
+  for it: 4:3, 16:10, 16:9, 21:9 or 32:9. Everything in a match now takes the same share of the screen on every shape.
+- **More languages.** Our own two-colour lettering for Russian, Ukrainian, Bulgarian, Greek, Polish, Czech, Hungarian,
+  Romanian, Turkish, Thai, Korean, Japanese and Chinese. `Fit to screen.bat` installs the one for your game.
+- **Low health.** At half health blood bursts across the top and bottom of the screen, with a torn picture at the sides.
+  A BLOOD + GLITCH button in HUD OPTIONS turns it off.
+- **Full ÜberCharge card.**
+- **Holiday menus.** The main menu and the loading screens change for Smissmas, Halloween, the full moon, TF2's
+  birthday, Valentine's Day, summer and April Fools' Day.
+- **Seven sniper scopes** to choose from, in `neontape/options/scopes`. `preview.png` there shows them all.
+- **Blood hit marker** when you are hit, in place of the game's.
+- **Mann vs. Machine.** Scoreboard, upgrade station, robot icons, wave and victory screens, credits, tank and bomb
+  displays, and canteens.
+- **More modes.** Arena, PASS Time, Robot Destruction, Player Destruction, Mannpower and tournament screens.
+- **More pop-ups in the world:** HIT!, MISS!, BONK!, YIKES!, nemesis and duel signs, the achievement trophy, typing and
+  Medic call bubbles, and the Mann vs. Machine hit words.
+
+### Restyled
+- **Redrawn faces** for all nine classes, alive and dead, on the player tiles, scoreboard, class select and menus.
+- **Bigger objectives.** Control points are cassettes, and the payload runs down a street.
+- **Redrawn icons:** build menu, spells, medals, status icons, voice bubbles and ConTracker missions.
+- **ConTracker** contract areas each have their own tape cover.
+- **Building monitors.** Each building card has its own small screen, with moving static when nothing is built.
+- **Class select, map loading page, message page, death screen, map vote and match countdown** are redone.
+- **Training.** The mode and practice pictures match the Mode Selection page.
+- **Screens look like screens.** Pictures and icons have the scanlines and colour bleed of an old TV.
+- The scoreboard's moon sits lower, clear of the names.
+
+### Fixed
+- The kill feed fits very long names and takes the same room on every screen shape.
+- Metal is no longer cut off at three digits, and its box lines up with the building cards.
+- Menus and match screens no longer run off the edge or overlap on 4:3 and 16:10.
+
+### Two downloads now
+- **`neon_tape_hud.zip`** is the HUD: `neontape` and `neontape_extras` (crosshairs and pop-ups).
+- **`neon_tape_sounds.zip`** is optional: all the sounds and music, in `neontape_sounds`.
+
+### Installing over an earlier version
+The sounds used to be in `neontape_extras`, so **delete the old `neontape` and `neontape_extras` first**, then copy in the
+new folders. If you use the Casual Preloader, take the old `neontape_extras` out of it, add the new `neontape_extras` and
+`neontape_sounds`, and run it again. The `neontape` folder still must not go in the preloader or a VPK.
+
+Then run `neontape/options/Fit to screen.bat` once if your screen is not 16:9, is 2000 lines tall or more, or your game
+is not in a Western European language. Restart the game fully afterwards.
+
+If players show as robots on the scoreboard, click HUD OPTIONS in the main menu once.
+
 ## 1.1.1
 
 ### Fixed

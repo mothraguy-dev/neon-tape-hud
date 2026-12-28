@@ -1,0 +1,9 @@
+"UnlitGeneric"
+{
+	"$basetexture" "vgui/replay/thumbnails/neontape/neon_scope"
+	"$translucent" 1
+	"$ignorez" 1
+	"$nofog" 1
+	"$no_fullbright" 1
+	"$basetexturetransform" "center 0 0 scale 0.669281 0.501961 rotate 0 translate 0.498693 0.499020"
+}

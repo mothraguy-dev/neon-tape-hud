@@ -317,6 +317,17 @@ event NeonStaticAMLoop
 
 event HudHealthDyingPulse
 {
+	RunEvent NeonDying 0.0
+	RunEvent NeonBleed 0.0
+}
+event HudHealthDyingPulseStop
+{
+	RunEvent NeonDyingStop 0.0
+	StopEvent NeonBleed 0.0
+	RunEvent NeonBleedStop 0.0
+}
+event NeonDying
+{
 	Animate NeonHP0S xpos 81 Linear 0.00 0.01
 	Animate NeonHPCS xpos 121 Linear 0.00 0.01
 	Animate NeonHP0S xpos 81 Linear 0.05 0.01
@@ -609,16 +620,40 @@ event HudHealthDyingPulse
 	Animate NeonHPMosh Alpha 0 Linear 0.07 0.01
 	Animate NeonHPMosh Alpha 255 Linear 0.11 0.01
 	Animate NeonHPMosh Alpha 0 Linear 0.24 0.01
-	RunEvent HudHealthDyingPulseLoop 0.85
+	Animate NeonLowMarkL xpos "0" Deaccel 0.00 0.07
+	Animate NeonLowMarkR xpos "r284" Deaccel 0.00 0.07
+	Animate NeonLowVigA xpos "0" Deaccel 0.00 0.07
+	Animate NeonLowVigA ypos "0" Deaccel 0.00 0.07
+	Animate NeonLowVigB xpos "r170" Deaccel 0.00 0.07
+	Animate NeonLowVigB ypos "r105" Deaccel 0.00 0.07
+	Animate NeonLowMarkL xpos "-9" Linear 0.08 0.13
+	Animate NeonLowMarkR xpos "r275" Linear 0.08 0.13
+	Animate NeonLowVigA xpos "-85" Linear 0.08 0.13
+	Animate NeonLowVigA ypos "-52" Linear 0.08 0.13
+	Animate NeonLowVigB xpos "r85" Linear 0.08 0.13
+	Animate NeonLowVigB ypos "r52" Linear 0.08 0.13
+	Animate NeonLowMarkL xpos "-4" Deaccel 0.22 0.07
+	Animate NeonLowMarkR xpos "r280" Deaccel 0.22 0.07
+	Animate NeonLowVigA xpos "-42" Deaccel 0.22 0.07
+	Animate NeonLowVigA ypos "-26" Deaccel 0.22 0.07
+	Animate NeonLowVigB xpos "r128" Deaccel 0.22 0.07
+	Animate NeonLowVigB ypos "r79" Deaccel 0.22 0.07
+	Animate NeonLowMarkL xpos "-14" Deaccel 0.30 0.40
+	Animate NeonLowMarkR xpos "r270" Deaccel 0.30 0.40
+	Animate NeonLowVigA xpos "-144" Deaccel 0.30 0.40
+	Animate NeonLowVigA ypos "-89" Deaccel 0.30 0.40
+	Animate NeonLowVigB xpos "r26" Deaccel 0.30 0.40
+	Animate NeonLowVigB ypos "r16" Deaccel 0.30 0.40
+	RunEvent NeonDyingLoop 0.9
 }
-event HudHealthDyingPulseLoop
+event NeonDyingLoop
 {
-	RunEvent HudHealthDyingPulse 0.0
+	RunEvent NeonDying 0.0
 }
-event HudHealthDyingPulseStop
+event NeonDyingStop
 {
-	StopEvent HudHealthDyingPulse 0.0
-	StopEvent HudHealthDyingPulseLoop 0.0
+	StopEvent NeonDying 0.0
+	StopEvent NeonDyingLoop 0.0
 	Animate NeonHP0S xpos 84 Linear 0.0 0.03
 	Animate NeonHPCS xpos 124 Linear 0.0 0.03
 	Animate NeonHP0A0 xpos 83 Linear 0.0 0.03
@@ -672,6 +707,91 @@ event HudHealthDyingPulseStop
 	Animate NeonHP2W2 xpos 116 Linear 0.0 0.03
 	Animate NeonHP2W2 FgColor NeonWhite Linear 0.0 0.03
 	Animate NeonHPMosh Alpha 0 Linear 0.0 0.03
+	Animate NeonLowMarkL xpos "-420" Accel 0.00 0.35
+	Animate NeonLowMarkR xpos "r-420" Accel 0.00 0.35
+	Animate NeonLowVigA xpos "-170" Accel 0.00 0.35
+	Animate NeonLowVigA ypos "-105" Accel 0.00 0.35
+	Animate NeonLowVigB xpos "r0" Accel 0.00 0.35
+	Animate NeonLowVigB ypos "r0" Accel 0.00 0.35
+}
+
+event NeonBleed
+{
+	Animate NeonLowMarkT ypos "-300" Linear 0.00 0.00
+	Animate NeonLowMarkB ypos "r-10" Linear 0.00 0.00
+	Animate NeonLowFilm xpos "0" Linear 0.00 0.00
+	Animate NeonLowFilm ypos "0" Linear 0.00 0.00
+	Animate NeonLowFilm xpos "-284" Linear 0.05 0.00
+	Animate NeonLowFilm ypos "0" Linear 0.05 0.00
+	Animate NeonLowFilm xpos "-568" Linear 0.10 0.00
+	Animate NeonLowFilm ypos "0" Linear 0.10 0.00
+	Animate NeonLowFilm xpos "-852" Linear 0.15 0.00
+	Animate NeonLowFilm ypos "0" Linear 0.15 0.00
+	Animate NeonLowFilm xpos "0" Linear 0.20 0.00
+	Animate NeonLowFilm ypos "-284" Linear 0.20 0.00
+	Animate NeonLowFilm xpos "-284" Linear 0.25 0.00
+	Animate NeonLowFilm ypos "-284" Linear 0.25 0.00
+	Animate NeonLowFilm xpos "-568" Linear 0.30 0.00
+	Animate NeonLowFilm ypos "-284" Linear 0.30 0.00
+	Animate NeonLowFilm xpos "-852" Linear 0.35 0.00
+	Animate NeonLowFilm ypos "-284" Linear 0.35 0.00
+	Animate NeonLowFilm xpos "0" Linear 0.40 0.00
+	Animate NeonLowFilm ypos "-568" Linear 0.40 0.00
+	Animate NeonLowFilm xpos "-284" Linear 0.45 0.00
+	Animate NeonLowFilm ypos "-568" Linear 0.45 0.00
+	Animate NeonLowFilm xpos "-568" Linear 0.50 0.00
+	Animate NeonLowFilm ypos "-568" Linear 0.50 0.00
+	Animate NeonLowFilm xpos "-852" Linear 0.55 0.00
+	Animate NeonLowFilm ypos "-568" Linear 0.55 0.00
+	Animate NeonLowFilm xpos "0" Linear 0.60 0.00
+	Animate NeonLowFilm ypos "-852" Linear 0.60 0.00
+	Animate NeonLowFilm xpos "-284" Linear 0.65 0.00
+	Animate NeonLowFilm ypos "-852" Linear 0.65 0.00
+	Animate NeonLowFilm xpos "-568" Linear 0.70 0.00
+	Animate NeonLowFilm ypos "-852" Linear 0.70 0.00
+	Animate NeonLowFilm xpos "-852" Linear 0.75 0.00
+	Animate NeonLowFilm ypos "-852" Linear 0.75 0.00
+	Animate NeonLowMarkT ypos "0" Linear 0.80 0.00
+	Animate NeonLowMarkB ypos "r71" Linear 0.80 0.00
+	Animate NeonLowFilm xpos "2000" Linear 0.85 0.00
+}
+event NeonBleedStop
+{
+	Animate NeonLowMarkT ypos "-300" Accel 0.00 0.35
+	Animate NeonLowMarkB ypos "r-10" Accel 0.00 0.35
+	Animate NeonLowFilm xpos "2000" Linear 0.00 0.00
+}
+event NeonFollow
+{
+	Animate Neon_low_l xpos "(nw:NeonLowMarkL)0" Flicker 1.1 0.0 5.2
+	Animate Neon_low_r xpos "(nw:NeonLowMarkR)142" Flicker 1.1 0.0 5.2
+	Animate Neon_low_tl ypos "(nw:NeonLowMarkT)0" Flicker 1.1 0.0 5.2
+	Animate Neon_low_tr ypos "(nw:NeonLowMarkT)0" Flicker 1.1 0.0 5.2
+	Animate Neon_low_bl ypos "(nw:NeonLowMarkB)0" Flicker 1.1 0.0 5.2
+	Animate Neon_low_br ypos "(nw:NeonLowMarkB)0" Flicker 1.1 0.0 5.2
+	Animate Neon_spray_tl_film xpos "(nw:NeonLowFilm)0" Flicker 1.1 0.0 5.2
+	Animate Neon_spray_tl_film ypos "(nw:NeonLowFilm)0" Flicker 1.1 0.0 5.2
+	Animate Neon_spray_tr_film xpos "(nw:NeonLowFilm)0" Flicker 1.1 0.0 5.2
+	Animate Neon_spray_tr_film ypos "(nw:NeonLowFilm)0" Flicker 1.1 0.0 5.2
+	Animate Neon_spray_bl_film xpos "(nw:NeonLowFilm)0" Flicker 1.1 0.0 5.2
+	Animate Neon_spray_bl_film ypos "(nw:NeonLowFilm)0" Flicker 1.1 0.0 5.2
+	Animate Neon_spray_br_film xpos "(nw:NeonLowFilm)0" Flicker 1.1 0.0 5.2
+	Animate Neon_spray_br_film ypos "(nw:NeonLowFilm)0" Flicker 1.1 0.0 5.2
+	Animate Neon_vig_t ypos "(nw:NeonLowVigA)0" Flicker 1.1 0.0 5.2
+	Animate Neon_vig_b ypos "(nw:NeonLowVigB)0" Flicker 1.1 0.0 5.2
+	Animate Neon_vig_l xpos "(nw:NeonLowVigA)0" Flicker 1.1 0.0 5.2
+	Animate Neon_vig_r xpos "(nw:NeonLowVigB)0" Flicker 1.1 0.0 5.2
+	Animate NeonUberCard xpos "(nw:NeonUberMark)0" Flicker 1.1 0.0 5.2
+	RunEvent NeonFollowLoop 5.0
+}
+event NeonFollowLoop
+{
+	RunEvent NeonFollow 0.0
+}
+event NeonFollowStop
+{
+	StopEvent NeonFollow 0.0
+	StopEvent NeonFollowLoop 0.0
 }
 
 event HudHealthBonusPulse
@@ -1060,6 +1180,24 @@ event TeamStatus_PlayerAlive
 
 event HudMedicCharged
 {
+	RunEvent NeonUberSlam 0.0
+	RunEvent NeonUberPulse 0.0
+}
+event HudMedicChargedStop
+{
+	RunEvent NeonUberPulseStop 0.0
+}
+event NeonUberSlam
+{
+	Animate NeonUberMark xpos "-560" Linear 0.00 0.01
+	Animate NeonUberMark xpos "c-236" Deaccel 0.02 0.16
+	Animate NeonUberMark xpos "c-270" Spline 0.19 0.09
+	Animate NeonUberMark xpos "c-262" Spline 0.29 0.07
+	Animate NeonUberMark xpos "c-254" Linear 0.37 1.15
+	Animate NeonUberMark xpos "r-60" Accel 1.53 0.24
+}
+event NeonUberPulse
+{
 	Animate ChargeMeter FgColor NeonWhite Linear 0.00 0.02
 	Animate ChargeMeter FgColor NeonMagenta Linear 0.06 0.05
 	Animate ChargeLabel FgColor NeonMagenta Linear 0.00 0.02
@@ -1086,16 +1224,16 @@ event HudMedicCharged
 	Animate ChargeLabel xpos 6 Linear 1.15 0.01
 	Animate NeonUberMosh Alpha 255 Linear 1.0 0.01
 	Animate NeonUberMosh Alpha 0 Linear 1.14 0.02
-	RunEvent HudMedicChargedLoop 1.2
+	RunEvent NeonUberPulseLoop 1.2
 }
-event HudMedicChargedLoop
+event NeonUberPulseLoop
 {
-	RunEvent HudMedicCharged 0.0
+	RunEvent NeonUberPulse 0.0
 }
-event HudMedicChargedStop
+event NeonUberPulseStop
 {
-	StopEvent HudMedicCharged 0.0
-	StopEvent HudMedicChargedLoop 0.0
+	StopEvent NeonUberPulse 0.0
+	StopEvent NeonUberPulseLoop 0.0
 	Animate ChargeMeter FgColor "255 255 255 255" Linear 0.0 0.05
 	Animate ChargeLabel FgColor NeonWhite Linear 0.0 0.05
 	Animate NeonUberMosh Alpha 0 Linear 0.0 0.03
@@ -1677,6 +1815,9 @@ event NeonTauntKick
 	StopEvent NeonTauntBob8 0.0
 	StopEvent NeonTauntBob8Loop 0.0
 	RunEvent NeonTauntBob8 1.89
+	StopEvent NeonFollow 0.0
+	StopEvent NeonFollowLoop 0.0
+	RunEvent NeonFollow 0.05
 }
 event OpenWeaponSelectionMenu
 {
@@ -1688,9 +1829,60 @@ event OpenWeaponSelectionMenu
 	Animate HudWeaponSelection TextScan "1" Linear 0.0 0.1
 	RunEvent NeonTauntKick 0.0
 }
+event MMenu_UpdateButton_StartGlow
+{
+	RunEventChild NeonHoliday NeonHoliday 0.0
+	RunEventChild NeonHoliday_xm NeonHoliday_xm 0.0
+	RunEventChild NeonHoliday_hw NeonHoliday_hw 0.0
+	RunEventChild NeonHoliday_fm NeonHoliday_fm 0.0
+	RunEventChild NeonHoliday_bd NeonHoliday_bd 0.0
+	RunEventChild NeonHoliday_vd NeonHoliday_vd 0.0
+	RunEventChild NeonHoliday_su NeonHoliday_su 0.0
+	RunEventChild NeonHoliday_af NeonHoliday_af 0.0
+}
+event NeonHoliday
+{
+	FireCommand 0.0 "engine showparticlecounts 0"
+	FireCommand 0.0 "engine sv_stickysprint_default 0"
+	FireCommand 0.0 "engine vr_stereo_swap_eyes 0"
+	FireCommand 0.0 "engine joy_inverty_default 0"
+	FireCommand 0.0 "engine joy_movement_stick_default 0"
+	FireCommand 0.0 "engine cl_ShowSunVectors 0"
+	FireCommand 0.0 "engine r_drawopaquestaticpropslast 0"
+	FireCommand 0.0 "engine tf_scoreboard_alt_class_icons 1"
+}
+event NeonHoliday_xm
+{
+	FireCommand 0.0 "engine showparticlecounts 1"
+}
+event NeonHoliday_hw
+{
+	FireCommand 0.0 "engine sv_stickysprint_default 1"
+}
+event NeonHoliday_fm
+{
+	FireCommand 0.0 "engine vr_stereo_swap_eyes 1"
+}
+event NeonHoliday_bd
+{
+	FireCommand 0.0 "engine joy_inverty_default 1"
+}
+event NeonHoliday_vd
+{
+	FireCommand 0.0 "engine joy_movement_stick_default 1"
+}
+event NeonHoliday_su
+{
+	FireCommand 0.0 "engine cl_ShowSunVectors 1"
+}
+event NeonHoliday_af
+{
+	FireCommand 0.0 "engine r_drawopaquestaticpropslast 1"
+}
 event LevelInit
 {
 	RunEventChild HudTeamGoal NeonForceScheme 0.0
+	RunEventChild HudPlayerClass NeonForceScheme 0.0
 }
 event NeonForceScheme
 {
@@ -1770,6 +1962,16 @@ event HudMatchStatus_ShowMatchWinDoors_NoOpen
 	SetVisible MatchDoors 0 0
 }
 
+// the next-map vote: the leading map's share in yellow (the game's green is lost on the blue deck)
+event WinningNextMapVote
+{
+	Animate VotesLabel FgColor "255 225 77 255" Linear 0.0 0.1
+}
+event LosingNextMapVote
+{
+	Animate VotesLabel FgColor "255 255 255 255" Linear 0.0 0.1
+}
+
 // a hit: both arcs' halos flash through the overheal colours and fade
 event DamagedPlayer
 {
@@ -1787,4 +1989,51 @@ event DamagedPlayer
 	Animate NeonAMHit2 Alpha 0 Linear 0.24 0.14
 	Animate DamageAccountValue Alpha 255 Linear 0.0 0.03
 	Animate DamageAccountValue Alpha 0 Linear 1.6 0.4
+}
+
+// Robot Destruction: the score hops when it changes (the game's own move is to another place, and to colours that would hide our lettering)
+event RDPositiveScorePulse
+{
+	Animate Score Position "0 -5" Deaccel 0.0 0.05
+	Animate Score Position "0 0" Accel 0.05 0.2
+}
+event RDNegativeScorePulse
+{
+	Animate Score Position "0 -2" Deaccel 0.0 0.05
+	Animate Score Position "0 0" Accel 0.05 0.2
+}
+
+// the seconds to the start of a match: put back in their box, which they leave at the end (the game's own event has a fixed height, off the box on narrow screens)
+event HudTournament_ShowTimerCompetitive
+{
+	Animate CountdownLabel ypos 186 Linear 0 0
+	SetVisible CountdownBG 1 0
+	SetVisible CountdownLabel 1 0
+}
+event HudTournament_ShowTimerDefault
+{
+	Animate CountdownLabel ypos r50 Linear 0 0
+	SetVisible CountdownBG 1 0
+	SetVisible CountdownLabel 1 0
+}
+// ten seconds to go: the number drops to mid-screen from its box, not from the game's own height
+event HudTournament_MoveTimerDown
+{
+	Animate CountdownLabel ypos 186 Linear 0 0
+	Animate CountdownLabel ypos c-3 Gain 0.75 0 0.4
+	SetVisible CountdownLabel 1 0
+	SetVisible CountdownLabel 0 3
+	SetVisible CountdownBG 0 5
+	SetVisible TournamentConditionLabel 0 2
+}
+// the team name box (F4) slides in under the ready-up card, not over it
+event HudTournamentSetupPanelOpen
+{
+	Animate HudTournamentSetup Position "c-90 -70" Linear 0.0 0.001
+	Animate HudTournamentSetup Position "c-90 148" Spline 0.001 0.2
+}
+event HudTournamentSetupPanelClose
+{
+	Animate HudTournamentSetup Position "c-90 148" Linear 0.0 0.001
+	Animate HudTournamentSetup Position "c-90 -70" Spline 0.001 0.2
 }

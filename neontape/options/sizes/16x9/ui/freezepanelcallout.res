@@ -1,0 +1,47 @@
+"Resource/UI/FreezePanelCallout.res"
+{
+	"CalloutBG"
+	{
+		"fieldName"	"CalloutBG"
+		"ControlName"	"CTFImagePanel"
+		"xpos"	"0"
+		"ypos"	"13"
+		"wide"	"1"
+		"tall"	"1"
+		"visible"	"0"
+		"enabled"	"0"
+	}
+	"ArrowIcon"
+	{
+		"fieldName"	"ArrowIcon"
+		"ControlName"	"CTFImagePanel"
+		"xpos"	"26"
+		"ypos"	"30"
+		"zpos"	"1"
+		"wide"	"21"
+		"tall"	"21"
+		"visible"	"1"
+		"enabled"	"1"
+		"scaleImage"	"1"
+		"image"	"replay/thumbnails/neontape/callout_arrow_red"
+		"teambg_2"	"replay/thumbnails/neontape/callout_arrow_blu"
+		"teambg_3"	"replay/thumbnails/neontape/callout_arrow_red"
+	}
+	"CalloutLabel"
+	{
+		"fieldName"	"CalloutLabel"
+		"ControlName"	"CExLabel"
+		"labelText"	"#FreezePanel_Callout"
+		"font"	"NeonCallout"
+		"fgcolor"	"255 255 255 255"
+		"textAlignment"	"north-west"
+		"textinsetx"	"2"
+		"xpos"	"17"
+		"ypos"	"21"
+		"zpos"	"2"
+		"wide"	"112"
+		"tall"	"16"
+		"visible"	"1"
+		"enabled"	"1"
+	}
+}

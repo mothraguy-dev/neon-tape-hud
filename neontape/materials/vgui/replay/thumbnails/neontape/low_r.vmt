@@ -1,0 +1,14 @@
+"UnlitGeneric"
+{
+	"$basetexture" "vgui/replay/thumbnails/neontape/low_r"
+	"$vertexcolor" 1
+	"$translucent" 1
+	"$vertexalpha" 1
+	"$no_fullbright" 1
+	"$ignorez" 1
+	"$basetexturetransform" "center 0 0 scale 1 1.140845 rotate 0 translate 0 0"
+	"Proxies"
+	{
+		"AnimatedTexture" { "animatedtexturevar" "$basetexture" "animatedtextureframenumvar" "$frame" "animatedtextureframerate" "15" }
+	}
+}

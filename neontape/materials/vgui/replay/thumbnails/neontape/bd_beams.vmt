@@ -1,0 +1,16 @@
+"UnlitGeneric"
+{
+	"$basetexture" "vgui/replay/thumbnails/neontape/bd_beams"
+	"$vertexcolor" 1
+	"$translucent" 1
+	"$vertexalpha" 1
+	"$no_fullbright" 1
+	"$ignorez" 1
+	"$angle" 0
+	"$basetexturetransform" "center .5 .5 scale 1 1 rotate 0 translate 0 0"
+	"Proxies"
+	{
+		"LinearRamp" { "rate" "5.7" "initialValue" "0" "resultVar" "$angle" }
+		"TextureTransform" { "rotateVar" "$angle" "resultVar" "$basetexturetransform" }
+	}
+}

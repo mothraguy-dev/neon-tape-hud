@@ -560,10 +560,10 @@
 	{
 		"ControlName"	"CExButton"
 		"fieldName"	"MarketPlaceButton"
-		"xpos"	"c-230"
+		"xpos"	"c-248"
 		"ypos"	"c10"
 		"zpos"	"2"
-		"wide"	"170"
+		"wide"	"206"
 		"tall"	"23"
 		"autoResize"	"0"
 		"pinCorner"	"0"

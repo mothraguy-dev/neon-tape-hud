@@ -95,10 +95,10 @@
 	{
 		"ControlName"	"CExButton"
 		"fieldName"	"CancelButton"
-		"xpos"	"60"
+		"xpos"	"54"
 		"ypos"	"200"
 		"zpos"	"1"
-		"wide"	"70"
+		"wide"	"82"
 		"tall"	"25"
 		"autoResize"	"0"
 		"pinCorner"	"3"

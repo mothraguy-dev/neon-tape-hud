@@ -1,6 +1,6 @@
 "UnlitGeneric"
 {
-	"$basetexture" "vgui/replay/thumbnails/neontape/emblem_medic"
+	"$basetexture" "vgui/replay/thumbnails/neontape/face_medic_robot"
 	"$translucent" 1
 	"$vertexcolor" 1
 	"$vertexalpha" 1

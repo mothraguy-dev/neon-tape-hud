@@ -91,7 +91,6 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"	"FiltersLabel"
-		"font"	"NeonRC9"
 		"labelText"	"#Store_FilterLabel"
 		"textAlignment"	"west"
 		"xpos"	"c-300"
@@ -103,6 +102,7 @@
 		"pinCorner"	"0"
 		"visible"	"1"
 		"enabled"	"1"
+		"font"	"NeonRC9Plain"
 	}
 	"FilterComboBox"
 	{

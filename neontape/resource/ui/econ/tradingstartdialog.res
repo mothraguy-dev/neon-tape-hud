@@ -489,10 +489,10 @@
 		{
 			"ControlName"	"CExButton"
 			"fieldName"	"subbutton0"
-			"xpos"	"100"
+			"xpos"	"54"
 			"ypos"	"150"
 			"zpos"	"1"
-			"wide"	"200"
+			"wide"	"292"
 			"tall"	"25"
 			"autoResize"	"0"
 			"pinCorner"	"3"

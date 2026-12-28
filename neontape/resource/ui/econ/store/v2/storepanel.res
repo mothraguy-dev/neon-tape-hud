@@ -216,10 +216,10 @@
 	{
 		"ControlName"	"CExButton"
 		"fieldName"	"CheckoutButton"
-		"xpos"	"c170"
+		"xpos"	"c160"
 		"ypos"	"437"
 		"zpos"	"2"
-		"wide"	"130"
+		"wide"	"150"
 		"tall"	"25"
 		"autoResize"	"0"
 		"pinCorner"	"0"

@@ -93,7 +93,6 @@
 			"xpos"	"cs-0.5"
 			"ypos"	"cs-0.5"
 			"zpos"	"101"
-			"wide"	"25"
 			"tall"	"o1"
 			"visible"	"1"
 			"enabled"	"1"
@@ -103,6 +102,7 @@
 			"mouseinputenabled"	"0"
 			"autoResize"	"3"
 			"drawcolor"	"QuestMap_ActiveOrange"
+			"wide"	"28"
 		}
 		"NodeNameLabel"
 		{
@@ -110,17 +110,17 @@
 			"fieldName"	"NodeNameLabel"
 			"labeltext"	""
 			"xpos"	"cs-0.5"
-			"ypos"	"c18"
 			"wide"	"f0"
 			"tall"	"15"
 			"zpos"	"1"
-			"fgcolor_override"	"QuestMap_ActiveOrange"
 			"textinsety"	"0"
 			"TextAlignment"	"north"
 			"proportionaltoparent"	"1"
 			"mouseinputenabled"	"0"
 			"visible"	"1"
-			"font"	"NeonRC8"
+			"font"	"NeonVHSe9"
+			"fgcolor_override"	"255 255 255 255"
+			"ypos"	"c16"
 		}
 		"ToolTipRegion"
 		{

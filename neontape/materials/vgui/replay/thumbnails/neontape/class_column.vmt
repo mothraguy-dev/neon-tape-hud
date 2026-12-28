@@ -8,11 +8,6 @@
 	"$ignorez" 1
 	"Proxies"
 	{
-		"AnimatedTexture"
-		{
-			"animatedtexturevar" "$basetexture"
-			"animatedtextureframenumvar" "$frame"
-			"animatedtextureframerate" "12"
-		}
+		"AnimatedTexture" { "animatedtexturevar" "$basetexture" "animatedtextureframenumvar" "$frame" "animatedtextureframerate" "12" }
 	}
 }

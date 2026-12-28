@@ -1,6 +1,7 @@
 hudanimations_manifest
 {
-
+	"file"		"options/fit/hudanimations.txt"
+	"file"		"options/sizes/16x9/hudanimations.txt"
 	"file"		"scripts/hudanimations_neontape.txt"
 	"file"		"scripts/hudanimations.txt"
 	"file"		"scripts/hudanimations_tf.txt"

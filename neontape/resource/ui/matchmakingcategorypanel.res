@@ -51,7 +51,6 @@
 			"command"	"toggle_collapse"
 			"labeltext"	"#TF_Casual_ViewMaps"
 			"textAlignment"	"west"
-			"textinsetx"	"40"
 			"stay_armed_on_click"	"1"
 			"sound_armed"	"ui/item_info_mouseover.wav"
 			"sound_depressed"	"UI/buttonclick.wav"
@@ -99,6 +98,8 @@
 			"paintbackground"	"1"
 			"font"	"NeonRC8"
 			"tall"	"13"
+			"use_proportional_insets"	"1"
+			"textinsetx"	"21"
 		}
 		"Shade"
 		{

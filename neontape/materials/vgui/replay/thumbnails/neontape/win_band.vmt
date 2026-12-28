@@ -12,7 +12,7 @@
 		{
 			"animatedtexturevar" "$basetexture"
 			"animatedtextureframenumvar" "$frame"
-			"animatedtextureframerate" "24"
+			"animatedtextureframerate" "3"
 		}
 	}
 }

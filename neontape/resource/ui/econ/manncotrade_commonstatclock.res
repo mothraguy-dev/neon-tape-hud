@@ -181,7 +181,7 @@
 				"xpos"	"p0.66"
 				"ypos"	"p0.20"
 				"zpos"	"1"
-				"wide"	"200"
+				"wide"	"224"
 				"tall"	"300"
 				"pinCorner"	"0"
 				"visible"	"1"

@@ -131,7 +131,7 @@
 		"labelText"	"#SelectedItemNumber"
 		"textAlignment"	"north-west"
 		"xpos"	"c-245"
-		"ypos"	"120"
+		"ypos"	"124"
 		"zpos"	"5"
 		"wide"	"120"
 		"tall"	"40"
