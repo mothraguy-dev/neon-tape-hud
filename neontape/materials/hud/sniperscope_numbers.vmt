@@ -1,10 +1,12 @@
 "UnlitGeneric"
 {
 	"$basetexture" "HUD/sniperscope_numbers2"
-	"$detail" "HUD/sniperscope_numbers"
+	"$detail" "vgui/replay/thumbnails/neontape/scope_charge"
 	"$detailblendmode" "8"
 	"$detailscale" "1"
 	"$detailtexturetransform" "center .5 .5 scale 1 1 rotate 0 translate 0 0"
+	"$distancealpha" "1"
+	"$distancealphafromdetail" "1"
 	"$translucent" "1"
 	"$additive" "1"
 	"$vertexcolor" "1"
