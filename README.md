@@ -28,11 +28,13 @@ What changed in each version is in [CHANGELOG.md](CHANGELOG.md).
 
 ## Install
 
-There are two downloads:
+Take the HUD, and the sounds if you want them:
 
 - **`neon_tape_hud.zip`** is the HUD. It has two folders:
   - **`neontape`** is the HUD itself: the menus, the in-game HUD, the fonts and the art.
   - **`neontape_extras`** is the per-weapon crosshairs and the hit pop-ups.
+- **`neon_tape_hud_vulkan.zip`** is the same HUD for people who play with `-vulkan` in TF2's launch options. Take it
+  instead of `neon_tape_hud.zip`, not as well. It removes the bright lines that Vulkan draws across the main menu.
 - **`neon_tape_sounds.zip`** is optional: all the sounds and music, in one folder, **`neontape_sounds`**.
 
 Valve's Casual servers block what is in `neontape_extras` and `neontape_sounds` from a custom folder, so step 3 has a
