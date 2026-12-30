@@ -3,7 +3,7 @@ rem Neon Tape: picks the HUD sizes made for your screen's shape.
 rem It reads the resolution and language TF2 saved, then copies one folder from "sizes" to "fit". For a game in Russian,
 rem Thai, Chinese and so on it also puts that language's lettering there and its words in "resource". It asks which lettering
 rem to use: Valve's Casual servers block the picture letters unless the Casual Preloader is installed. It asks if you play with
-rem -vulkan, and copies the main menu's stripes made for that, or the normal ones, from "vulkan". It changes nothing else.
+rem -vulkan, and copies the files in "vulkan\on" or "vulkan\off" over the HUD's own. It changes nothing else.
 rem By hand: "Fit to screen.bat" WIDTH HEIGHT LANGUAGE pictures vulkan ("" for the language TF2 has or the letters Casual allows, no "vulkan" without it).
 setlocal
 cd /d "%~dp0"
@@ -23,8 +23,8 @@ if %R% LSS 170 set SHAPE=16x10
 if %R% LSS 150 set SHAPE=4x3
 if not exist "sizes\%SHAPE%\scheme.res" goto missing
 if not exist "casual\%SHAPE%\scheme.res" goto missing
-if not exist vulkan\on.vtf goto missing
-if not exist vulkan\off.vtf goto missing
+if not exist vulkan\on\materials goto missing
+if not exist vulkan\off\materials goto missing
 set SET=casual
 if /i "%~4"=="pictures" set SET=sizes
 set VULKAN=off
@@ -36,10 +36,7 @@ echo   N  letters that work everywhere. Some words are in one colour. If you are
 %SystemRoot%\System32\choice.exe /c YN /n /m "Y or N? "
 if %ERRORLEVEL%==1 set SET=sizes
 echo.
-echo Are you using -vulkan? It is a launch option: Steam, right-click Team Fortress 2, Properties, Launch Options.
-echo   Y  removes the bright lines that Vulkan draws across the main menu.
-echo   N  the normal menu. If you are not sure, press N.
-%SystemRoot%\System32\choice.exe /c YN /n /m "Y or N? "
+%SystemRoot%\System32\choice.exe /c YN /m "Are you using -vulkan?"
 if %ERRORLEVEL%==1 set VULKAN=on
 :chosen
 if exist fit rmdir /s /q fit
@@ -73,10 +70,10 @@ if %SET%==casual goto done
 if exist start if exist _start rmdir /s /q _start
 if exist start ren start _start || goto failed
 :done
-copy /y "vulkan\%VULKAN%.vtf" "..\materials\vgui\replay\thumbnails\neontape\menu_lines.vtf" >nul || goto failed
+%SystemRoot%\System32\xcopy.exe "vulkan\%VULKAN%" .. /e /i /y /q >nul || goto failed
 echo Your TF2 runs at %W% x %H%: the HUD is set for %SHAPE:x=:%.
 if %SET%==sizes echo Its letters are pictures: they need the Casual Preloader on Casual servers.
-if %VULKAN%==on echo Its main menu is set for -vulkan.
+if %VULKAN%==on echo It is set for -vulkan.
 if defined FOUND echo Its language is %LETTERS%: the HUD uses the lettering made for it.
 echo Restart TF2 to see it. Run this again if you change resolution, start or stop using -vulkan, or update the HUD.
 goto end
