@@ -15,6 +15,10 @@ that the game itself writes, hides or moves (the clock, names, the kill feed, bu
 The Casual Preloader, a separate download, lifts that block. If you have it, run "Fit to screen.bat" and press Y when it asks:
 you get the picture letters, with every word in two colours. Run it again and press N to go back.
 
+PLAYING WITH -VULKAN
+With -vulkan in TF2's launch options, the game draws bright lines across the main menu. Run "Fit to screen.bat" and press Y
+when it asks if you are using -vulkan. Run it again if you stop using it, or update the HUD.
+
 OTHER ALPHABETS
 The HUD starts out with the letters of Western Europe. If your game is in Russian, Ukrainian, Bulgarian,
 Greek, Polish, Czech, Hungarian, Romanian, Turkish, Thai, Korean, Japanese or Chinese, run "Fit to screen.bat" on any

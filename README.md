@@ -28,13 +28,11 @@ What changed in each version is in [CHANGELOG.md](CHANGELOG.md).
 
 ## Install
 
-Take the HUD, and the sounds if you want them:
+There are two downloads:
 
 - **`neon_tape_hud.zip`** is the HUD. It has two folders:
   - **`neontape`** is the HUD itself: the menus, the in-game HUD, the fonts and the art.
   - **`neontape_extras`** is the per-weapon crosshairs and the hit pop-ups.
-- **`neon_tape_hud_vulkan.zip`** is the same HUD for people who play with `-vulkan` in TF2's launch options. Take it
-  instead of `neon_tape_hud.zip`, not as well. It removes the bright lines that Vulkan draws across the main menu.
 - **`neon_tape_sounds.zip`** is optional: all the sounds and music, in one folder, **`neontape_sounds`**.
 
 Valve's Casual servers block what is in `neontape_extras` and `neontape_sounds` from a custom folder, so step 3 has a
@@ -56,9 +54,10 @@ way round that.
    - your screen is 2000 lines tall or more (for example 3840x2160)
    - your game is not in English or another Western European language
    - you have the Casual Preloader and want every word in two colours (see below)
+   - you play with `-vulkan` in TF2's launch options
 
    It installs the sizes for your resolution and the lettering for your language. Run it again if you change either, or
-   update the HUD. It asks if you have the Casual Preloader: if you are not sure, press N.
+   update the HUD. It asks if you have the Casual Preloader and if you are using `-vulkan`: if you are not sure, press N.
 
 **The lettering on Casual servers.** Two-colour letters are pictures to the game, and Valve's Casual servers block a
 HUD's own pictures, so they turned purple and black there. The HUD now starts out with letters built from normal fonts,

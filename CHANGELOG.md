@@ -35,6 +35,8 @@
 - Text no longer relies on pictures that Valve's Casual servers block, which showed as purple and black without the
   Casual Preloader. The clock, names and other words TF2 writes itself are in one colour. If you have the preloader,
   press Y in `Fit to screen.bat` for the picture letters, with every word in two colours.
+- With `-vulkan` in TF2's launch options, the main menu no longer has bright lines across it: run `Fit to screen.bat` and
+  press Y when it asks if you are using `-vulkan`.
 - The kill feed fits very long names and takes the same room on every screen shape.
 - Metal is no longer cut off at three digits, and its box lines up with the building cards.
 - Menus and match screens no longer run off the edge or overlap on 4:3 and 16:10.
